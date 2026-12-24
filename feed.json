@@ -2026,9 +2026,14 @@
      "goals_video": "https://www.youtube.com/embed/Bok8A8zRau0",
      "goals_video_fallback": "https://www.youtube.com/watch?v=Bok8A8zRau0",
      "goals_thumbnail": "https://i.ytimg.com/vi/Bok8A8zRau0/hqdefault.jpg",
-     "goals_video_source": "تشيلسي — القناة الرسمية",
-     "goals_video_title": "تشيلسي 0-2 أستون فيلا — أهداف وملخص الماتش",
-     "goals_video_embeddable": true
+     "goals_video_embeddable": true,
+     "highlights": {
+      "video_id": "Bok8A8zRau0",
+      "embed_url": "https://www.youtube.com/embed/Bok8A8zRau0",
+      "thumbnail_url": "https://i.ytimg.com/vi/Bok8A8zRau0/hqdefault.jpg",
+      "source": "تشيلسي — القناة الرسمية",
+      "title": "تشيلسي 0-2 أستون فيلا — أهداف وملخص الماتش"
+     }
     },
     {
      "id": "401879204",
@@ -2082,9 +2087,14 @@
      "goals_video": "https://www.youtube.com/embed/q8cYJ7AG1v8",
      "goals_video_fallback": "https://www.youtube.com/watch?v=q8cYJ7AG1v8",
      "goals_thumbnail": "https://i.ytimg.com/vi/q8cYJ7AG1v8/hqdefault.jpg",
-     "goals_video_source": "مانشستر يونايتد — القناة الرسمية",
-     "goals_video_title": "أرسنال 3-2 مانشستر يونايتد — أهداف وملخص الماتش",
-     "goals_video_embeddable": true
+     "goals_video_embeddable": true,
+     "highlights": {
+      "video_id": "q8cYJ7AG1v8",
+      "embed_url": "https://www.youtube.com/embed/q8cYJ7AG1v8",
+      "thumbnail_url": "https://i.ytimg.com/vi/q8cYJ7AG1v8/hqdefault.jpg",
+      "source": "مانشستر يونايتد — القناة الرسمية",
+      "title": "أرسنال 3-2 مانشستر يونايتد — أهداف وملخص الماتش"
+     }
     },
     {
      "id": "401878739",
@@ -2131,9 +2141,14 @@
      "goals_video": "https://www.youtube.com/embed/Tp4xTWFcYgs",
      "goals_video_fallback": "https://www.youtube.com/watch?v=Tp4xTWFcYgs",
      "goals_thumbnail": "https://i.ytimg.com/vi/Tp4xTWFcYgs/hqdefault.jpg",
-     "goals_video_source": "إبسويتش تاون — القناة الرسمية",
-     "goals_video_title": "برايتون 4-0 إبسويتش تاون — أهداف وملخص الماتش",
-     "goals_video_embeddable": true
+     "goals_video_embeddable": true,
+     "highlights": {
+      "video_id": "Tp4xTWFcYgs",
+      "embed_url": "https://www.youtube.com/embed/Tp4xTWFcYgs",
+      "thumbnail_url": "https://i.ytimg.com/vi/Tp4xTWFcYgs/hqdefault.jpg",
+      "source": "إبسويتش تاون — القناة الرسمية",
+      "title": "برايتون 4-0 إبسويتش تاون — أهداف وملخص الماتش"
+     }
     }
    ]
   },
@@ -2236,9 +2251,14 @@
      "goals_video": "https://www.youtube.com/embed/4Xh2J4SzQk8",
      "goals_video_fallback": "https://www.youtube.com/watch?v=4Xh2J4SzQk8",
      "goals_thumbnail": "https://i.ytimg.com/vi/4Xh2J4SzQk8/hqdefault.jpg",
-     "goals_video_source": "لاليجا — القناة الرسمية",
-     "goals_video_title": "أتلتيك بيلباو 2-1 ريال بيتيس — أهداف وملخص الماتش",
-     "goals_video_embeddable": true
+     "goals_video_embeddable": true,
+     "highlights": {
+      "video_id": "4Xh2J4SzQk8",
+      "embed_url": "https://www.youtube.com/embed/4Xh2J4SzQk8",
+      "thumbnail_url": "https://i.ytimg.com/vi/4Xh2J4SzQk8/hqdefault.jpg",
+      "source": "لاليجا — القناة الرسمية",
+      "title": "أتلتيك بيلباو 2-1 ريال بيتيس — أهداف وملخص الماتش"
+     }
     },
     {
      "id": "401882763",
@@ -2278,9 +2298,14 @@
      "goals_video": "https://www.youtube.com/embed/md9r57AJI7g",
      "goals_video_fallback": "https://www.youtube.com/watch?v=md9r57AJI7g",
      "goals_thumbnail": "https://i.ytimg.com/vi/md9r57AJI7g/hqdefault.jpg",
-     "goals_video_source": "ريال مدريد — القناة الرسمية",
-     "goals_video_title": "ديبورتيفو 0-3 ريال مدريد — أهداف وملخص الماتش",
-     "goals_video_embeddable": true
+     "goals_video_embeddable": true,
+     "highlights": {
+      "video_id": "md9r57AJI7g",
+      "embed_url": "https://www.youtube.com/embed/md9r57AJI7g",
+      "thumbnail_url": "https://i.ytimg.com/vi/md9r57AJI7g/hqdefault.jpg",
+      "source": "ريال مدريد — القناة الرسمية",
+      "title": "ديبورتيفو 0-3 ريال مدريد — أهداف وملخص الماتش"
+     }
     },
     {
      "id": "401882766",
@@ -2313,9 +2338,14 @@
      "goals_video": "https://www.youtube.com/embed/0rOsyl858kw",
      "goals_video_fallback": "https://www.youtube.com/watch?v=0rOsyl858kw",
      "goals_thumbnail": "https://i.ytimg.com/vi/0rOsyl858kw/hqdefault.jpg",
-     "goals_video_source": "لاليجا — القناة الرسمية",
-     "goals_video_title": "ألافيس 2-0 إلتشي — أهداف وملخص الماتش",
-     "goals_video_embeddable": true
+     "goals_video_embeddable": true,
+     "highlights": {
+      "video_id": "0rOsyl858kw",
+      "embed_url": "https://www.youtube.com/embed/0rOsyl858kw",
+      "thumbnail_url": "https://i.ytimg.com/vi/0rOsyl858kw/hqdefault.jpg",
+      "source": "لاليجا — القناة الرسمية",
+      "title": "ألافيس 2-0 إلتشي — أهداف وملخص الماتش"
+     }
     }
    ]
   },
@@ -2425,9 +2455,14 @@
      "goals_video": "https://www.youtube.com/embed/GMQVzvfaQkw",
      "goals_video_fallback": "https://www.youtube.com/watch?v=GMQVzvfaQkw",
      "goals_thumbnail": "https://i.ytimg.com/vi/GMQVzvfaQkw/hqdefault.jpg",
-     "goals_video_source": "الدوري الإيطالي — القناة الرسمية",
-     "goals_video_title": "أتالانتا 2-2 نابولي — أهداف وملخص الماتش",
-     "goals_video_embeddable": true
+     "goals_video_embeddable": true,
+     "highlights": {
+      "video_id": "GMQVzvfaQkw",
+      "embed_url": "https://www.youtube.com/embed/GMQVzvfaQkw",
+      "thumbnail_url": "https://i.ytimg.com/vi/GMQVzvfaQkw/hqdefault.jpg",
+      "source": "الدوري الإيطالي — القناة الرسمية",
+      "title": "أتالانتا 2-2 نابولي — أهداف وملخص الماتش"
+     }
     },
     {
      "id": "401875045",
@@ -2460,9 +2495,14 @@
      "goals_video": "https://www.youtube.com/embed/B9amJp_SV7U",
      "goals_video_fallback": "https://www.youtube.com/watch?v=B9amJp_SV7U",
      "goals_thumbnail": "https://i.ytimg.com/vi/B9amJp_SV7U/hqdefault.jpg",
-     "goals_video_source": "الدوري الإيطالي — القناة الرسمية",
-     "goals_video_title": "جنوى 0-2 أودينيزي — أهداف وملخص الماتش",
-     "goals_video_embeddable": true
+     "goals_video_embeddable": true,
+     "highlights": {
+      "video_id": "B9amJp_SV7U",
+      "embed_url": "https://www.youtube.com/embed/B9amJp_SV7U",
+      "thumbnail_url": "https://i.ytimg.com/vi/B9amJp_SV7U/hqdefault.jpg",
+      "source": "الدوري الإيطالي — القناة الرسمية",
+      "title": "جنوى 0-2 أودينيزي — أهداف وملخص الماتش"
+     }
     },
     {
      "id": "401874785",
@@ -2488,9 +2528,14 @@
      "goals_video": "https://www.youtube.com/embed/jNS4rwrJ3MQ",
      "goals_video_fallback": "https://www.youtube.com/watch?v=jNS4rwrJ3MQ",
      "goals_thumbnail": "https://i.ytimg.com/vi/jNS4rwrJ3MQ/hqdefault.jpg",
-     "goals_video_source": "الدوري الإيطالي — القناة الرسمية",
-     "goals_video_title": "تورينو 1-0 كالياري — أهداف وملخص الماتش",
-     "goals_video_embeddable": true
+     "goals_video_embeddable": true,
+     "highlights": {
+      "video_id": "jNS4rwrJ3MQ",
+      "embed_url": "https://www.youtube.com/embed/jNS4rwrJ3MQ",
+      "thumbnail_url": "https://i.ytimg.com/vi/jNS4rwrJ3MQ/hqdefault.jpg",
+      "source": "الدوري الإيطالي — القناة الرسمية",
+      "title": "تورينو 1-0 كالياري — أهداف وملخص الماتش"
+     }
     }
    ]
   },
@@ -2593,9 +2638,14 @@
      "goals_video": "https://www.youtube.com/embed/BEtKOwpf41s",
      "goals_video_fallback": "https://www.youtube.com/watch?v=BEtKOwpf41s",
      "goals_thumbnail": "https://i.ytimg.com/vi/BEtKOwpf41s/hqdefault.jpg",
-     "goals_video_source": "البوندسليجا — القناة الرسمية",
-     "goals_video_title": "شالكه 2-1 مونشنغلادباخ — أهداف وملخص الماتش",
-     "goals_video_embeddable": true
+     "goals_video_embeddable": true,
+     "highlights": {
+      "video_id": "BEtKOwpf41s",
+      "embed_url": "https://www.youtube.com/embed/BEtKOwpf41s",
+      "thumbnail_url": "https://i.ytimg.com/vi/BEtKOwpf41s/hqdefault.jpg",
+      "source": "البوندسليجا — القناة الرسمية",
+      "title": "شالكه 2-1 مونشنغلادباخ — أهداف وملخص الماتش"
+     }
     },
     {
      "id": "401884694",
@@ -2656,9 +2706,14 @@
      "goals_video": "https://www.youtube.com/embed/qR4RD_9RRCs",
      "goals_video_fallback": "https://www.youtube.com/watch?v=qR4RD_9RRCs",
      "goals_thumbnail": "https://i.ytimg.com/vi/qR4RD_9RRCs/hqdefault.jpg",
-     "goals_video_source": "البوندسليجا — القناة الرسمية",
-     "goals_video_title": "يونيون برلين 1-5 هوفنهايم — أهداف وملخص الماتش",
-     "goals_video_embeddable": true
+     "goals_video_embeddable": true,
+     "highlights": {
+      "video_id": "qR4RD_9RRCs",
+      "embed_url": "https://www.youtube.com/embed/qR4RD_9RRCs",
+      "thumbnail_url": "https://i.ytimg.com/vi/qR4RD_9RRCs/hqdefault.jpg",
+      "source": "البوندسليجا — القناة الرسمية",
+      "title": "يونيون برلين 1-5 هوفنهايم — أهداف وملخص الماتش"
+     }
     },
     {
      "id": "401884697",
@@ -2698,9 +2753,14 @@
      "goals_video": "https://www.youtube.com/embed/OA_c_rJB9ls",
      "goals_video_fallback": "https://www.youtube.com/watch?v=OA_c_rJB9ls",
      "goals_thumbnail": "https://i.ytimg.com/vi/OA_c_rJB9ls/hqdefault.jpg",
-     "goals_video_source": "البوندسليجا — القناة الرسمية",
-     "goals_video_title": "فريبورج 2-1 شتوتجارت — أهداف وملخص الماتش",
-     "goals_video_embeddable": true
+     "goals_video_embeddable": true,
+     "highlights": {
+      "video_id": "OA_c_rJB9ls",
+      "embed_url": "https://www.youtube.com/embed/OA_c_rJB9ls",
+      "thumbnail_url": "https://i.ytimg.com/vi/OA_c_rJB9ls/hqdefault.jpg",
+      "source": "البوندسليجا — القناة الرسمية",
+      "title": "فريبورج 2-1 شتوتجارت — أهداف وملخص الماتش"
+     }
     }
    ]
   },
@@ -2783,9 +2843,14 @@
      "goals_video": "https://www.youtube.com/embed/MoppvQSLnhU",
      "goals_video_fallback": "https://www.youtube.com/watch?v=MoppvQSLnhU",
      "goals_thumbnail": "https://i.ytimg.com/vi/MoppvQSLnhU/hqdefault.jpg",
-     "goals_video_source": "أون سبورت — القناة الرسمية",
-     "goals_video_title": "الزمالك 1-0 طلائع الجيش — أهداف وملخص الماتش",
-     "goals_video_embeddable": true
+     "goals_video_embeddable": true,
+     "highlights": {
+      "video_id": "MoppvQSLnhU",
+      "embed_url": "https://www.youtube.com/embed/MoppvQSLnhU",
+      "thumbnail_url": "https://i.ytimg.com/vi/MoppvQSLnhU/hqdefault.jpg",
+      "source": "أون سبورت — القناة الرسمية",
+      "title": "الزمالك 1-0 طلائع الجيش — أهداف وملخص الماتش"
+     }
     },
     {
      "id": "375974",
@@ -2800,11 +2865,12 @@
       "away": 0
      },
      "goals": [],
-     "goals_video": "",
-     "goals_video_fallback": "",
+     "goals_video": "ملخص الأهداف لسه مش متاح",
+     "goals_video_fallback": "ملخص الأهداف لسه مش متاح",
      "goals_thumbnail": "",
      "goals_video_embeddable": false,
-     "goals_video_note": "ملخص الأهداف لسه مش متاح — مفيش فيديو أهداف رسمي للماتش ده (0-0)."
+     "goals_video_note": "ملخص الأهداف لسه مش متاح — أون سبورت نزّلت الماتش كامل بس، ومفيش فيديو أهداف رسمي للماتش ده.",
+     "highlights": null
     },
     {
      "id": "375973",
@@ -2872,9 +2938,14 @@
      "goals_video": "https://www.youtube.com/embed/uXUrFi9_FI4",
      "goals_video_fallback": "https://www.youtube.com/watch?v=uXUrFi9_FI4",
      "goals_thumbnail": "https://i.ytimg.com/vi/uXUrFi9_FI4/hqdefault.jpg",
-     "goals_video_source": "أون سبورت — القناة الرسمية",
-     "goals_video_title": "المصري 5-2 الجونة — أهداف وملخص الماتش",
-     "goals_video_embeddable": true
+     "goals_video_embeddable": true,
+     "highlights": {
+      "video_id": "uXUrFi9_FI4",
+      "embed_url": "https://www.youtube.com/embed/uXUrFi9_FI4",
+      "thumbnail_url": "https://i.ytimg.com/vi/uXUrFi9_FI4/hqdefault.jpg",
+      "source": "أون سبورت — القناة الرسمية",
+      "title": "المصري 5-2 الجونة — أهداف وملخص الماتش"
+     }
     }
    ]
   },
@@ -2998,9 +3069,14 @@
      "goals_video": "https://www.youtube.com/embed/ijx6_HKCjB4",
      "goals_video_fallback": "https://www.youtube.com/watch?v=ijx6_HKCjB4",
      "goals_thumbnail": "https://i.ytimg.com/vi/ijx6_HKCjB4/hqdefault.jpg",
-     "goals_video_source": "ريال مدريد — القناة الرسمية",
-     "goals_video_title": "أرسنال 2-4 ريال مدريد — أهداف وملخص الماتش",
-     "goals_video_embeddable": true
+     "goals_video_embeddable": true,
+     "highlights": {
+      "video_id": "ijx6_HKCjB4",
+      "embed_url": "https://www.youtube.com/embed/ijx6_HKCjB4",
+      "thumbnail_url": "https://i.ytimg.com/vi/ijx6_HKCjB4/hqdefault.jpg",
+      "source": "ريال مدريد — القناة الرسمية",
+      "title": "أرسنال 2-4 ريال مدريد — أهداف وملخص الماتش"
+     }
     },
     {
      "id": "401915368",
@@ -3040,9 +3116,14 @@
      "goals_video": "https://www.youtube.com/embed/KOY_RYyadUA",
      "goals_video_fallback": "https://www.youtube.com/watch?v=KOY_RYyadUA",
      "goals_thumbnail": "https://i.ytimg.com/vi/KOY_RYyadUA/hqdefault.jpg",
-     "goals_video_source": "إنتر ميلان — القناة الرسمية",
-     "goals_video_title": "دورتموند 2-1 إنتر ميلان — أهداف وملخص الماتش",
-     "goals_video_embeddable": true
+     "goals_video_embeddable": true,
+     "highlights": {
+      "video_id": "KOY_RYyadUA",
+      "embed_url": "https://www.youtube.com/embed/KOY_RYyadUA",
+      "thumbnail_url": "https://i.ytimg.com/vi/KOY_RYyadUA/hqdefault.jpg",
+      "source": "إنتر ميلان — القناة الرسمية",
+      "title": "دورتموند 2-1 إنتر ميلان — أهداف وملخص الماتش"
+     }
     },
     {
      "id": "401915281",
@@ -3089,9 +3170,14 @@
      "goals_video": "https://www.youtube.com/embed/dVLqMGX0DAA",
      "goals_video_fallback": "https://www.youtube.com/watch?v=dVLqMGX0DAA",
      "goals_thumbnail": "https://i.ytimg.com/vi/dVLqMGX0DAA/hqdefault.jpg",
-     "goals_video_source": "CBS Sports Golazo — ملخص دوري أبطال أوروبا",
-     "goals_video_title": "لاسك لينز 2-2 فنربخشة — أهداف وملخص الماتش",
-     "goals_video_embeddable": true
+     "goals_video_embeddable": true,
+     "highlights": {
+      "video_id": "dVLqMGX0DAA",
+      "embed_url": "https://www.youtube.com/embed/dVLqMGX0DAA",
+      "thumbnail_url": "https://i.ytimg.com/vi/dVLqMGX0DAA/hqdefault.jpg",
+      "source": "CBS Sports Golazo — ملخص دوري أبطال أوروبا",
+      "title": "لاسك لينز 2-2 فنربخشة — أهداف وملخص الماتش"
+     }
     }
    ]
   },
@@ -3229,9 +3315,14 @@
      "goals_video": "https://www.youtube.com/embed/QD80m632DcA",
      "goals_video_fallback": "https://www.youtube.com/watch?v=QD80m632DcA",
      "goals_thumbnail": "https://i.ytimg.com/vi/QD80m632DcA/hqdefault.jpg",
-     "goals_video_source": "الدوري السعودي للمحترفين — القناة الرسمية",
-     "goals_video_title": "الاتحاد 4-4 الشباب — أهداف وملخص الماتش",
-     "goals_video_embeddable": true
+     "goals_video_embeddable": true,
+     "highlights": {
+      "video_id": "QD80m632DcA",
+      "embed_url": "https://www.youtube.com/embed/QD80m632DcA",
+      "thumbnail_url": "https://i.ytimg.com/vi/QD80m632DcA/hqdefault.jpg",
+      "source": "الدوري السعودي للمحترفين — القناة الرسمية",
+      "title": "الاتحاد 4-4 الشباب — أهداف وملخص الماتش"
+     }
     },
     {
      "id": "401900900",
@@ -3278,9 +3369,14 @@
      "goals_video": "https://www.youtube.com/embed/IKv17y6mgKY",
      "goals_video_fallback": "https://www.youtube.com/watch?v=IKv17y6mgKY",
      "goals_thumbnail": "https://i.ytimg.com/vi/IKv17y6mgKY/hqdefault.jpg",
-     "goals_video_source": "الهلال — القناة الرسمية",
-     "goals_video_title": "الرياض 0-4 الهلال — أهداف وملخص الماتش",
-     "goals_video_embeddable": true
+     "goals_video_embeddable": true,
+     "highlights": {
+      "video_id": "IKv17y6mgKY",
+      "embed_url": "https://www.youtube.com/embed/IKv17y6mgKY",
+      "thumbnail_url": "https://i.ytimg.com/vi/IKv17y6mgKY/hqdefault.jpg",
+      "source": "الهلال — القناة الرسمية",
+      "title": "الرياض 0-4 الهلال — أهداف وملخص الماتش"
+     }
     },
     {
      "id": "401900846",
@@ -3313,9 +3409,14 @@
      "goals_video": "https://www.youtube.com/embed/RFzCUkhoKPw",
      "goals_video_fallback": "https://www.youtube.com/watch?v=RFzCUkhoKPw",
      "goals_thumbnail": "https://i.ytimg.com/vi/RFzCUkhoKPw/hqdefault.jpg",
-     "goals_video_source": "الدوري السعودي للمحترفين — القناة الرسمية",
-     "goals_video_title": "التعاون 2-0 الفيصلي — أهداف وملخص الماتش",
-     "goals_video_embeddable": true
+     "goals_video_embeddable": true,
+     "highlights": {
+      "video_id": "RFzCUkhoKPw",
+      "embed_url": "https://www.youtube.com/embed/RFzCUkhoKPw",
+      "thumbnail_url": "https://i.ytimg.com/vi/RFzCUkhoKPw/hqdefault.jpg",
+      "source": "الدوري السعودي للمحترفين — القناة الرسمية",
+      "title": "التعاون 2-0 الفيصلي — أهداف وملخص الماتش"
+     }
     }
    ]
   }
