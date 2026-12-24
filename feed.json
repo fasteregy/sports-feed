@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated_at": "2026-12-24T15:25:00Z",
+ "generated_at": "2026-12-24T15:30:00Z",
  "matches": [
   {
    "id": "560699",
@@ -1586,6 +1586,411 @@
        "minute": "82'",
        "team": "المصري",
        "player": "حسن",
+       "assist": "",
+       "type": "goal"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "CL",
+   "name": "دوري أبطال أوروبا",
+   "country": "أوروبا",
+   "fixtures": [
+    {
+     "id": "401915364",
+     "home": "بودو جليمت",
+     "away": "أتلتيكو مدريد",
+     "kickoff_utc": "2027-01-19T17:45Z",
+     "date_cairo": "2027-01-19",
+     "time_cairo": "19:45",
+     "venue": "Aspmyra Stadion"
+    },
+    {
+     "id": "401915363",
+     "home": "غلطة سراي",
+     "away": "فينورد",
+     "kickoff_utc": "2027-01-19T17:45Z",
+     "date_cairo": "2027-01-19",
+     "time_cairo": "19:45",
+     "venue": "RAMS Park"
+    },
+    {
+     "id": "401915362",
+     "home": "أيك أثينا",
+     "away": "روما",
+     "kickoff_utc": "2027-01-19T20:00Z",
+     "date_cairo": "2027-01-19",
+     "time_cairo": "22:00",
+     "venue": "OPAP Arena"
+    },
+    {
+     "id": "401915279",
+     "home": "أستون فيلا",
+     "away": "بوروسيا دورتموند",
+     "kickoff_utc": "2027-01-19T20:00Z",
+     "date_cairo": "2027-01-19",
+     "time_cairo": "22:00",
+     "venue": "Villa Park"
+    },
+    {
+     "id": "401915278",
+     "home": "بورتو",
+     "away": "سلافيا براغ",
+     "kickoff_utc": "2027-01-19T20:00Z",
+     "date_cairo": "2027-01-19",
+     "time_cairo": "22:00",
+     "venue": "Estádio do Dragão"
+    },
+    {
+     "id": "401915360",
+     "home": "إنتر ميلان",
+     "away": "ليفربول",
+     "kickoff_utc": "2027-01-19T20:00Z",
+     "date_cairo": "2027-01-19",
+     "time_cairo": "22:00",
+     "venue": "San Siro"
+    }
+   ],
+   "results": [
+    {
+     "id": "401915367",
+     "home": "أرسنال",
+     "away": "ريال مدريد",
+     "kickoff_utc": "2026-12-09T20:00Z",
+     "date_cairo": "2026-12-09",
+     "time_cairo": "22:00",
+     "venue": "Emirates Stadium",
+     "score": {
+      "home": 2,
+      "away": 4
+     },
+     "goals": [
+      {
+       "minute": "2'",
+       "team": "ريال مدريد",
+       "player": "Kylian Mbappé",
+       "assist": "Yan Diomande",
+       "type": "goal"
+      },
+      {
+       "minute": "4'",
+       "team": "ريال مدريد",
+       "player": "Yan Diomande",
+       "assist": "Eduardo Camavinga",
+       "type": "goal"
+      },
+      {
+       "minute": "13'",
+       "team": "أرسنال",
+       "player": "Martin Ødegaard",
+       "assist": "Myles Lewis-Skelly",
+       "type": "goal"
+      },
+      {
+       "minute": "19'",
+       "team": "ريال مدريد",
+       "player": "Kylian Mbappé",
+       "assist": "Federico Valverde",
+       "type": "goal"
+      },
+      {
+       "minute": "38'",
+       "team": "أرسنال",
+       "player": "Viktor Gyökeres",
+       "assist": "Declan Rice",
+       "type": "goal"
+      },
+      {
+       "minute": "45'+3'",
+       "team": "ريال مدريد",
+       "player": "Jude Bellingham",
+       "assist": "Dean Huijsen",
+       "type": "goal"
+      }
+     ]
+    },
+    {
+     "id": "401915368",
+     "home": "بوروسيا دورتموند",
+     "away": "إنتر ميلان",
+     "kickoff_utc": "2026-12-09T20:00Z",
+     "date_cairo": "2026-12-09",
+     "time_cairo": "22:00",
+     "venue": "Signal Iduna Park",
+     "score": {
+      "home": 2,
+      "away": 1
+     },
+     "goals": [
+      {
+       "minute": "44'",
+       "team": "إنتر ميلان",
+       "player": "Federico Dimarco",
+       "assist": "Lautaro Martínez",
+       "type": "goal"
+      },
+      {
+       "minute": "63'",
+       "team": "بوروسيا دورتموند",
+       "player": "Serhou Guirassy",
+       "assist": "",
+       "type": "penalty"
+      },
+      {
+       "minute": "90'+5'",
+       "team": "بوروسيا دورتموند",
+       "player": "Maximilian Beier",
+       "assist": "Fábio Silva",
+       "type": "goal"
+      }
+     ]
+    },
+    {
+     "id": "401915281",
+     "home": "لاسك لينز",
+     "away": "فنربخشة",
+     "kickoff_utc": "2026-12-09T20:00Z",
+     "date_cairo": "2026-12-09",
+     "time_cairo": "22:00",
+     "venue": "Raiffeisen Arena (Linz)",
+     "score": {
+      "home": 2,
+      "away": 2
+     },
+     "goals": [
+      {
+       "minute": "26'",
+       "team": "فنربخشة",
+       "player": "Matteo Guendouzi",
+       "assist": "",
+       "type": "goal"
+      },
+      {
+       "minute": "58'",
+       "team": "لاسك لينز",
+       "player": "Samuel Adeniran",
+       "assist": "Robert Ljubicic",
+       "type": "goal"
+      },
+      {
+       "minute": "76'",
+       "team": "فنربخشة",
+       "player": "Mason Greenwood",
+       "assist": "Archie Brown",
+       "type": "goal"
+      },
+      {
+       "minute": "83'",
+       "team": "لاسك لينز",
+       "player": "Christoph Lang",
+       "assist": "",
+       "type": "goal"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "code": "SAU",
+   "name": "الدوري السعودي",
+   "country": "السعودية",
+   "fixtures": [
+    {
+     "id": "401900844",
+     "home": "الاتفاق",
+     "away": "الفيحاء",
+     "kickoff_utc": "2026-12-31T13:10Z",
+     "date_cairo": "2026-12-31",
+     "time_cairo": "15:10",
+     "venue": "Prince Mohammed Bin Fahd Stadium"
+    },
+    {
+     "id": "401900842",
+     "home": "الخلود",
+     "away": "الحزم",
+     "kickoff_utc": "2026-12-31T15:10Z",
+     "date_cairo": "2026-12-31",
+     "time_cairo": "17:10",
+     "venue": "Al-Hazm Club Stadium"
+    },
+    {
+     "id": "401900843",
+     "home": "الاتحاد",
+     "away": "التعاون",
+     "kickoff_utc": "2026-12-31T17:00Z",
+     "date_cairo": "2026-12-31",
+     "time_cairo": "19:00",
+     "venue": "Prince Abdullah Al-Faisal Stadium"
+    },
+    {
+     "id": "401900845",
+     "home": "أبها",
+     "away": "الفتح",
+     "kickoff_utc": "2027-01-01T12:50Z",
+     "date_cairo": "2027-01-01",
+     "time_cairo": "14:50",
+     "venue": "Prince Sultan bin Abdulaziz Sports City Stadium"
+    },
+    {
+     "id": "401900838",
+     "home": "نيوم",
+     "away": "الأهلي السعودي",
+     "kickoff_utc": "2027-01-01T14:00Z",
+     "date_cairo": "2027-01-01",
+     "time_cairo": "16:00",
+     "venue": "King Khalid Sport City Stadium"
+    },
+    {
+     "id": "401900840",
+     "home": "النصر",
+     "away": "الهلال",
+     "kickoff_utc": "2027-01-01T16:30Z",
+     "date_cairo": "2027-01-01",
+     "time_cairo": "18:30",
+     "venue": "Al-Awwal Park"
+    }
+   ],
+   "results": [
+    {
+     "id": "401900903",
+     "home": "الاتحاد",
+     "away": "الشباب",
+     "kickoff_utc": "2026-12-21T17:00Z",
+     "date_cairo": "2026-12-21",
+     "time_cairo": "19:00",
+     "venue": "Prince Abdullah Al-Faisal Stadium",
+     "score": {
+      "home": 4,
+      "away": 4
+     },
+     "goals": [
+      {
+       "minute": "4'",
+       "team": "الشباب",
+       "player": "Josh Brownhill",
+       "assist": "",
+       "type": "goal"
+      },
+      {
+       "minute": "13'",
+       "team": "الاتحاد",
+       "player": "Steven Bergwijn",
+       "assist": "",
+       "type": "goal"
+      },
+      {
+       "minute": "29'",
+       "team": "الشباب",
+       "player": "Yannick Carrasco",
+       "assist": "",
+       "type": "penalty"
+      },
+      {
+       "minute": "32'",
+       "team": "الاتحاد",
+       "player": "Youssef En-Nesyri",
+       "assist": "",
+       "type": "goal"
+      },
+      {
+       "minute": "44'",
+       "team": "الشباب",
+       "player": "Roger Martínez",
+       "assist": "",
+       "type": "goal"
+      },
+      {
+       "minute": "88'",
+       "team": "الاتحاد",
+       "player": "Saleh Al-Shehri",
+       "assist": "",
+       "type": "goal"
+      },
+      {
+       "minute": "90'",
+       "team": "الشباب",
+       "player": "Yannick Carrasco",
+       "assist": "",
+       "type": "goal"
+      },
+      {
+       "minute": "90'+4'",
+       "team": "الاتحاد",
+       "player": "George Ilenikhena",
+       "assist": "",
+       "type": "goal"
+      }
+     ]
+    },
+    {
+     "id": "401900900",
+     "home": "الرياض",
+     "away": "الهلال",
+     "kickoff_utc": "2026-12-21T14:45Z",
+     "date_cairo": "2026-12-21",
+     "time_cairo": "16:45",
+     "venue": "Prince Faisal bin Fahd Stadium",
+     "score": {
+      "home": 0,
+      "away": 4
+     },
+     "goals": [
+      {
+       "minute": "26'",
+       "team": "الهلال",
+       "player": "Mohamed Kanno",
+       "assist": "",
+       "type": "goal"
+      },
+      {
+       "minute": "43'",
+       "team": "الهلال",
+       "player": "Gabriel Martinelli",
+       "assist": "",
+       "type": "goal"
+      },
+      {
+       "minute": "45'+1'",
+       "team": "الهلال",
+       "player": "Ollie Watkins",
+       "assist": "",
+       "type": "goal"
+      },
+      {
+       "minute": "60'",
+       "team": "الهلال",
+       "player": "Theo Hernández",
+       "assist": "",
+       "type": "goal"
+      }
+     ]
+    },
+    {
+     "id": "401900846",
+     "home": "التعاون",
+     "away": "الفيصلي",
+     "kickoff_utc": "2026-12-18T14:45Z",
+     "date_cairo": "2026-12-18",
+     "time_cairo": "16:45",
+     "venue": "Al Taawon Club Stadium",
+     "score": {
+      "home": 2,
+      "away": 0
+     },
+     "goals": [
+      {
+       "minute": "45'",
+       "team": "التعاون",
+       "player": "Younes El Bahraoui",
+       "assist": "",
+       "type": "goal"
+      },
+      {
+       "minute": "49'",
+       "team": "التعاون",
+       "player": "Younes El Bahraoui",
        "assist": "",
        "type": "goal"
       }
