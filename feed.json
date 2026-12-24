@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated_at": "2026-12-24T19:20:00Z",
+ "generated_at": "2026-12-24T20:10:00Z",
  "matches": [
   {
    "id": "560699",
@@ -1931,6 +1931,69 @@
    "goals_video_fallback": "https://www.youtube.com/watch?v=RFzCUkhoKPw",
    "goals_thumbnail": "https://i.ytimg.com/vi/RFzCUkhoKPw/hqdefault.jpg",
    "goals_video_embeddable": true
+  },
+  {
+   "id": "375978",
+   "league": "EGY",
+   "league_name": "الدوري المصري",
+   "home": "سيراميكا كليوباترا",
+   "away": "الأهلي",
+   "kickoff_utc": "2026-12-24T18:00:00Z",
+   "status": "finished",
+   "score": {
+    "home": 2,
+    "away": 2
+   },
+   "analysis": {
+    "headline": "جراديشار بهدفين وبنشرقي يرد… سيراميكا والأهلي 2-2",
+    "body": "سيراميكا كليوباترا تعادل مع الأهلي 2-2 في الجولة 12 من الدوري المصري، بعدما كان متقدمًا بهدفين نظيفين.\n\nنيتس جراديشار سجل هدفين متتاليين في الدقيقتين 24 و29، ليدخل سيراميكا الشوط الثاني متقدمًا 2-0، قبل أن يرد أشرف بنشرقي بهدفين في الدقيقتين 51 و70 ليخرج الأهلي بنقطة من مباراة كان قريبًا من خسارتها.\n\nالأهلي دخل المباراة ثانيًا بـ26 نقطة، وسيراميكا رابعًا بـ20 نقطة، والنقطة ترفع رصيد كل منهما نقطة واحدة في صراع المراكز الأولى خلف بيراميدز المتصدر (34 نقطة).",
+    "key_points": [
+     "جراديشار هدفين: 24 و29",
+     "بنشرقي هدفين: 51 و70",
+     "الأهلي عاد من تأخره 0-2 إلى 2-2"
+    ],
+    "timeline": [
+     {
+      "minute": "24'",
+      "type": "goal",
+      "team": "سيراميكا كليوباترا",
+      "text": "نيتس جراديشار — 1-0"
+     },
+     {
+      "minute": "29'",
+      "type": "goal",
+      "team": "سيراميكا كليوباترا",
+      "text": "نيتس جراديشار — 2-0"
+     },
+     {
+      "minute": "51'",
+      "type": "goal",
+      "team": "الأهلي",
+      "text": "أشرف بنشرقي — 2-1"
+     },
+     {
+      "minute": "70'",
+      "type": "goal",
+      "team": "الأهلي",
+      "text": "أشرف بنشرقي — 2-2"
+     }
+    ],
+    "author": "تحليل أخبار الرياضة — من وقائع الماتش",
+    "updated_at": "2026-12-24T20:10:00Z"
+   },
+   "goals": [],
+   "highlights": {
+    "video_id": "kl6YGXSaiPc",
+    "embed_url": "https://www.youtube.com/embed/kl6YGXSaiPc",
+    "thumbnail_url": "https://i.ytimg.com/vi/kl6YGXSaiPc/hqdefault.jpg",
+    "source": "أون سبورت — القناة الرسمية",
+    "title": "سيراميكا كليوباترا 2-2 الأهلي — أهداف وملخص الماتش",
+    "embeddable": true
+   },
+   "goals_video": "https://www.youtube.com/embed/kl6YGXSaiPc",
+   "goals_video_fallback": "https://www.youtube.com/watch?v=kl6YGXSaiPc",
+   "goals_thumbnail": "https://i.ytimg.com/vi/kl6YGXSaiPc/hqdefault.jpg",
+   "goals_video_embeddable": true
   }
  ],
  "leagues": [
@@ -2770,22 +2833,6 @@
    "country": "مصر",
    "fixtures": [
     {
-     "id": "375978",
-     "home": "سيراميكا كليوباترا",
-     "away": "الأهلي",
-     "date_cairo": "2026-12-24",
-     "time_cairo": "20:00",
-     "venue": "استاد المقاولون العرب"
-    },
-    {
-     "id": "375977",
-     "home": "م.السويس بتروجت",
-     "away": "مودرن سبورت",
-     "date_cairo": "2026-12-24",
-     "time_cairo": "20:00",
-     "venue": "استاد السويس"
-    },
-    {
      "id": "375980",
      "home": "الشرقية إنبي",
      "away": "البنك الأهلي",
@@ -2816,136 +2863,147 @@
      "date_cairo": "2026-12-28",
      "time_cairo": "20:00",
      "venue": "استاد السلام"
+    },
+    {
+     "id": "375986",
+     "home": "طلائع الجيش",
+     "away": "سيراميكا كليوباترا",
+     "date_cairo": "2026-12-29",
+     "time_cairo": "17:00",
+     "venue": "استاد جهاز الرياضة العسكري"
+    },
+    {
+     "id": "375982",
+     "home": "زد",
+     "away": "سموحة",
+     "date_cairo": "2026-12-29",
+     "time_cairo": "20:00",
+     "venue": "استاد المقاولون العرب"
     }
    ],
    "results": [
     {
-     "id": "375975",
-     "home": "الزمالك",
-     "away": "طلائع الجيش",
-     "date_cairo": "2026-12-23",
+     "id": "375978",
+     "home": "سيراميكا كليوباترا",
+     "away": "الأهلي",
+     "date_cairo": "2026-12-24",
      "time_cairo": "20:00",
-     "kickoff_utc": "2026-12-23T18:00:00Z",
-     "venue": "استاد هيئة قناة السويس بالإسماعيلية",
+     "kickoff_utc": "2026-12-24T18:00:00Z",
+     "venue": "استاد المقاولون العرب",
      "score": {
-      "home": 1,
-      "away": 0
-     },
-     "goals": [
-      {
-       "minute": "37'",
-       "team": "الزمالك",
-       "player": "عدي الدباغ",
-       "assist": "",
-       "type": "goal"
-      }
-     ],
-     "goals_video": "https://www.youtube.com/embed/MoppvQSLnhU",
-     "goals_video_fallback": "https://www.youtube.com/watch?v=MoppvQSLnhU",
-     "goals_thumbnail": "https://i.ytimg.com/vi/MoppvQSLnhU/hqdefault.jpg",
-     "goals_video_embeddable": true,
-     "highlights": {
-      "video_id": "MoppvQSLnhU",
-      "embed_url": "https://www.youtube.com/embed/MoppvQSLnhU",
-      "thumbnail_url": "https://i.ytimg.com/vi/MoppvQSLnhU/hqdefault.jpg",
-      "source": "أون سبورت — القناة الرسمية",
-      "title": "الزمالك 1-0 طلائع الجيش — أهداف وملخص الماتش"
-     }
-    },
-    {
-     "id": "375974",
-     "home": "سموحة",
-     "away": "بيراميدز",
-     "date_cairo": "2026-12-23",
-     "time_cairo": "20:00",
-     "kickoff_utc": "2026-12-23T18:00:00Z",
-     "venue": "استاد برج العرب",
-     "score": {
-      "home": 0,
-      "away": 0
-     },
-     "goals": [],
-     "goals_video": "ملخص الأهداف لسه مش متاح",
-     "goals_video_fallback": "ملخص الأهداف لسه مش متاح",
-     "goals_thumbnail": "",
-     "goals_video_embeddable": false,
-     "goals_video_note": "ملخص الأهداف لسه مش متاح — أون سبورت نزّلت الماتش كامل بس، ومفيش فيديو أهداف رسمي للماتش ده.",
-     "highlights": null
-    },
-    {
-     "id": "375973",
-     "home": "المصري",
-     "away": "الجونة",
-     "date_cairo": "2026-12-23",
-     "time_cairo": "17:00",
-     "kickoff_utc": "2026-12-23T15:00:00Z",
-     "venue": "استاد السويس",
-     "score": {
-      "home": 5,
+      "home": 2,
       "away": 2
      },
      "goals": [
       {
-       "minute": "26'",
-       "team": "المصري",
-       "player": "السعداوي",
+       "minute": "24'",
+       "team": "سيراميكا كليوباترا",
+       "player": "نيتس جراديشار",
        "assist": "",
        "type": "goal"
       },
       {
-       "minute": "34'",
-       "team": "المصري",
-       "player": "سليمان",
+       "minute": "29'",
+       "team": "سيراميكا كليوباترا",
+       "player": "نيتس جراديشار",
        "assist": "",
        "type": "goal"
       },
       {
        "minute": "51'",
-       "team": "المصري",
-       "player": "سليمان",
+       "team": "الأهلي",
+       "player": "أشرف بنشرقي",
        "assist": "",
        "type": "goal"
       },
       {
-       "minute": "58'",
-       "team": "الجونة",
-       "player": "محمد رضا",
-       "assist": "",
-       "type": "goal"
-      },
-      {
-       "minute": "64'",
-       "team": "الجونة",
-       "player": "رضا صلاح",
-       "assist": "",
-       "type": "goal"
-      },
-      {
-       "minute": "69'",
-       "team": "المصري",
-       "player": "محسن",
-       "assist": "",
-       "type": "goal"
-      },
-      {
-       "minute": "82'",
-       "team": "المصري",
-       "player": "حسن",
+       "minute": "70'",
+       "team": "الأهلي",
+       "player": "أشرف بنشرقي",
        "assist": "",
        "type": "goal"
       }
      ],
-     "goals_video": "https://www.youtube.com/embed/uXUrFi9_FI4",
-     "goals_video_fallback": "https://www.youtube.com/watch?v=uXUrFi9_FI4",
-     "goals_thumbnail": "https://i.ytimg.com/vi/uXUrFi9_FI4/hqdefault.jpg",
-     "goals_video_embeddable": true,
      "highlights": {
-      "video_id": "uXUrFi9_FI4",
-      "embed_url": "https://www.youtube.com/embed/uXUrFi9_FI4",
-      "thumbnail_url": "https://i.ytimg.com/vi/uXUrFi9_FI4/hqdefault.jpg",
+      "video_id": "kl6YGXSaiPc",
+      "embed_url": "https://www.youtube.com/embed/kl6YGXSaiPc",
+      "thumbnail_url": "https://i.ytimg.com/vi/kl6YGXSaiPc/hqdefault.jpg",
       "source": "أون سبورت — القناة الرسمية",
-      "title": "المصري 5-2 الجونة — أهداف وملخص الماتش"
-     }
+      "title": "سيراميكا كليوباترا 2-2 الأهلي — أهداف وملخص الماتش",
+      "embeddable": true
+     },
+     "goals_video": "https://www.youtube.com/embed/kl6YGXSaiPc",
+     "goals_video_fallback": "https://www.youtube.com/watch?v=kl6YGXSaiPc",
+     "goals_thumbnail": "https://i.ytimg.com/vi/kl6YGXSaiPc/hqdefault.jpg",
+     "goals_video_embeddable": true
+    },
+    {
+     "id": "375977",
+     "home": "م.السويس بتروجت",
+     "away": "مودرن سبورت",
+     "date_cairo": "2026-12-24",
+     "time_cairo": "20:00",
+     "kickoff_utc": "2026-12-24T18:00:00Z",
+     "venue": "استاد السويس",
+     "score": {
+      "home": 0,
+      "away": 1
+     },
+     "goals": [
+      {
+       "minute": "38'",
+       "team": "مودرن سبورت",
+       "player": "علي فوزي",
+       "assist": "",
+       "type": "goal"
+      }
+     ],
+     "highlights": null,
+     "goals_video": "ملخص الأهداف لسه مش متاح",
+     "goals_video_fallback": "ملخص الأهداف لسه مش متاح",
+     "goals_thumbnail": "",
+     "goals_video_embeddable": false
+    },
+    {
+     "id": "375976",
+     "home": "الاتحاد السكندري",
+     "away": "زد",
+     "date_cairo": "2026-12-24",
+     "time_cairo": "17:00",
+     "kickoff_utc": "2026-12-24T15:00:00Z",
+     "venue": "استاد الإسكندرية",
+     "score": {
+      "home": 2,
+      "away": 0
+     },
+     "goals": [
+      {
+       "minute": "60'",
+       "team": "الاتحاد السكندري",
+       "player": "يسري وحيد",
+       "assist": "",
+       "type": "goal"
+      },
+      {
+       "minute": "81'",
+       "team": "الاتحاد السكندري",
+       "player": "محمد توني",
+       "assist": "",
+       "type": "goal"
+      }
+     ],
+     "highlights": {
+      "video_id": "NaJplwtkoD0",
+      "embed_url": "https://www.youtube.com/embed/NaJplwtkoD0",
+      "thumbnail_url": "https://i.ytimg.com/vi/NaJplwtkoD0/hqdefault.jpg",
+      "source": "أون سبورت — القناة الرسمية",
+      "title": "الاتحاد السكندري 2-0 زد — أهداف وملخص الماتش",
+      "embeddable": true
+     },
+     "goals_video": "https://www.youtube.com/embed/NaJplwtkoD0",
+     "goals_video_fallback": "https://www.youtube.com/watch?v=NaJplwtkoD0",
+     "goals_thumbnail": "https://i.ytimg.com/vi/NaJplwtkoD0/hqdefault.jpg",
+     "goals_video_embeddable": true
     }
    ]
   },
