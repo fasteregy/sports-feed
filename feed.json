@@ -428,12 +428,14 @@
     "embed_url": "https://www.youtube.com/embed/y4r-IIDVqWY",
     "thumbnail_url": "https://i.ytimg.com/vi/y4r-IIDVqWY/hqdefault.jpg",
     "source": "لاليجا — القناة الرسمية",
-    "title": "برشلونة 3-0 ريال سوسيداد — أهداف وملخص الماتش"
+    "title": "برشلونة 3-0 ريال سوسيداد — أهداف وملخص الماتش",
+    "embeddable": false,
+    "embed_note": "التضمين فشل عند المستخدم — الزرار بيفتح يوتيوب"
    },
    "goals_video": "https://www.youtube.com/embed/y4r-IIDVqWY",
    "goals_video_fallback": "https://www.youtube.com/watch?v=y4r-IIDVqWY",
    "goals_thumbnail": "https://i.ytimg.com/vi/y4r-IIDVqWY/hqdefault.jpg",
-   "goals_video_embeddable": true,
+   "goals_video_embeddable": false,
    "chances": [],
    "chances_video": "ملخص الفرص لسه مش متاح",
    "chances_video_fallback": null,
@@ -519,12 +521,14 @@
     "embed_url": "https://www.youtube.com/embed/md9r57AJI7g",
     "thumbnail_url": "https://i.ytimg.com/vi/md9r57AJI7g/hqdefault.jpg",
     "source": "ريال مدريد — القناة الرسمية",
-    "title": "ديبورتيفو 0-3 ريال مدريد — أهداف وملخص الماتش"
+    "title": "ديبورتيفو 0-3 ريال مدريد — أهداف وملخص الماتش",
+    "embeddable": false,
+    "embed_note": "التضمين فشل عند المستخدم — الزرار بيفتح يوتيوب"
    },
    "goals_video": "https://www.youtube.com/embed/md9r57AJI7g",
    "goals_video_fallback": "https://www.youtube.com/watch?v=md9r57AJI7g",
    "goals_thumbnail": "https://i.ytimg.com/vi/md9r57AJI7g/hqdefault.jpg",
-   "goals_video_embeddable": true,
+   "goals_video_embeddable": false,
    "chances": [
     {
      "minute": "1'",
@@ -3856,13 +3860,15 @@
      "goals_video": "https://www.youtube.com/embed/md9r57AJI7g",
      "goals_video_fallback": "https://www.youtube.com/watch?v=md9r57AJI7g",
      "goals_thumbnail": "https://i.ytimg.com/vi/md9r57AJI7g/hqdefault.jpg",
-     "goals_video_embeddable": true,
+     "goals_video_embeddable": false,
      "highlights": {
       "video_id": "md9r57AJI7g",
       "embed_url": "https://www.youtube.com/embed/md9r57AJI7g",
       "thumbnail_url": "https://i.ytimg.com/vi/md9r57AJI7g/hqdefault.jpg",
       "source": "ريال مدريد — القناة الرسمية",
-      "title": "ديبورتيفو 0-3 ريال مدريد — أهداف وملخص الماتش"
+      "title": "ديبورتيفو 0-3 ريال مدريد — أهداف وملخص الماتش",
+      "embeddable": false,
+      "embed_note": "التضمين فشل عند المستخدم — الزرار بيفتح يوتيوب"
      },
      "chances": [
       {
@@ -8362,13 +8368,15 @@
    "goals_video": "https://www.youtube.com/embed/md9r57AJI7g",
    "goals_video_fallback": "https://www.youtube.com/watch?v=md9r57AJI7g",
    "goals_thumbnail": "https://i.ytimg.com/vi/md9r57AJI7g/hqdefault.jpg",
-   "goals_video_embeddable": true,
+   "goals_video_embeddable": false,
    "highlights": {
     "video_id": "md9r57AJI7g",
     "embed_url": "https://www.youtube.com/embed/md9r57AJI7g",
     "thumbnail_url": "https://i.ytimg.com/vi/md9r57AJI7g/hqdefault.jpg",
     "source": "ريال مدريد — القناة الرسمية",
-    "title": "ديبورتيفو 0-3 ريال مدريد — أهداف وملخص الماتش"
+    "title": "ديبورتيفو 0-3 ريال مدريد — أهداف وملخص الماتش",
+    "embeddable": false,
+    "embed_note": "التضمين فشل عند المستخدم — الزرار بيفتح يوتيوب"
    },
    "chances": [
     {
