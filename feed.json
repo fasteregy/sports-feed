@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated_at": "2026-12-24T20:10:00Z",
+ "generated_at": "2026-12-24T20:43:59Z",
  "matches": [
   {
    "id": "560699",
@@ -2009,7 +2009,12 @@
      "kickoff_utc": "2026-12-26T12:30Z",
      "date_cairo": "2026-12-26",
      "time_cairo": "14:30",
-     "venue": "Villa Park"
+     "venue": "Villa Park",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     },
     {
      "id": "401879197",
@@ -2018,7 +2023,12 @@
      "kickoff_utc": "2026-12-26T15:00Z",
      "date_cairo": "2026-12-26",
      "time_cairo": "17:00",
-     "venue": "Hill Dickinson Stadium"
+     "venue": "Hill Dickinson Stadium",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     },
     {
      "id": "401878734",
@@ -2027,7 +2037,12 @@
      "kickoff_utc": "2026-12-26T15:00Z",
      "date_cairo": "2026-12-26",
      "time_cairo": "17:00",
-     "venue": "Craven Cottage"
+     "venue": "Craven Cottage",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     },
     {
      "id": "401879196",
@@ -2036,7 +2051,12 @@
      "kickoff_utc": "2026-12-26T15:00Z",
      "date_cairo": "2026-12-26",
      "time_cairo": "17:00",
-     "venue": "Portman Road"
+     "venue": "Portman Road",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     },
     {
      "id": "401878731",
@@ -2045,7 +2065,12 @@
      "kickoff_utc": "2026-12-26T15:00Z",
      "date_cairo": "2026-12-26",
      "time_cairo": "17:00",
-     "venue": "Tottenham Hotspur Stadium"
+     "venue": "Tottenham Hotspur Stadium",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     },
     {
      "id": "401878733",
@@ -2054,7 +2079,12 @@
      "kickoff_utc": "2026-12-26T17:30Z",
      "date_cairo": "2026-12-26",
      "time_cairo": "19:30",
-     "venue": "The MKM Stadium"
+     "venue": "The MKM Stadium",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     }
    ],
    "results": [
@@ -2096,7 +2126,85 @@
       "thumbnail_url": "https://i.ytimg.com/vi/Bok8A8zRau0/hqdefault.jpg",
       "source": "تشيلسي — القناة الرسمية",
       "title": "تشيلسي 0-2 أستون فيلا — أهداف وملخص الماتش"
-     }
+     },
+     "chances": [
+      {
+       "minute": "9'",
+       "player": "Pedro Neto",
+       "team": "تشيلسي",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "30'",
+       "player": "Morgan Rogers",
+       "team": "تشيلسي",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "31'",
+       "player": "Estêvão",
+       "team": "تشيلسي",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "41'",
+       "player": "Estêvão",
+       "team": "تشيلسي",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "63'",
+       "player": "Ian Maatsen",
+       "team": "أستون فيلا",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "74'",
+       "player": "Cole Palmer",
+       "team": "تشيلسي",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "80'",
+       "player": "Cole Palmer",
+       "team": "تشيلسي",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "45'+3'",
+       "player": "Alysson",
+       "team": "أستون فيلا",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "90'+2'",
+       "player": "Cole Palmer",
+       "team": "تشيلسي",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "90'+2'",
+       "player": "Danny Welbeck",
+       "team": "تشيلسي",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "90'+2'",
+       "player": "Estêvão",
+       "team": "تشيلسي",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "90'+4'",
+       "player": "Morgan Rogers",
+       "team": "تشيلسي",
+       "type": "على المرمى"
+      }
+     ],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "finished"
     },
     {
      "id": "401879204",
@@ -2157,7 +2265,85 @@
       "thumbnail_url": "https://i.ytimg.com/vi/q8cYJ7AG1v8/hqdefault.jpg",
       "source": "مانشستر يونايتد — القناة الرسمية",
       "title": "أرسنال 3-2 مانشستر يونايتد — أهداف وملخص الماتش"
-     }
+     },
+     "chances": [
+      {
+       "minute": "11'",
+       "player": "Bruno Guimarães",
+       "team": "أرسنال",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "16'",
+       "player": "Bruno Fernandes",
+       "team": "مانشستر يونايتد",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "17'",
+       "player": "Marcus Rashford",
+       "team": "مانشستر يونايتد",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "25'",
+       "player": "Mason Mount",
+       "team": "مانشستر يونايتد",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "25'",
+       "player": "Mason Mount",
+       "team": "مانشستر يونايتد",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "29'",
+       "player": "Piero Hincapié",
+       "team": "أرسنال",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "29'",
+       "player": "Noni Madueke",
+       "team": "أرسنال",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "30'",
+       "player": "Ezri Konsa",
+       "team": "أرسنال",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "43'",
+       "player": "Christos Tzolis",
+       "team": "أرسنال",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "44'",
+       "player": "Noni Madueke",
+       "team": "أرسنال",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "69'",
+       "player": "Marcus Rashford",
+       "team": "مانشستر يونايتد",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "71'",
+       "player": "Bruno Fernandes",
+       "team": "مانشستر يونايتد",
+       "type": "على المرمى"
+      }
+     ],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "finished"
     },
     {
      "id": "401878739",
@@ -2211,9 +2397,88 @@
       "thumbnail_url": "https://i.ytimg.com/vi/Tp4xTWFcYgs/hqdefault.jpg",
       "source": "إبسويتش تاون — القناة الرسمية",
       "title": "برايتون 4-0 إبسويتش تاون — أهداف وملخص الماتش"
-     }
+     },
+     "chances": [
+      {
+       "minute": "8'",
+       "player": "Charalambos Kostoulas",
+       "team": "برايتون",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "12'",
+       "player": "Jack Hinshelwood",
+       "team": "برايتون",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "17'",
+       "player": "Jack Hinshelwood",
+       "team": "برايتون",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "17'",
+       "player": "Pascal Gross",
+       "team": "برايتون",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "25'",
+       "player": "Fatawu Issahaku",
+       "team": "إبسويتش تاون",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "27'",
+       "player": "Jack Hinshelwood",
+       "team": "برايتون",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "40'",
+       "player": "Charalambos Kostoulas",
+       "team": "برايتون",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "50'",
+       "player": "Issa Diop",
+       "team": "إبسويتش تاون",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "50'",
+       "player": "Daizen Maeda",
+       "team": "إبسويتش تاون",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "53'",
+       "player": "Diego Gómez",
+       "team": "برايتون",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "74'",
+       "player": "Charalambos Kostoulas",
+       "team": "برايتون",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "78'",
+       "player": "Chuba Akpom",
+       "team": "إبسويتش تاون",
+       "type": "على المرمى"
+      }
+     ],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "finished"
     }
-   ]
+   ],
+   "live": []
   },
   {
    "code": "PD",
@@ -2227,7 +2492,12 @@
      "kickoff_utc": "2027-01-02T13:00Z",
      "date_cairo": "2027-01-02",
      "time_cairo": "15:00",
-     "venue": "Estadio de Vallecas"
+     "venue": "Estadio de Vallecas",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     },
     {
      "id": "401882753",
@@ -2236,7 +2506,12 @@
      "kickoff_utc": "2027-01-02T15:15Z",
      "date_cairo": "2027-01-02",
      "time_cairo": "17:15",
-     "venue": "Estadi Ciutat de València"
+     "venue": "Estadi Ciutat de València",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     },
     {
      "id": "401882748",
@@ -2245,7 +2520,12 @@
      "kickoff_utc": "2027-01-02T17:30Z",
      "date_cairo": "2027-01-02",
      "time_cairo": "19:30",
-     "venue": "Reale Arena"
+     "venue": "Reale Arena",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     },
     {
      "id": "401882754",
@@ -2254,7 +2534,12 @@
      "kickoff_utc": "2027-01-02T20:00Z",
      "date_cairo": "2027-01-02",
      "time_cairo": "22:00",
-     "venue": "RCDE Stadium"
+     "venue": "RCDE Stadium",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     },
     {
      "id": "401882747",
@@ -2263,7 +2548,12 @@
      "kickoff_utc": "2027-01-03T13:00Z",
      "date_cairo": "2027-01-03",
      "time_cairo": "15:00",
-     "venue": "Estadio de la Cerámica"
+     "venue": "Estadio de la Cerámica",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     },
     {
      "id": "401882749",
@@ -2272,7 +2562,12 @@
      "kickoff_utc": "2027-01-03T15:15Z",
      "date_cairo": "2027-01-03",
      "time_cairo": "17:15",
-     "venue": "Santiago Bernabéu"
+     "venue": "Santiago Bernabéu",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     }
    ],
    "results": [
@@ -2321,7 +2616,85 @@
       "thumbnail_url": "https://i.ytimg.com/vi/4Xh2J4SzQk8/hqdefault.jpg",
       "source": "لاليجا — القناة الرسمية",
       "title": "أتلتيك بيلباو 2-1 ريال بيتيس — أهداف وملخص الماتش"
-     }
+     },
+     "chances": [
+      {
+       "minute": "15'",
+       "player": "Oihan Sancet",
+       "team": "أتلتيك بيلباو",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "25'",
+       "player": "Nico Williams",
+       "team": "أتلتيك بيلباو",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "25'",
+       "player": "Robert Navarro",
+       "team": "أتلتيك بيلباو",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "31'",
+       "player": "Nico Williams",
+       "team": "أتلتيك بيلباو",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "32'",
+       "player": "Isco",
+       "team": "ريال بيتيس",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "35'",
+       "player": "Nico Williams",
+       "team": "أتلتيك بيلباو",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "36'",
+       "player": "Hugo Rincón",
+       "team": "أتلتيك بيلباو",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "37'",
+       "player": "Peio Canales",
+       "team": "أتلتيك بيلباو",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "42'",
+       "player": "Oihan Sancet",
+       "team": "أتلتيك بيلباو",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "85'",
+       "player": "Oihan Sancet",
+       "team": "أتلتيك بيلباو",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "90'",
+       "player": "Aitor Ruibal",
+       "team": "ريال بيتيس",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "90'+9'",
+       "player": "Rodrigo Riquelme",
+       "team": "ريال بيتيس",
+       "type": "على المرمى"
+      }
+     ],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "finished"
     },
     {
      "id": "401882763",
@@ -2368,7 +2741,85 @@
       "thumbnail_url": "https://i.ytimg.com/vi/md9r57AJI7g/hqdefault.jpg",
       "source": "ريال مدريد — القناة الرسمية",
       "title": "ديبورتيفو 0-3 ريال مدريد — أهداف وملخص الماتش"
-     }
+     },
+     "chances": [
+      {
+       "minute": "1'",
+       "player": "Kylian Mbappé",
+       "team": "ريال مدريد",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "3'",
+       "player": "Mario Soriano Carreno",
+       "team": "ديبورتيفو",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "4'",
+       "player": "Yan Diomande",
+       "team": "ريال مدريد",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "14'",
+       "player": "Bil Nsongo",
+       "team": "ديبورتيفو",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "18'",
+       "player": "Bil Nsongo",
+       "team": "ديبورتيفو",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "23'",
+       "player": "Giacomo Quagliata",
+       "team": "ديبورتيفو",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "23'",
+       "player": "Giacomo Quagliata",
+       "team": "ديبورتيفو",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "40'",
+       "player": "Pierre-Emerick Aubameyang",
+       "team": "ديبورتيفو",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "44'",
+       "player": "Jude Bellingham",
+       "team": "ريال مدريد",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "51'",
+       "player": "Giacomo Quagliata",
+       "team": "ديبورتيفو",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "75'",
+       "player": "Kylian Mbappé",
+       "team": "ريال مدريد",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "82'",
+       "player": "Marc Casadó",
+       "team": "ديبورتيفو",
+       "type": "على المرمى"
+      }
+     ],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "finished"
     },
     {
      "id": "401882766",
@@ -2408,9 +2859,88 @@
       "thumbnail_url": "https://i.ytimg.com/vi/0rOsyl858kw/hqdefault.jpg",
       "source": "لاليجا — القناة الرسمية",
       "title": "ألافيس 2-0 إلتشي — أهداف وملخص الماتش"
-     }
+     },
+     "chances": [
+      {
+       "minute": "5'",
+       "player": "Antonio Blanco",
+       "team": "ألافيس",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "6'",
+       "player": "Toni Martínez",
+       "team": "ألافيس",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "6'",
+       "player": "Pablo Ibáñez",
+       "team": "ألافيس",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "23'",
+       "player": "Lucas Boyé",
+       "team": "ألافيس",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "25'",
+       "player": "Pablo Ibáñez",
+       "team": "ألافيس",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "48'",
+       "player": "Pablo Ibáñez",
+       "team": "ألافيس",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "62'",
+       "player": "Fer Niño",
+       "team": "إلتشي",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "62'",
+       "player": "Martim Neto",
+       "team": "إلتشي",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "64'",
+       "player": "Lucas Boyé",
+       "team": "ألافيس",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "70'",
+       "player": "Abde Rebbach",
+       "team": "ألافيس",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "73'",
+       "player": "Abde Rebbach",
+       "team": "ألافيس",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "85'",
+       "player": "Abiel Osorio",
+       "team": "إلتشي",
+       "type": "على المرمى"
+      }
+     ],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "finished"
     }
-   ]
+   ],
+   "live": []
   },
   {
    "code": "SA",
@@ -2424,7 +2954,12 @@
      "kickoff_utc": "2027-01-02T11:30Z",
      "date_cairo": "2027-01-02",
      "time_cairo": "13:30",
-     "venue": "Unipol Domus"
+     "venue": "Unipol Domus",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     },
     {
      "id": "401875014",
@@ -2433,7 +2968,12 @@
      "kickoff_utc": "2027-01-02T14:00Z",
      "date_cairo": "2027-01-02",
      "time_cairo": "16:00",
-     "venue": "Stadio Artemio Franchi"
+     "venue": "Stadio Artemio Franchi",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     },
     {
      "id": "401875042",
@@ -2442,7 +2982,12 @@
      "kickoff_utc": "2027-01-02T14:00Z",
      "date_cairo": "2027-01-02",
      "time_cairo": "16:00",
-     "venue": "Stadio Olimpico Grande Torino"
+     "venue": "Stadio Olimpico Grande Torino",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     },
     {
      "id": "401875076",
@@ -2451,7 +2996,12 @@
      "kickoff_utc": "2027-01-02T17:00Z",
      "date_cairo": "2027-01-02",
      "time_cairo": "19:00",
-     "venue": "Olimpico"
+     "venue": "Olimpico",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     },
     {
      "id": "401874986",
@@ -2460,7 +3010,12 @@
      "kickoff_utc": "2027-01-02T19:45Z",
      "date_cairo": "2027-01-02",
      "time_cairo": "21:45",
-     "venue": "U-Power Stadium"
+     "venue": "U-Power Stadium",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     },
     {
      "id": "401874793",
@@ -2469,7 +3024,12 @@
      "kickoff_utc": "2027-01-03T11:30Z",
      "date_cairo": "2027-01-03",
      "time_cairo": "13:30",
-     "venue": "San Siro"
+     "venue": "San Siro",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     }
    ],
    "results": [
@@ -2525,7 +3085,85 @@
       "thumbnail_url": "https://i.ytimg.com/vi/GMQVzvfaQkw/hqdefault.jpg",
       "source": "الدوري الإيطالي — القناة الرسمية",
       "title": "أتالانتا 2-2 نابولي — أهداف وملخص الماتش"
-     }
+     },
+     "chances": [
+      {
+       "minute": "6'",
+       "player": "Nicola Zalewski",
+       "team": "أتالانتا",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "12'",
+       "player": "Nikola Krstovic",
+       "team": "أتالانتا",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "19'",
+       "player": "Charles De Ketelaere",
+       "team": "أتالانتا",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "34'",
+       "player": "Rasmus Højlund",
+       "team": "نابولي",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "38'",
+       "player": "Eljif Elmas",
+       "team": "أتالانتا",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "45'",
+       "player": "Noa Lang",
+       "team": "نابولي",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "56'",
+       "player": "Raoul Bellanova",
+       "team": "أتالانتا",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "64'",
+       "player": "Costantino Favasuli",
+       "team": "نابولي",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "76'",
+       "player": "Alisson Santos",
+       "team": "نابولي",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "84'",
+       "player": "Gianluca Gaetano",
+       "team": "أتالانتا",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "86'",
+       "player": "Leonardo Spinazzola",
+       "team": "نابولي",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "45'+5'",
+       "player": "Matteo Politano",
+       "team": "نابولي",
+       "type": "على المرمى"
+      }
+     ],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "finished"
     },
     {
      "id": "401875045",
@@ -2565,7 +3203,85 @@
       "thumbnail_url": "https://i.ytimg.com/vi/B9amJp_SV7U/hqdefault.jpg",
       "source": "الدوري الإيطالي — القناة الرسمية",
       "title": "جنوى 0-2 أودينيزي — أهداف وملخص الماتش"
-     }
+     },
+     "chances": [
+      {
+       "minute": "15'",
+       "player": "Junior Messias",
+       "team": "جنوى",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "28'",
+       "player": "Bayo Youssouf",
+       "team": "أودينيزي",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "37'",
+       "player": "Nicolò Zaniolo",
+       "team": "أودينيزي",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "42'",
+       "player": "Matteo Palma",
+       "team": "أودينيزي",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "51'",
+       "player": "Mikael Ellertsson",
+       "team": "جنوى",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "56'",
+       "player": "Nicolò Zaniolo",
+       "team": "أودينيزي",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "61'",
+       "player": "Jurgen Ekkelenkamp",
+       "team": "أودينيزي",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "62'",
+       "player": "Oumar Solet",
+       "team": "أودينيزي",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "66'",
+       "player": "Nicolò Zaniolo",
+       "team": "أودينيزي",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "72'",
+       "player": "Matteo Palma",
+       "team": "أودينيزي",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "82'",
+       "player": "Tommaso Baldanzi",
+       "team": "جنوى",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "83'",
+       "player": "Jurgen Ekkelenkamp",
+       "team": "أودينيزي",
+       "type": "على المرمى"
+      }
+     ],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "finished"
     },
     {
      "id": "401874785",
@@ -2598,9 +3314,88 @@
       "thumbnail_url": "https://i.ytimg.com/vi/jNS4rwrJ3MQ/hqdefault.jpg",
       "source": "الدوري الإيطالي — القناة الرسمية",
       "title": "تورينو 1-0 كالياري — أهداف وملخص الماتش"
-     }
+     },
+     "chances": [
+      {
+       "minute": "27'",
+       "player": "Ché Adams",
+       "team": "تورينو",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "28'",
+       "player": "Daniel Maldini",
+       "team": "كالياري",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "29'",
+       "player": "Giovanni Simeone",
+       "team": "تورينو",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "36'",
+       "player": "Gaetano Oristanio",
+       "team": "تورينو",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "43'",
+       "player": "Cesare Casadei",
+       "team": "تورينو",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "45'",
+       "player": "Giovanni Simeone",
+       "team": "تورينو",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "56'",
+       "player": "Cesare Casadei",
+       "team": "تورينو",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "65'",
+       "player": "Adam Obert",
+       "team": "كالياري",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "85'",
+       "player": "Adam Obert",
+       "team": "كالياري",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "89'",
+       "player": "Alessandro Romano",
+       "team": "كالياري",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "90'+2'",
+       "player": "Yanis Massolin",
+       "team": "كالياري",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "90'+5'",
+       "player": "Yanis Massolin",
+       "team": "كالياري",
+       "type": "على المرمى"
+      }
+     ],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "finished"
     }
-   ]
+   ],
+   "live": []
   },
   {
    "code": "BL1",
@@ -2614,7 +3409,12 @@
      "kickoff_utc": "2027-01-08T19:30Z",
      "date_cairo": "2027-01-08",
      "time_cairo": "21:30",
-     "venue": "Signal Iduna Park"
+     "venue": "Signal Iduna Park",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     },
     {
      "id": "401884688",
@@ -2623,7 +3423,12 @@
      "kickoff_utc": "2027-01-09T14:30Z",
      "date_cairo": "2027-01-09",
      "time_cairo": "16:30",
-     "venue": "Deutsche Bank Park"
+     "venue": "Deutsche Bank Park",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     },
     {
      "id": "401884685",
@@ -2632,7 +3437,12 @@
      "kickoff_utc": "2027-01-09T14:30Z",
      "date_cairo": "2027-01-09",
      "time_cairo": "16:30",
-     "venue": "RheinEnergieStadion"
+     "venue": "RheinEnergieStadion",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     },
     {
      "id": "401884683",
@@ -2641,7 +3451,12 @@
      "kickoff_utc": "2027-01-09T14:30Z",
      "date_cairo": "2027-01-09",
      "time_cairo": "16:30",
-     "venue": "Home Deluxe Arena"
+     "venue": "Home Deluxe Arena",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     },
     {
      "id": "401884689",
@@ -2650,7 +3465,12 @@
      "kickoff_utc": "2027-01-09T14:30Z",
      "date_cairo": "2027-01-09",
      "time_cairo": "16:30",
-     "venue": "PreZero Arena"
+     "venue": "PreZero Arena",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     },
     {
      "id": "401884690",
@@ -2659,7 +3479,12 @@
      "kickoff_utc": "2027-01-09T14:30Z",
      "date_cairo": "2027-01-09",
      "time_cairo": "16:30",
-     "venue": "MHPArena"
+     "venue": "MHPArena",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     }
    ],
    "results": [
@@ -2708,7 +3533,85 @@
       "thumbnail_url": "https://i.ytimg.com/vi/BEtKOwpf41s/hqdefault.jpg",
       "source": "البوندسليجا — القناة الرسمية",
       "title": "شالكه 2-1 مونشنغلادباخ — أهداف وملخص الماتش"
-     }
+     },
+     "chances": [
+      {
+       "minute": "6'",
+       "player": "Zento Uno",
+       "team": "بوروسيا مونشنغلادباخ",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "14'",
+       "player": "Hwang Hee-Chan",
+       "team": "شالكه",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "29'",
+       "player": "Florian Neuhaus",
+       "team": "بوروسيا مونشنغلادباخ",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "38'",
+       "player": "Franck Honorat",
+       "team": "بوروسيا مونشنغلادباخ",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "52'",
+       "player": "Soufian El-Faouzi",
+       "team": "شالكه",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "52'",
+       "player": "Tim Kleindienst",
+       "team": "بوروسيا مونشنغلادباخ",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "55'",
+       "player": "Joe Scally",
+       "team": "بوروسيا مونشنغلادباخ",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "56'",
+       "player": "Wael Mohya",
+       "team": "بوروسيا مونشنغلادباخ",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "69'",
+       "player": "Zento Uno",
+       "team": "بوروسيا مونشنغلادباخ",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "72'",
+       "player": "Soufian El-Faouzi",
+       "team": "شالكه",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "77'",
+       "player": "Joe Scally",
+       "team": "بوروسيا مونشنغلادباخ",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "82'",
+       "player": "Robin Hack",
+       "team": "بوروسيا مونشنغلادباخ",
+       "type": "على المرمى"
+      }
+     ],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "finished"
     },
     {
      "id": "401884694",
@@ -2776,7 +3679,85 @@
       "thumbnail_url": "https://i.ytimg.com/vi/qR4RD_9RRCs/hqdefault.jpg",
       "source": "البوندسليجا — القناة الرسمية",
       "title": "يونيون برلين 1-5 هوفنهايم — أهداف وملخص الماتش"
-     }
+     },
+     "chances": [
+      {
+       "minute": "3'",
+       "player": "Fisnik Asllani",
+       "team": "هوفنهايم",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "6'",
+       "player": "Adam Hlozek",
+       "team": "هوفنهايم",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "14'",
+       "player": "Fisnik Asllani",
+       "team": "هوفنهايم",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "14'",
+       "player": "Marvin Friedrich",
+       "team": "يونيون برلين",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "48'",
+       "player": "Zeno Van Den Bosch",
+       "team": "يونيون برلين",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "49'",
+       "player": "Leopold Querfeld",
+       "team": "يونيون برلين",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "49'",
+       "player": "Jeong Woo-Yeong",
+       "team": "يونيون برلين",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "51'",
+       "player": "András Schäfer",
+       "team": "يونيون برلين",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "58'",
+       "player": "Adam Daghim",
+       "team": "هوفنهايم",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "61'",
+       "player": "Fisnik Asllani",
+       "team": "هوفنهايم",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "68'",
+       "player": "Adam Hlozek",
+       "team": "هوفنهايم",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "85'",
+       "player": "Adam Daghim",
+       "team": "هوفنهايم",
+       "type": "على المرمى"
+      }
+     ],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "finished"
     },
     {
      "id": "401884697",
@@ -2823,9 +3804,88 @@
       "thumbnail_url": "https://i.ytimg.com/vi/OA_c_rJB9ls/hqdefault.jpg",
       "source": "البوندسليجا — القناة الرسمية",
       "title": "فريبورج 2-1 شتوتجارت — أهداف وملخص الماتش"
-     }
+     },
+     "chances": [
+      {
+       "minute": "4'",
+       "player": "Ermedin Demirovic",
+       "team": "شتوتجارت",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "19'",
+       "player": "Tiago Tomás",
+       "team": "شتوتجارت",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "24'",
+       "player": "Maximilian Eggestein",
+       "team": "فريبورج",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "27'",
+       "player": "Matthias Ginter",
+       "team": "فريبورج",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "48'",
+       "player": "Ermedin Demirovic",
+       "team": "شتوتجارت",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "52'",
+       "player": "Niklas Beste",
+       "team": "فريبورج",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "58'",
+       "player": "Finn Jeltsch",
+       "team": "شتوتجارت",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "77'",
+       "player": "Yuito Suzuki",
+       "team": "فريبورج",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "84'",
+       "player": "Dzenan Pejcinovic",
+       "team": "شتوتجارت",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "85'",
+       "player": "Max Rosenfelder",
+       "team": "فريبورج",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "45'+3'",
+       "player": "Yuito Suzuki",
+       "team": "فريبورج",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "90'+2'",
+       "player": "Keisuke Goto",
+       "team": "فريبورج",
+       "type": "على المرمى"
+      }
+     ],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "finished"
     }
-   ]
+   ],
+   "live": []
   },
   {
    "code": "EGY",
@@ -2838,7 +3898,12 @@
      "away": "البنك الأهلي",
      "date_cairo": "2026-12-27",
      "time_cairo": "17:00",
-     "venue": "استاد السلام"
+     "venue": "استاد السلام",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     },
     {
      "id": "375983",
@@ -2846,7 +3911,12 @@
      "away": "الزمالك",
      "date_cairo": "2026-12-27",
      "time_cairo": "20:00",
-     "venue": "استاد الدفاع الجوي"
+     "venue": "استاد الدفاع الجوي",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     },
     {
      "id": "375988",
@@ -2854,7 +3924,12 @@
      "away": "أبو قير للأسمدة",
      "date_cairo": "2026-12-28",
      "time_cairo": "17:00",
-     "venue": "استاد المقاولون العرب"
+     "venue": "استاد المقاولون العرب",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     },
     {
      "id": "375987",
@@ -2862,7 +3937,12 @@
      "away": "الاتحاد السكندري",
      "date_cairo": "2026-12-28",
      "time_cairo": "20:00",
-     "venue": "استاد السلام"
+     "venue": "استاد السلام",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     },
     {
      "id": "375986",
@@ -2870,7 +3950,12 @@
      "away": "سيراميكا كليوباترا",
      "date_cairo": "2026-12-29",
      "time_cairo": "17:00",
-     "venue": "استاد جهاز الرياضة العسكري"
+     "venue": "استاد جهاز الرياضة العسكري",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     },
     {
      "id": "375982",
@@ -2878,7 +3963,12 @@
      "away": "سموحة",
      "date_cairo": "2026-12-29",
      "time_cairo": "20:00",
-     "venue": "استاد المقاولون العرب"
+     "venue": "استاد المقاولون العرب",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     }
    ],
    "results": [
@@ -2935,7 +4025,12 @@
      "goals_video": "https://www.youtube.com/embed/kl6YGXSaiPc",
      "goals_video_fallback": "https://www.youtube.com/watch?v=kl6YGXSaiPc",
      "goals_thumbnail": "https://i.ytimg.com/vi/kl6YGXSaiPc/hqdefault.jpg",
-     "goals_video_embeddable": true
+     "goals_video_embeddable": true,
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "finished"
     },
     {
      "id": "375977",
@@ -2962,7 +4057,12 @@
      "goals_video": "ملخص الأهداف لسه مش متاح",
      "goals_video_fallback": "ملخص الأهداف لسه مش متاح",
      "goals_thumbnail": "",
-     "goals_video_embeddable": false
+     "goals_video_embeddable": false,
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "finished"
     },
     {
      "id": "375976",
@@ -3003,9 +4103,15 @@
      "goals_video": "https://www.youtube.com/embed/NaJplwtkoD0",
      "goals_video_fallback": "https://www.youtube.com/watch?v=NaJplwtkoD0",
      "goals_thumbnail": "https://i.ytimg.com/vi/NaJplwtkoD0/hqdefault.jpg",
-     "goals_video_embeddable": true
+     "goals_video_embeddable": true,
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "finished"
     }
-   ]
+   ],
+   "live": []
   },
   {
    "code": "CL",
@@ -3019,7 +4125,12 @@
      "kickoff_utc": "2027-01-19T17:45Z",
      "date_cairo": "2027-01-19",
      "time_cairo": "19:45",
-     "venue": "Aspmyra Stadion"
+     "venue": "Aspmyra Stadion",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     },
     {
      "id": "401915363",
@@ -3028,7 +4139,12 @@
      "kickoff_utc": "2027-01-19T17:45Z",
      "date_cairo": "2027-01-19",
      "time_cairo": "19:45",
-     "venue": "RAMS Park"
+     "venue": "RAMS Park",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     },
     {
      "id": "401915362",
@@ -3037,7 +4153,12 @@
      "kickoff_utc": "2027-01-19T20:00Z",
      "date_cairo": "2027-01-19",
      "time_cairo": "22:00",
-     "venue": "OPAP Arena"
+     "venue": "OPAP Arena",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     },
     {
      "id": "401915279",
@@ -3046,7 +4167,12 @@
      "kickoff_utc": "2027-01-19T20:00Z",
      "date_cairo": "2027-01-19",
      "time_cairo": "22:00",
-     "venue": "Villa Park"
+     "venue": "Villa Park",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     },
     {
      "id": "401915278",
@@ -3055,7 +4181,12 @@
      "kickoff_utc": "2027-01-19T20:00Z",
      "date_cairo": "2027-01-19",
      "time_cairo": "22:00",
-     "venue": "Estádio do Dragão"
+     "venue": "Estádio do Dragão",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     },
     {
      "id": "401915360",
@@ -3064,7 +4195,12 @@
      "kickoff_utc": "2027-01-19T20:00Z",
      "date_cairo": "2027-01-19",
      "time_cairo": "22:00",
-     "venue": "San Siro"
+     "venue": "San Siro",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     }
    ],
    "results": [
@@ -3134,7 +4270,85 @@
       "thumbnail_url": "https://i.ytimg.com/vi/ijx6_HKCjB4/hqdefault.jpg",
       "source": "ريال مدريد — القناة الرسمية",
       "title": "أرسنال 2-4 ريال مدريد — أهداف وملخص الماتش"
-     }
+     },
+     "chances": [
+      {
+       "minute": "9'",
+       "player": "Kylian Mbappé",
+       "team": "ريال مدريد",
+       "type": "خارج المرمى"
+      },
+      {
+       "minute": "18'",
+       "player": "Piero Hincapié",
+       "team": "أرسنال",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "18'",
+       "player": "Christos Tzolis",
+       "team": "أرسنال",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "42'",
+       "player": "Viktor Gyökeres",
+       "team": "أرسنال",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "43'",
+       "player": "Declan Rice",
+       "team": "أرسنال",
+       "type": "خارج المرمى"
+      },
+      {
+       "minute": "45'",
+       "player": "Noni Madueke",
+       "team": "أرسنال",
+       "type": "خارج المرمى"
+      },
+      {
+       "minute": "69'",
+       "player": "Bruno Guimarães",
+       "team": "أرسنال",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "69'",
+       "player": "Jude Bellingham",
+       "team": "ريال مدريد",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "45'+3'",
+       "player": "Dean Huijsen",
+       "team": "ريال مدريد",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "90'+2'",
+       "player": "Christos Tzolis",
+       "team": "أرسنال",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "90'+3'",
+       "player": "Kylian Mbappé",
+       "team": "ريال مدريد",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "90'+3'",
+       "player": "Bruno Guimarães",
+       "team": "أرسنال",
+       "type": "تسديدة مصدودة"
+      }
+     ],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "finished"
     },
     {
      "id": "401915368",
@@ -3181,7 +4395,85 @@
       "thumbnail_url": "https://i.ytimg.com/vi/KOY_RYyadUA/hqdefault.jpg",
       "source": "إنتر ميلان — القناة الرسمية",
       "title": "دورتموند 2-1 إنتر ميلان — أهداف وملخص الماتش"
-     }
+     },
+     "chances": [
+      {
+       "minute": "3'",
+       "player": "Carney Chukwuemeka",
+       "team": "بوروسيا دورتموند",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "4'",
+       "player": "Nico Schlotterbeck",
+       "team": "بوروسيا دورتموند",
+       "type": "خارج المرمى"
+      },
+      {
+       "minute": "26'",
+       "player": "Nicolò Barella",
+       "team": "إنتر ميلان",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "32'",
+       "player": "Felix Nmecha",
+       "team": "بوروسيا دورتموند",
+       "type": "خارج المرمى"
+      },
+      {
+       "minute": "33'",
+       "player": "Federico Dimarco",
+       "team": "إنتر ميلان",
+       "type": "خارج المرمى"
+      },
+      {
+       "minute": "36'",
+       "player": "Federico Dimarco",
+       "team": "إنتر ميلان",
+       "type": "خارج المرمى"
+      },
+      {
+       "minute": "38'",
+       "player": "Nico Schlotterbeck",
+       "team": "بوروسيا دورتموند",
+       "type": "خارج المرمى"
+      },
+      {
+       "minute": "50'",
+       "player": "Felix Nmecha",
+       "team": "بوروسيا دورتموند",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "75'",
+       "player": "Aleksandar Stankovic",
+       "team": "إنتر ميلان",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "75'",
+       "player": "Federico Dimarco",
+       "team": "إنتر ميلان",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "75'",
+       "player": "Federico Dimarco",
+       "team": "إنتر ميلان",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "84'",
+       "player": "Julian Ryerson",
+       "team": "بوروسيا دورتموند",
+       "type": "على المرمى"
+      }
+     ],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "finished"
     },
     {
      "id": "401915281",
@@ -3235,9 +4527,88 @@
       "thumbnail_url": "https://i.ytimg.com/vi/dVLqMGX0DAA/hqdefault.jpg",
       "source": "CBS Sports Golazo — ملخص دوري أبطال أوروبا",
       "title": "لاسك لينز 2-2 فنربخشة — أهداف وملخص الماتش"
-     }
+     },
+     "chances": [
+      {
+       "minute": "2'",
+       "player": "Vedat Muriqi",
+       "team": "فنربخشة",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "4'",
+       "player": "Mason Greenwood",
+       "team": "فنربخشة",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "14'",
+       "player": "Samuel Adeniran",
+       "team": "لاسك لينز",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "14'",
+       "player": "Alemão",
+       "team": "لاسك لينز",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "16'",
+       "player": "Mason Greenwood",
+       "team": "فنربخشة",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "22'",
+       "player": "Nene Dorgeles",
+       "team": "فنربخشة",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "22'",
+       "player": "Matteo Guendouzi",
+       "team": "فنربخشة",
+       "type": "تسديدة مصدودة"
+      },
+      {
+       "minute": "30'",
+       "player": "Nene Dorgeles",
+       "team": "فنربخشة",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "31'",
+       "player": "Sascha Horvath",
+       "team": "لاسك لينز",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "67'",
+       "player": "Samuel Adeniran",
+       "team": "لاسك لينز",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "82'",
+       "player": "Matteo Guendouzi",
+       "team": "فنربخشة",
+       "type": "على المرمى"
+      },
+      {
+       "minute": "83'",
+       "player": "Christoph Lang",
+       "team": "لاسك لينز",
+       "type": "على المرمى"
+      }
+     ],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "finished"
     }
-   ]
+   ],
+   "live": []
   },
   {
    "code": "SAU",
@@ -3251,7 +4622,12 @@
      "kickoff_utc": "2026-12-31T13:10Z",
      "date_cairo": "2026-12-31",
      "time_cairo": "15:10",
-     "venue": "Prince Mohammed Bin Fahd Stadium"
+     "venue": "Prince Mohammed Bin Fahd Stadium",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     },
     {
      "id": "401900842",
@@ -3260,7 +4636,12 @@
      "kickoff_utc": "2026-12-31T15:10Z",
      "date_cairo": "2026-12-31",
      "time_cairo": "17:10",
-     "venue": "Al-Hazm Club Stadium"
+     "venue": "Al-Hazm Club Stadium",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     },
     {
      "id": "401900843",
@@ -3269,7 +4650,12 @@
      "kickoff_utc": "2026-12-31T17:00Z",
      "date_cairo": "2026-12-31",
      "time_cairo": "19:00",
-     "venue": "Prince Abdullah Al-Faisal Stadium"
+     "venue": "Prince Abdullah Al-Faisal Stadium",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     },
     {
      "id": "401900845",
@@ -3278,7 +4664,12 @@
      "kickoff_utc": "2027-01-01T12:50Z",
      "date_cairo": "2027-01-01",
      "time_cairo": "14:50",
-     "venue": "Prince Sultan bin Abdulaziz Sports City Stadium"
+     "venue": "Prince Sultan bin Abdulaziz Sports City Stadium",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     },
     {
      "id": "401900838",
@@ -3287,7 +4678,12 @@
      "kickoff_utc": "2027-01-01T14:00Z",
      "date_cairo": "2027-01-01",
      "time_cairo": "16:00",
-     "venue": "King Khalid Sport City Stadium"
+     "venue": "King Khalid Sport City Stadium",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     },
     {
      "id": "401900840",
@@ -3296,7 +4692,12 @@
      "kickoff_utc": "2027-01-01T16:30Z",
      "date_cairo": "2027-01-01",
      "time_cairo": "18:30",
-     "venue": "Al-Awwal Park"
+     "venue": "Al-Awwal Park",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
     }
    ],
    "results": [
@@ -3380,7 +4781,12 @@
       "thumbnail_url": "https://i.ytimg.com/vi/QD80m632DcA/hqdefault.jpg",
       "source": "الدوري السعودي للمحترفين — القناة الرسمية",
       "title": "الاتحاد 4-4 الشباب — أهداف وملخص الماتش"
-     }
+     },
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "finished"
     },
     {
      "id": "401900900",
@@ -3434,7 +4840,12 @@
       "thumbnail_url": "https://i.ytimg.com/vi/IKv17y6mgKY/hqdefault.jpg",
       "source": "الهلال — القناة الرسمية",
       "title": "الرياض 0-4 الهلال — أهداف وملخص الماتش"
-     }
+     },
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "finished"
     },
     {
      "id": "401900846",
@@ -3474,9 +4885,2971 @@
       "thumbnail_url": "https://i.ytimg.com/vi/RFzCUkhoKPw/hqdefault.jpg",
       "source": "الدوري السعودي للمحترفين — القناة الرسمية",
       "title": "التعاون 2-0 الفيصلي — أهداف وملخص الماتش"
-     }
+     },
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "finished"
     }
-   ]
+   ],
+   "live": []
+  }
+ ],
+ "all_matches": [
+  {
+   "id": "375980",
+   "home": "الشرقية إنبي",
+   "away": "البنك الأهلي",
+   "date_cairo": "2026-12-27",
+   "time_cairo": "17:00",
+   "venue": "استاد السلام",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "EGY",
+   "league_name": "الدوري المصري"
+  },
+  {
+   "id": "375983",
+   "home": "بيراميدز",
+   "away": "الزمالك",
+   "date_cairo": "2026-12-27",
+   "time_cairo": "20:00",
+   "venue": "استاد الدفاع الجوي",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "EGY",
+   "league_name": "الدوري المصري"
+  },
+  {
+   "id": "375988",
+   "home": "المقاولون العرب",
+   "away": "أبو قير للأسمدة",
+   "date_cairo": "2026-12-28",
+   "time_cairo": "17:00",
+   "venue": "استاد المقاولون العرب",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "EGY",
+   "league_name": "الدوري المصري"
+  },
+  {
+   "id": "375987",
+   "home": "الأهلي",
+   "away": "الاتحاد السكندري",
+   "date_cairo": "2026-12-28",
+   "time_cairo": "20:00",
+   "venue": "استاد السلام",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "EGY",
+   "league_name": "الدوري المصري"
+  },
+  {
+   "id": "375986",
+   "home": "طلائع الجيش",
+   "away": "سيراميكا كليوباترا",
+   "date_cairo": "2026-12-29",
+   "time_cairo": "17:00",
+   "venue": "استاد جهاز الرياضة العسكري",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "EGY",
+   "league_name": "الدوري المصري"
+  },
+  {
+   "id": "375982",
+   "home": "زد",
+   "away": "سموحة",
+   "date_cairo": "2026-12-29",
+   "time_cairo": "20:00",
+   "venue": "استاد المقاولون العرب",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "EGY",
+   "league_name": "الدوري المصري"
+  },
+  {
+   "id": "401878737",
+   "home": "أستون فيلا",
+   "away": "ليدز يونايتد",
+   "kickoff_utc": "2026-12-26T12:30Z",
+   "date_cairo": "2026-12-26",
+   "time_cairo": "14:30",
+   "venue": "Villa Park",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "PL",
+   "league_name": "الدوري الإنجليزي"
+  },
+  {
+   "id": "401879197",
+   "home": "إيفرتون",
+   "away": "سندرلاند",
+   "kickoff_utc": "2026-12-26T15:00Z",
+   "date_cairo": "2026-12-26",
+   "time_cairo": "17:00",
+   "venue": "Hill Dickinson Stadium",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "PL",
+   "league_name": "الدوري الإنجليزي"
+  },
+  {
+   "id": "401878734",
+   "home": "فولهام",
+   "away": "برايتون",
+   "kickoff_utc": "2026-12-26T15:00Z",
+   "date_cairo": "2026-12-26",
+   "time_cairo": "17:00",
+   "venue": "Craven Cottage",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "PL",
+   "league_name": "الدوري الإنجليزي"
+  },
+  {
+   "id": "401879196",
+   "home": "إبسويتش تاون",
+   "away": "برينتفورد",
+   "kickoff_utc": "2026-12-26T15:00Z",
+   "date_cairo": "2026-12-26",
+   "time_cairo": "17:00",
+   "venue": "Portman Road",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "PL",
+   "league_name": "الدوري الإنجليزي"
+  },
+  {
+   "id": "401878731",
+   "home": "توتنهام",
+   "away": "بورنموث",
+   "kickoff_utc": "2026-12-26T15:00Z",
+   "date_cairo": "2026-12-26",
+   "time_cairo": "17:00",
+   "venue": "Tottenham Hotspur Stadium",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "PL",
+   "league_name": "الدوري الإنجليزي"
+  },
+  {
+   "id": "401878733",
+   "home": "هال سيتي",
+   "away": "ليفربول",
+   "kickoff_utc": "2026-12-26T17:30Z",
+   "date_cairo": "2026-12-26",
+   "time_cairo": "19:30",
+   "venue": "The MKM Stadium",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "PL",
+   "league_name": "الدوري الإنجليزي"
+  },
+  {
+   "id": "401900844",
+   "home": "الاتفاق",
+   "away": "الفيحاء",
+   "kickoff_utc": "2026-12-31T13:10Z",
+   "date_cairo": "2026-12-31",
+   "time_cairo": "15:10",
+   "venue": "Prince Mohammed Bin Fahd Stadium",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "SAU",
+   "league_name": "الدوري السعودي"
+  },
+  {
+   "id": "401900842",
+   "home": "الخلود",
+   "away": "الحزم",
+   "kickoff_utc": "2026-12-31T15:10Z",
+   "date_cairo": "2026-12-31",
+   "time_cairo": "17:10",
+   "venue": "Al-Hazm Club Stadium",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "SAU",
+   "league_name": "الدوري السعودي"
+  },
+  {
+   "id": "401900843",
+   "home": "الاتحاد",
+   "away": "التعاون",
+   "kickoff_utc": "2026-12-31T17:00Z",
+   "date_cairo": "2026-12-31",
+   "time_cairo": "19:00",
+   "venue": "Prince Abdullah Al-Faisal Stadium",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "SAU",
+   "league_name": "الدوري السعودي"
+  },
+  {
+   "id": "401900845",
+   "home": "أبها",
+   "away": "الفتح",
+   "kickoff_utc": "2027-01-01T12:50Z",
+   "date_cairo": "2027-01-01",
+   "time_cairo": "14:50",
+   "venue": "Prince Sultan bin Abdulaziz Sports City Stadium",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "SAU",
+   "league_name": "الدوري السعودي"
+  },
+  {
+   "id": "401900838",
+   "home": "نيوم",
+   "away": "الأهلي السعودي",
+   "kickoff_utc": "2027-01-01T14:00Z",
+   "date_cairo": "2027-01-01",
+   "time_cairo": "16:00",
+   "venue": "King Khalid Sport City Stadium",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "SAU",
+   "league_name": "الدوري السعودي"
+  },
+  {
+   "id": "401900840",
+   "home": "النصر",
+   "away": "الهلال",
+   "kickoff_utc": "2027-01-01T16:30Z",
+   "date_cairo": "2027-01-01",
+   "time_cairo": "18:30",
+   "venue": "Al-Awwal Park",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "SAU",
+   "league_name": "الدوري السعودي"
+  },
+  {
+   "id": "401875057",
+   "home": "كالياري",
+   "away": "جنوى",
+   "kickoff_utc": "2027-01-02T11:30Z",
+   "date_cairo": "2027-01-02",
+   "time_cairo": "13:30",
+   "venue": "Unipol Domus",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "SA",
+   "league_name": "الدوري الإيطالي"
+  },
+  {
+   "id": "401882750",
+   "home": "رايو فايكانو",
+   "away": "أتلتيكو مدريد",
+   "kickoff_utc": "2027-01-02T13:00Z",
+   "date_cairo": "2027-01-02",
+   "time_cairo": "15:00",
+   "venue": "Estadio de Vallecas",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "PD",
+   "league_name": "الدوري الإسباني"
+  },
+  {
+   "id": "401875014",
+   "home": "فيورنتينا",
+   "away": "لاتسيو",
+   "kickoff_utc": "2027-01-02T14:00Z",
+   "date_cairo": "2027-01-02",
+   "time_cairo": "16:00",
+   "venue": "Stadio Artemio Franchi",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "SA",
+   "league_name": "الدوري الإيطالي"
+  },
+  {
+   "id": "401875042",
+   "home": "تورينو",
+   "away": "فينيسيا",
+   "kickoff_utc": "2027-01-02T14:00Z",
+   "date_cairo": "2027-01-02",
+   "time_cairo": "16:00",
+   "venue": "Stadio Olimpico Grande Torino",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "SA",
+   "league_name": "الدوري الإيطالي"
+  },
+  {
+   "id": "401882753",
+   "home": "ليفانتي",
+   "away": "فالنسيا",
+   "kickoff_utc": "2027-01-02T15:15Z",
+   "date_cairo": "2027-01-02",
+   "time_cairo": "17:15",
+   "venue": "Estadi Ciutat de València",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "PD",
+   "league_name": "الدوري الإسباني"
+  },
+  {
+   "id": "401875076",
+   "home": "روما",
+   "away": "فروزينوني",
+   "kickoff_utc": "2027-01-02T17:00Z",
+   "date_cairo": "2027-01-02",
+   "time_cairo": "19:00",
+   "venue": "Olimpico",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "SA",
+   "league_name": "الدوري الإيطالي"
+  },
+  {
+   "id": "401882748",
+   "home": "ريال سوسيداد",
+   "away": "أوساسونا",
+   "kickoff_utc": "2027-01-02T17:30Z",
+   "date_cairo": "2027-01-02",
+   "time_cairo": "19:30",
+   "venue": "Reale Arena",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "PD",
+   "league_name": "الدوري الإسباني"
+  },
+  {
+   "id": "401874986",
+   "home": "مونزا",
+   "away": "ميلان",
+   "kickoff_utc": "2027-01-02T19:45Z",
+   "date_cairo": "2027-01-02",
+   "time_cairo": "21:45",
+   "venue": "U-Power Stadium",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "SA",
+   "league_name": "الدوري الإيطالي"
+  },
+  {
+   "id": "401882754",
+   "home": "إسبانيول",
+   "away": "برشلونة",
+   "kickoff_utc": "2027-01-02T20:00Z",
+   "date_cairo": "2027-01-02",
+   "time_cairo": "22:00",
+   "venue": "RCDE Stadium",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "PD",
+   "league_name": "الدوري الإسباني"
+  },
+  {
+   "id": "401874793",
+   "home": "إنتر ميلان",
+   "away": "ساسولو",
+   "kickoff_utc": "2027-01-03T11:30Z",
+   "date_cairo": "2027-01-03",
+   "time_cairo": "13:30",
+   "venue": "San Siro",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "SA",
+   "league_name": "الدوري الإيطالي"
+  },
+  {
+   "id": "401882747",
+   "home": "فياريال",
+   "away": "إشبيلية",
+   "kickoff_utc": "2027-01-03T13:00Z",
+   "date_cairo": "2027-01-03",
+   "time_cairo": "15:00",
+   "venue": "Estadio de la Cerámica",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "PD",
+   "league_name": "الدوري الإسباني"
+  },
+  {
+   "id": "401882749",
+   "home": "ريال مدريد",
+   "away": "خيتافي",
+   "kickoff_utc": "2027-01-03T15:15Z",
+   "date_cairo": "2027-01-03",
+   "time_cairo": "17:15",
+   "venue": "Santiago Bernabéu",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "PD",
+   "league_name": "الدوري الإسباني"
+  },
+  {
+   "id": "401884691",
+   "home": "بوروسيا دورتموند",
+   "away": "ماينز",
+   "kickoff_utc": "2027-01-08T19:30Z",
+   "date_cairo": "2027-01-08",
+   "time_cairo": "21:30",
+   "venue": "Signal Iduna Park",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "BL1",
+   "league_name": "الدوري الألماني"
+  },
+  {
+   "id": "401884688",
+   "home": "آينتراخت فرانكفورت",
+   "away": "شالكه",
+   "kickoff_utc": "2027-01-09T14:30Z",
+   "date_cairo": "2027-01-09",
+   "time_cairo": "16:30",
+   "venue": "Deutsche Bank Park",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "BL1",
+   "league_name": "الدوري الألماني"
+  },
+  {
+   "id": "401884685",
+   "home": "كولونيا",
+   "away": "فريبورج",
+   "kickoff_utc": "2027-01-09T14:30Z",
+   "date_cairo": "2027-01-09",
+   "time_cairo": "16:30",
+   "venue": "RheinEnergieStadion",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "BL1",
+   "league_name": "الدوري الألماني"
+  },
+  {
+   "id": "401884683",
+   "home": "بادربورن",
+   "away": "لايبزيج",
+   "kickoff_utc": "2027-01-09T14:30Z",
+   "date_cairo": "2027-01-09",
+   "time_cairo": "16:30",
+   "venue": "Home Deluxe Arena",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "BL1",
+   "league_name": "الدوري الألماني"
+  },
+  {
+   "id": "401884689",
+   "home": "هوفنهايم",
+   "away": "إلفرسبيرج",
+   "kickoff_utc": "2027-01-09T14:30Z",
+   "date_cairo": "2027-01-09",
+   "time_cairo": "16:30",
+   "venue": "PreZero Arena",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "BL1",
+   "league_name": "الدوري الألماني"
+  },
+  {
+   "id": "401884690",
+   "home": "شتوتجارت",
+   "away": "أوجسبورج",
+   "kickoff_utc": "2027-01-09T14:30Z",
+   "date_cairo": "2027-01-09",
+   "time_cairo": "16:30",
+   "venue": "MHPArena",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "BL1",
+   "league_name": "الدوري الألماني"
+  },
+  {
+   "id": "401915364",
+   "home": "بودو جليمت",
+   "away": "أتلتيكو مدريد",
+   "kickoff_utc": "2027-01-19T17:45Z",
+   "date_cairo": "2027-01-19",
+   "time_cairo": "19:45",
+   "venue": "Aspmyra Stadion",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "CL",
+   "league_name": "دوري أبطال أوروبا"
+  },
+  {
+   "id": "401915363",
+   "home": "غلطة سراي",
+   "away": "فينورد",
+   "kickoff_utc": "2027-01-19T17:45Z",
+   "date_cairo": "2027-01-19",
+   "time_cairo": "19:45",
+   "venue": "RAMS Park",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "CL",
+   "league_name": "دوري أبطال أوروبا"
+  },
+  {
+   "id": "401915362",
+   "home": "أيك أثينا",
+   "away": "روما",
+   "kickoff_utc": "2027-01-19T20:00Z",
+   "date_cairo": "2027-01-19",
+   "time_cairo": "22:00",
+   "venue": "OPAP Arena",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "CL",
+   "league_name": "دوري أبطال أوروبا"
+  },
+  {
+   "id": "401915279",
+   "home": "أستون فيلا",
+   "away": "بوروسيا دورتموند",
+   "kickoff_utc": "2027-01-19T20:00Z",
+   "date_cairo": "2027-01-19",
+   "time_cairo": "22:00",
+   "venue": "Villa Park",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "CL",
+   "league_name": "دوري أبطال أوروبا"
+  },
+  {
+   "id": "401915278",
+   "home": "بورتو",
+   "away": "سلافيا براغ",
+   "kickoff_utc": "2027-01-19T20:00Z",
+   "date_cairo": "2027-01-19",
+   "time_cairo": "22:00",
+   "venue": "Estádio do Dragão",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "CL",
+   "league_name": "دوري أبطال أوروبا"
+  },
+  {
+   "id": "401915360",
+   "home": "إنتر ميلان",
+   "away": "ليفربول",
+   "kickoff_utc": "2027-01-19T20:00Z",
+   "date_cairo": "2027-01-19",
+   "time_cairo": "22:00",
+   "venue": "San Siro",
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "upcoming",
+   "league": "CL",
+   "league_name": "دوري أبطال أوروبا"
+  },
+  {
+   "id": "401900846",
+   "home": "التعاون",
+   "away": "الفيصلي",
+   "kickoff_utc": "2026-12-18T14:45Z",
+   "date_cairo": "2026-12-18",
+   "time_cairo": "16:45",
+   "venue": "Al Taawon Club Stadium",
+   "score": {
+    "home": 2,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "45'",
+     "team": "التعاون",
+     "player": "Younes El Bahraoui",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "49'",
+     "team": "التعاون",
+     "player": "Younes El Bahraoui",
+     "assist": "",
+     "type": "goal"
+    }
+   ],
+   "goals_video": "https://www.youtube.com/embed/RFzCUkhoKPw",
+   "goals_video_fallback": "https://www.youtube.com/watch?v=RFzCUkhoKPw",
+   "goals_thumbnail": "https://i.ytimg.com/vi/RFzCUkhoKPw/hqdefault.jpg",
+   "goals_video_embeddable": true,
+   "highlights": {
+    "video_id": "RFzCUkhoKPw",
+    "embed_url": "https://www.youtube.com/embed/RFzCUkhoKPw",
+    "thumbnail_url": "https://i.ytimg.com/vi/RFzCUkhoKPw/hqdefault.jpg",
+    "source": "الدوري السعودي للمحترفين — القناة الرسمية",
+    "title": "التعاون 2-0 الفيصلي — أهداف وملخص الماتش"
+   },
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "finished",
+   "league": "SAU",
+   "league_name": "الدوري السعودي"
+  },
+  {
+   "id": "401900900",
+   "home": "الرياض",
+   "away": "الهلال",
+   "kickoff_utc": "2026-12-21T14:45Z",
+   "date_cairo": "2026-12-21",
+   "time_cairo": "16:45",
+   "venue": "Prince Faisal bin Fahd Stadium",
+   "score": {
+    "home": 0,
+    "away": 4
+   },
+   "goals": [
+    {
+     "minute": "26'",
+     "team": "الهلال",
+     "player": "Mohamed Kanno",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "43'",
+     "team": "الهلال",
+     "player": "Gabriel Martinelli",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "45'+1'",
+     "team": "الهلال",
+     "player": "Ollie Watkins",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "60'",
+     "team": "الهلال",
+     "player": "Theo Hernández",
+     "assist": "",
+     "type": "goal"
+    }
+   ],
+   "goals_video": "https://www.youtube.com/embed/IKv17y6mgKY",
+   "goals_video_fallback": "https://www.youtube.com/watch?v=IKv17y6mgKY",
+   "goals_thumbnail": "https://i.ytimg.com/vi/IKv17y6mgKY/hqdefault.jpg",
+   "goals_video_embeddable": true,
+   "highlights": {
+    "video_id": "IKv17y6mgKY",
+    "embed_url": "https://www.youtube.com/embed/IKv17y6mgKY",
+    "thumbnail_url": "https://i.ytimg.com/vi/IKv17y6mgKY/hqdefault.jpg",
+    "source": "الهلال — القناة الرسمية",
+    "title": "الرياض 0-4 الهلال — أهداف وملخص الماتش"
+   },
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "finished",
+   "league": "SAU",
+   "league_name": "الدوري السعودي"
+  },
+  {
+   "id": "401900903",
+   "home": "الاتحاد",
+   "away": "الشباب",
+   "kickoff_utc": "2026-12-21T17:00Z",
+   "date_cairo": "2026-12-21",
+   "time_cairo": "19:00",
+   "venue": "Prince Abdullah Al-Faisal Stadium",
+   "score": {
+    "home": 4,
+    "away": 4
+   },
+   "goals": [
+    {
+     "minute": "4'",
+     "team": "الشباب",
+     "player": "Josh Brownhill",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "13'",
+     "team": "الاتحاد",
+     "player": "Steven Bergwijn",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "29'",
+     "team": "الشباب",
+     "player": "Yannick Carrasco",
+     "assist": "",
+     "type": "penalty"
+    },
+    {
+     "minute": "32'",
+     "team": "الاتحاد",
+     "player": "Youssef En-Nesyri",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "44'",
+     "team": "الشباب",
+     "player": "Roger Martínez",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "88'",
+     "team": "الاتحاد",
+     "player": "Saleh Al-Shehri",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "90'",
+     "team": "الشباب",
+     "player": "Yannick Carrasco",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "90'+4'",
+     "team": "الاتحاد",
+     "player": "George Ilenikhena",
+     "assist": "",
+     "type": "goal"
+    }
+   ],
+   "goals_video": "https://www.youtube.com/embed/QD80m632DcA",
+   "goals_video_fallback": "https://www.youtube.com/watch?v=QD80m632DcA",
+   "goals_thumbnail": "https://i.ytimg.com/vi/QD80m632DcA/hqdefault.jpg",
+   "goals_video_embeddable": true,
+   "highlights": {
+    "video_id": "QD80m632DcA",
+    "embed_url": "https://www.youtube.com/embed/QD80m632DcA",
+    "thumbnail_url": "https://i.ytimg.com/vi/QD80m632DcA/hqdefault.jpg",
+    "source": "الدوري السعودي للمحترفين — القناة الرسمية",
+    "title": "الاتحاد 4-4 الشباب — أهداف وملخص الماتش"
+   },
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "finished",
+   "league": "SAU",
+   "league_name": "الدوري السعودي"
+  },
+  {
+   "id": "401915281",
+   "home": "لاسك لينز",
+   "away": "فنربخشة",
+   "kickoff_utc": "2026-12-09T20:00Z",
+   "date_cairo": "2026-12-09",
+   "time_cairo": "22:00",
+   "venue": "Raiffeisen Arena (Linz)",
+   "score": {
+    "home": 2,
+    "away": 2
+   },
+   "goals": [
+    {
+     "minute": "26'",
+     "team": "فنربخشة",
+     "player": "Matteo Guendouzi",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "58'",
+     "team": "لاسك لينز",
+     "player": "Samuel Adeniran",
+     "assist": "Robert Ljubicic",
+     "type": "goal"
+    },
+    {
+     "minute": "76'",
+     "team": "فنربخشة",
+     "player": "Mason Greenwood",
+     "assist": "Archie Brown",
+     "type": "goal"
+    },
+    {
+     "minute": "83'",
+     "team": "لاسك لينز",
+     "player": "Christoph Lang",
+     "assist": "",
+     "type": "goal"
+    }
+   ],
+   "goals_video": "https://www.youtube.com/embed/dVLqMGX0DAA",
+   "goals_video_fallback": "https://www.youtube.com/watch?v=dVLqMGX0DAA",
+   "goals_thumbnail": "https://i.ytimg.com/vi/dVLqMGX0DAA/hqdefault.jpg",
+   "goals_video_embeddable": true,
+   "highlights": {
+    "video_id": "dVLqMGX0DAA",
+    "embed_url": "https://www.youtube.com/embed/dVLqMGX0DAA",
+    "thumbnail_url": "https://i.ytimg.com/vi/dVLqMGX0DAA/hqdefault.jpg",
+    "source": "CBS Sports Golazo — ملخص دوري أبطال أوروبا",
+    "title": "لاسك لينز 2-2 فنربخشة — أهداف وملخص الماتش"
+   },
+   "chances": [
+    {
+     "minute": "2'",
+     "player": "Vedat Muriqi",
+     "team": "فنربخشة",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "4'",
+     "player": "Mason Greenwood",
+     "team": "فنربخشة",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "14'",
+     "player": "Samuel Adeniran",
+     "team": "لاسك لينز",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "14'",
+     "player": "Alemão",
+     "team": "لاسك لينز",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "16'",
+     "player": "Mason Greenwood",
+     "team": "فنربخشة",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "22'",
+     "player": "Nene Dorgeles",
+     "team": "فنربخشة",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "22'",
+     "player": "Matteo Guendouzi",
+     "team": "فنربخشة",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "30'",
+     "player": "Nene Dorgeles",
+     "team": "فنربخشة",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "31'",
+     "player": "Sascha Horvath",
+     "team": "لاسك لينز",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "67'",
+     "player": "Samuel Adeniran",
+     "team": "لاسك لينز",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "82'",
+     "player": "Matteo Guendouzi",
+     "team": "فنربخشة",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "83'",
+     "player": "Christoph Lang",
+     "team": "لاسك لينز",
+     "type": "على المرمى"
+    }
+   ],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "finished",
+   "league": "CL",
+   "league_name": "دوري أبطال أوروبا"
+  },
+  {
+   "id": "401915368",
+   "home": "بوروسيا دورتموند",
+   "away": "إنتر ميلان",
+   "kickoff_utc": "2026-12-09T20:00Z",
+   "date_cairo": "2026-12-09",
+   "time_cairo": "22:00",
+   "venue": "Signal Iduna Park",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
+   "goals": [
+    {
+     "minute": "44'",
+     "team": "إنتر ميلان",
+     "player": "Federico Dimarco",
+     "assist": "Lautaro Martínez",
+     "type": "goal"
+    },
+    {
+     "minute": "63'",
+     "team": "بوروسيا دورتموند",
+     "player": "Serhou Guirassy",
+     "assist": "",
+     "type": "penalty"
+    },
+    {
+     "minute": "90'+5'",
+     "team": "بوروسيا دورتموند",
+     "player": "Maximilian Beier",
+     "assist": "Fábio Silva",
+     "type": "goal"
+    }
+   ],
+   "goals_video": "https://www.youtube.com/embed/KOY_RYyadUA",
+   "goals_video_fallback": "https://www.youtube.com/watch?v=KOY_RYyadUA",
+   "goals_thumbnail": "https://i.ytimg.com/vi/KOY_RYyadUA/hqdefault.jpg",
+   "goals_video_embeddable": true,
+   "highlights": {
+    "video_id": "KOY_RYyadUA",
+    "embed_url": "https://www.youtube.com/embed/KOY_RYyadUA",
+    "thumbnail_url": "https://i.ytimg.com/vi/KOY_RYyadUA/hqdefault.jpg",
+    "source": "إنتر ميلان — القناة الرسمية",
+    "title": "دورتموند 2-1 إنتر ميلان — أهداف وملخص الماتش"
+   },
+   "chances": [
+    {
+     "minute": "3'",
+     "player": "Carney Chukwuemeka",
+     "team": "بوروسيا دورتموند",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "4'",
+     "player": "Nico Schlotterbeck",
+     "team": "بوروسيا دورتموند",
+     "type": "خارج المرمى"
+    },
+    {
+     "minute": "26'",
+     "player": "Nicolò Barella",
+     "team": "إنتر ميلان",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "32'",
+     "player": "Felix Nmecha",
+     "team": "بوروسيا دورتموند",
+     "type": "خارج المرمى"
+    },
+    {
+     "minute": "33'",
+     "player": "Federico Dimarco",
+     "team": "إنتر ميلان",
+     "type": "خارج المرمى"
+    },
+    {
+     "minute": "36'",
+     "player": "Federico Dimarco",
+     "team": "إنتر ميلان",
+     "type": "خارج المرمى"
+    },
+    {
+     "minute": "38'",
+     "player": "Nico Schlotterbeck",
+     "team": "بوروسيا دورتموند",
+     "type": "خارج المرمى"
+    },
+    {
+     "minute": "50'",
+     "player": "Felix Nmecha",
+     "team": "بوروسيا دورتموند",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "75'",
+     "player": "Aleksandar Stankovic",
+     "team": "إنتر ميلان",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "75'",
+     "player": "Federico Dimarco",
+     "team": "إنتر ميلان",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "75'",
+     "player": "Federico Dimarco",
+     "team": "إنتر ميلان",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "84'",
+     "player": "Julian Ryerson",
+     "team": "بوروسيا دورتموند",
+     "type": "على المرمى"
+    }
+   ],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "finished",
+   "league": "CL",
+   "league_name": "دوري أبطال أوروبا"
+  },
+  {
+   "id": "401915367",
+   "home": "أرسنال",
+   "away": "ريال مدريد",
+   "kickoff_utc": "2026-12-09T20:00Z",
+   "date_cairo": "2026-12-09",
+   "time_cairo": "22:00",
+   "venue": "Emirates Stadium",
+   "score": {
+    "home": 2,
+    "away": 4
+   },
+   "goals": [
+    {
+     "minute": "2'",
+     "team": "ريال مدريد",
+     "player": "Kylian Mbappé",
+     "assist": "Yan Diomande",
+     "type": "goal"
+    },
+    {
+     "minute": "4'",
+     "team": "ريال مدريد",
+     "player": "Yan Diomande",
+     "assist": "Eduardo Camavinga",
+     "type": "goal"
+    },
+    {
+     "minute": "13'",
+     "team": "أرسنال",
+     "player": "Martin Ødegaard",
+     "assist": "Myles Lewis-Skelly",
+     "type": "goal"
+    },
+    {
+     "minute": "19'",
+     "team": "ريال مدريد",
+     "player": "Kylian Mbappé",
+     "assist": "Federico Valverde",
+     "type": "goal"
+    },
+    {
+     "minute": "38'",
+     "team": "أرسنال",
+     "player": "Viktor Gyökeres",
+     "assist": "Declan Rice",
+     "type": "goal"
+    },
+    {
+     "minute": "45'+3'",
+     "team": "ريال مدريد",
+     "player": "Jude Bellingham",
+     "assist": "Dean Huijsen",
+     "type": "goal"
+    }
+   ],
+   "goals_video": "https://www.youtube.com/embed/ijx6_HKCjB4",
+   "goals_video_fallback": "https://www.youtube.com/watch?v=ijx6_HKCjB4",
+   "goals_thumbnail": "https://i.ytimg.com/vi/ijx6_HKCjB4/hqdefault.jpg",
+   "goals_video_embeddable": true,
+   "highlights": {
+    "video_id": "ijx6_HKCjB4",
+    "embed_url": "https://www.youtube.com/embed/ijx6_HKCjB4",
+    "thumbnail_url": "https://i.ytimg.com/vi/ijx6_HKCjB4/hqdefault.jpg",
+    "source": "ريال مدريد — القناة الرسمية",
+    "title": "أرسنال 2-4 ريال مدريد — أهداف وملخص الماتش"
+   },
+   "chances": [
+    {
+     "minute": "9'",
+     "player": "Kylian Mbappé",
+     "team": "ريال مدريد",
+     "type": "خارج المرمى"
+    },
+    {
+     "minute": "18'",
+     "player": "Piero Hincapié",
+     "team": "أرسنال",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "18'",
+     "player": "Christos Tzolis",
+     "team": "أرسنال",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "42'",
+     "player": "Viktor Gyökeres",
+     "team": "أرسنال",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "43'",
+     "player": "Declan Rice",
+     "team": "أرسنال",
+     "type": "خارج المرمى"
+    },
+    {
+     "minute": "45'",
+     "player": "Noni Madueke",
+     "team": "أرسنال",
+     "type": "خارج المرمى"
+    },
+    {
+     "minute": "69'",
+     "player": "Bruno Guimarães",
+     "team": "أرسنال",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "69'",
+     "player": "Jude Bellingham",
+     "team": "ريال مدريد",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "45'+3'",
+     "player": "Dean Huijsen",
+     "team": "ريال مدريد",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "90'+2'",
+     "player": "Christos Tzolis",
+     "team": "أرسنال",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "90'+3'",
+     "player": "Kylian Mbappé",
+     "team": "ريال مدريد",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "90'+3'",
+     "player": "Bruno Guimarães",
+     "team": "أرسنال",
+     "type": "تسديدة مصدودة"
+    }
+   ],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "finished",
+   "league": "CL",
+   "league_name": "دوري أبطال أوروبا"
+  },
+  {
+   "id": "375976",
+   "home": "الاتحاد السكندري",
+   "away": "زد",
+   "date_cairo": "2026-12-24",
+   "time_cairo": "17:00",
+   "kickoff_utc": "2026-12-24T15:00:00Z",
+   "venue": "استاد الإسكندرية",
+   "score": {
+    "home": 2,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "60'",
+     "team": "الاتحاد السكندري",
+     "player": "يسري وحيد",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "81'",
+     "team": "الاتحاد السكندري",
+     "player": "محمد توني",
+     "assist": "",
+     "type": "goal"
+    }
+   ],
+   "highlights": {
+    "video_id": "NaJplwtkoD0",
+    "embed_url": "https://www.youtube.com/embed/NaJplwtkoD0",
+    "thumbnail_url": "https://i.ytimg.com/vi/NaJplwtkoD0/hqdefault.jpg",
+    "source": "أون سبورت — القناة الرسمية",
+    "title": "الاتحاد السكندري 2-0 زد — أهداف وملخص الماتش",
+    "embeddable": true
+   },
+   "goals_video": "https://www.youtube.com/embed/NaJplwtkoD0",
+   "goals_video_fallback": "https://www.youtube.com/watch?v=NaJplwtkoD0",
+   "goals_thumbnail": "https://i.ytimg.com/vi/NaJplwtkoD0/hqdefault.jpg",
+   "goals_video_embeddable": true,
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "finished",
+   "league": "EGY",
+   "league_name": "الدوري المصري"
+  },
+  {
+   "id": "375977",
+   "home": "م.السويس بتروجت",
+   "away": "مودرن سبورت",
+   "date_cairo": "2026-12-24",
+   "time_cairo": "20:00",
+   "kickoff_utc": "2026-12-24T18:00:00Z",
+   "venue": "استاد السويس",
+   "score": {
+    "home": 0,
+    "away": 1
+   },
+   "goals": [
+    {
+     "minute": "38'",
+     "team": "مودرن سبورت",
+     "player": "علي فوزي",
+     "assist": "",
+     "type": "goal"
+    }
+   ],
+   "highlights": null,
+   "goals_video": "ملخص الأهداف لسه مش متاح",
+   "goals_video_fallback": "ملخص الأهداف لسه مش متاح",
+   "goals_thumbnail": "",
+   "goals_video_embeddable": false,
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "finished",
+   "league": "EGY",
+   "league_name": "الدوري المصري"
+  },
+  {
+   "id": "375978",
+   "home": "سيراميكا كليوباترا",
+   "away": "الأهلي",
+   "date_cairo": "2026-12-24",
+   "time_cairo": "20:00",
+   "kickoff_utc": "2026-12-24T18:00:00Z",
+   "venue": "استاد المقاولون العرب",
+   "score": {
+    "home": 2,
+    "away": 2
+   },
+   "goals": [
+    {
+     "minute": "24'",
+     "team": "سيراميكا كليوباترا",
+     "player": "نيتس جراديشار",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "29'",
+     "team": "سيراميكا كليوباترا",
+     "player": "نيتس جراديشار",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "51'",
+     "team": "الأهلي",
+     "player": "أشرف بنشرقي",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "70'",
+     "team": "الأهلي",
+     "player": "أشرف بنشرقي",
+     "assist": "",
+     "type": "goal"
+    }
+   ],
+   "highlights": {
+    "video_id": "kl6YGXSaiPc",
+    "embed_url": "https://www.youtube.com/embed/kl6YGXSaiPc",
+    "thumbnail_url": "https://i.ytimg.com/vi/kl6YGXSaiPc/hqdefault.jpg",
+    "source": "أون سبورت — القناة الرسمية",
+    "title": "سيراميكا كليوباترا 2-2 الأهلي — أهداف وملخص الماتش",
+    "embeddable": true
+   },
+   "goals_video": "https://www.youtube.com/embed/kl6YGXSaiPc",
+   "goals_video_fallback": "https://www.youtube.com/watch?v=kl6YGXSaiPc",
+   "goals_thumbnail": "https://i.ytimg.com/vi/kl6YGXSaiPc/hqdefault.jpg",
+   "goals_video_embeddable": true,
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "finished",
+   "league": "EGY",
+   "league_name": "الدوري المصري"
+  },
+  {
+   "id": "401884697",
+   "home": "فريبورج",
+   "away": "شتوتجارت",
+   "kickoff_utc": "2026-12-20T14:30Z",
+   "date_cairo": "2026-12-20",
+   "time_cairo": "16:30",
+   "venue": "Europa-Park Stadion",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
+   "goals": [
+    {
+     "minute": "16'",
+     "team": "فريبورج",
+     "player": "Yuito Suzuki",
+     "assist": "Lukas Kübler",
+     "type": "goal"
+    },
+    {
+     "minute": "48'",
+     "team": "شتوتجارت",
+     "player": "Maximilian Mittelstädt",
+     "assist": "Chris Führich",
+     "type": "goal"
+    },
+    {
+     "minute": "90'+4'",
+     "team": "فريبورج",
+     "player": "Keisuke Goto",
+     "assist": "Yannick Engelhardt",
+     "type": "goal"
+    }
+   ],
+   "goals_video": "https://www.youtube.com/embed/OA_c_rJB9ls",
+   "goals_video_fallback": "https://www.youtube.com/watch?v=OA_c_rJB9ls",
+   "goals_thumbnail": "https://i.ytimg.com/vi/OA_c_rJB9ls/hqdefault.jpg",
+   "goals_video_embeddable": true,
+   "highlights": {
+    "video_id": "OA_c_rJB9ls",
+    "embed_url": "https://www.youtube.com/embed/OA_c_rJB9ls",
+    "thumbnail_url": "https://i.ytimg.com/vi/OA_c_rJB9ls/hqdefault.jpg",
+    "source": "البوندسليجا — القناة الرسمية",
+    "title": "فريبورج 2-1 شتوتجارت — أهداف وملخص الماتش"
+   },
+   "chances": [
+    {
+     "minute": "4'",
+     "player": "Ermedin Demirovic",
+     "team": "شتوتجارت",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "19'",
+     "player": "Tiago Tomás",
+     "team": "شتوتجارت",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "24'",
+     "player": "Maximilian Eggestein",
+     "team": "فريبورج",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "27'",
+     "player": "Matthias Ginter",
+     "team": "فريبورج",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "48'",
+     "player": "Ermedin Demirovic",
+     "team": "شتوتجارت",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "52'",
+     "player": "Niklas Beste",
+     "team": "فريبورج",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "58'",
+     "player": "Finn Jeltsch",
+     "team": "شتوتجارت",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "77'",
+     "player": "Yuito Suzuki",
+     "team": "فريبورج",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "84'",
+     "player": "Dzenan Pejcinovic",
+     "team": "شتوتجارت",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "85'",
+     "player": "Max Rosenfelder",
+     "team": "فريبورج",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "45'+3'",
+     "player": "Yuito Suzuki",
+     "team": "فريبورج",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "90'+2'",
+     "player": "Keisuke Goto",
+     "team": "فريبورج",
+     "type": "على المرمى"
+    }
+   ],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "finished",
+   "league": "BL1",
+   "league_name": "الدوري الألماني"
+  },
+  {
+   "id": "401884694",
+   "home": "يونيون برلين",
+   "away": "هوفنهايم",
+   "kickoff_utc": "2026-12-20T16:30Z",
+   "date_cairo": "2026-12-20",
+   "time_cairo": "18:30",
+   "venue": "Stadion An der Alten Försterei",
+   "score": {
+    "home": 1,
+    "away": 5
+   },
+   "goals": [
+    {
+     "minute": "6'",
+     "team": "هوفنهايم",
+     "player": "Adam Daghim",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "14'",
+     "team": "هوفنهايم",
+     "player": "Adam Hlozek",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "43'",
+     "team": "هوفنهايم",
+     "player": "Adam Daghim",
+     "assist": "Fisnik Asllani",
+     "type": "goal"
+    },
+    {
+     "minute": "64'",
+     "team": "هوفنهايم",
+     "player": "Vladimír Coufal",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "79'",
+     "team": "يونيون برلين",
+     "player": "Leopold Querfeld",
+     "assist": "Livan Burcu",
+     "type": "goal"
+    },
+    {
+     "minute": "90'",
+     "team": "هوفنهايم",
+     "player": "Valentin Lässig",
+     "assist": "Andrej Kramaric",
+     "type": "goal"
+    }
+   ],
+   "goals_video": "https://www.youtube.com/embed/qR4RD_9RRCs",
+   "goals_video_fallback": "https://www.youtube.com/watch?v=qR4RD_9RRCs",
+   "goals_thumbnail": "https://i.ytimg.com/vi/qR4RD_9RRCs/hqdefault.jpg",
+   "goals_video_embeddable": true,
+   "highlights": {
+    "video_id": "qR4RD_9RRCs",
+    "embed_url": "https://www.youtube.com/embed/qR4RD_9RRCs",
+    "thumbnail_url": "https://i.ytimg.com/vi/qR4RD_9RRCs/hqdefault.jpg",
+    "source": "البوندسليجا — القناة الرسمية",
+    "title": "يونيون برلين 1-5 هوفنهايم — أهداف وملخص الماتش"
+   },
+   "chances": [
+    {
+     "minute": "3'",
+     "player": "Fisnik Asllani",
+     "team": "هوفنهايم",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "6'",
+     "player": "Adam Hlozek",
+     "team": "هوفنهايم",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "14'",
+     "player": "Fisnik Asllani",
+     "team": "هوفنهايم",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "14'",
+     "player": "Marvin Friedrich",
+     "team": "يونيون برلين",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "48'",
+     "player": "Zeno Van Den Bosch",
+     "team": "يونيون برلين",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "49'",
+     "player": "Leopold Querfeld",
+     "team": "يونيون برلين",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "49'",
+     "player": "Jeong Woo-Yeong",
+     "team": "يونيون برلين",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "51'",
+     "player": "András Schäfer",
+     "team": "يونيون برلين",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "58'",
+     "player": "Adam Daghim",
+     "team": "هوفنهايم",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "61'",
+     "player": "Fisnik Asllani",
+     "team": "هوفنهايم",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "68'",
+     "player": "Adam Hlozek",
+     "team": "هوفنهايم",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "85'",
+     "player": "Adam Daghim",
+     "team": "هوفنهايم",
+     "type": "على المرمى"
+    }
+   ],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "finished",
+   "league": "BL1",
+   "league_name": "الدوري الألماني"
+  },
+  {
+   "id": "401884693",
+   "home": "شالكه",
+   "away": "بوروسيا مونشنغلادباخ",
+   "kickoff_utc": "2026-12-20T18:30Z",
+   "date_cairo": "2026-12-20",
+   "time_cairo": "20:30",
+   "venue": "Veltins Arena",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
+   "goals": [
+    {
+     "minute": "30'",
+     "team": "شالكه",
+     "player": "Hwang Hee-Chan",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "50'",
+     "team": "بوروسيا مونشنغلادباخ",
+     "player": "Tim Kleindienst",
+     "assist": "Robin Hack",
+     "type": "goal"
+    },
+    {
+     "minute": "90'+4'",
+     "team": "شالكه",
+     "player": "Mert Can Ayhan",
+     "assist": "Adil Aouchiche",
+     "type": "goal"
+    }
+   ],
+   "goals_video": "https://www.youtube.com/embed/BEtKOwpf41s",
+   "goals_video_fallback": "https://www.youtube.com/watch?v=BEtKOwpf41s",
+   "goals_thumbnail": "https://i.ytimg.com/vi/BEtKOwpf41s/hqdefault.jpg",
+   "goals_video_embeddable": true,
+   "highlights": {
+    "video_id": "BEtKOwpf41s",
+    "embed_url": "https://www.youtube.com/embed/BEtKOwpf41s",
+    "thumbnail_url": "https://i.ytimg.com/vi/BEtKOwpf41s/hqdefault.jpg",
+    "source": "البوندسليجا — القناة الرسمية",
+    "title": "شالكه 2-1 مونشنغلادباخ — أهداف وملخص الماتش"
+   },
+   "chances": [
+    {
+     "minute": "6'",
+     "player": "Zento Uno",
+     "team": "بوروسيا مونشنغلادباخ",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "14'",
+     "player": "Hwang Hee-Chan",
+     "team": "شالكه",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "29'",
+     "player": "Florian Neuhaus",
+     "team": "بوروسيا مونشنغلادباخ",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "38'",
+     "player": "Franck Honorat",
+     "team": "بوروسيا مونشنغلادباخ",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "52'",
+     "player": "Soufian El-Faouzi",
+     "team": "شالكه",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "52'",
+     "player": "Tim Kleindienst",
+     "team": "بوروسيا مونشنغلادباخ",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "55'",
+     "player": "Joe Scally",
+     "team": "بوروسيا مونشنغلادباخ",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "56'",
+     "player": "Wael Mohya",
+     "team": "بوروسيا مونشنغلادباخ",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "69'",
+     "player": "Zento Uno",
+     "team": "بوروسيا مونشنغلادباخ",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "72'",
+     "player": "Soufian El-Faouzi",
+     "team": "شالكه",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "77'",
+     "player": "Joe Scally",
+     "team": "بوروسيا مونشنغلادباخ",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "82'",
+     "player": "Robin Hack",
+     "team": "بوروسيا مونشنغلادباخ",
+     "type": "على المرمى"
+    }
+   ],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "finished",
+   "league": "BL1",
+   "league_name": "الدوري الألماني"
+  },
+  {
+   "id": "401874785",
+   "home": "تورينو",
+   "away": "كالياري",
+   "kickoff_utc": "2026-12-20T14:00Z",
+   "date_cairo": "2026-12-20",
+   "time_cairo": "16:00",
+   "venue": "Stadio Olimpico Grande Torino",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "31'",
+     "team": "تورينو",
+     "player": "Rolando Mandragora",
+     "assist": "",
+     "type": "penalty"
+    }
+   ],
+   "goals_video": "https://www.youtube.com/embed/jNS4rwrJ3MQ",
+   "goals_video_fallback": "https://www.youtube.com/watch?v=jNS4rwrJ3MQ",
+   "goals_thumbnail": "https://i.ytimg.com/vi/jNS4rwrJ3MQ/hqdefault.jpg",
+   "goals_video_embeddable": true,
+   "highlights": {
+    "video_id": "jNS4rwrJ3MQ",
+    "embed_url": "https://www.youtube.com/embed/jNS4rwrJ3MQ",
+    "thumbnail_url": "https://i.ytimg.com/vi/jNS4rwrJ3MQ/hqdefault.jpg",
+    "source": "الدوري الإيطالي — القناة الرسمية",
+    "title": "تورينو 1-0 كالياري — أهداف وملخص الماتش"
+   },
+   "chances": [
+    {
+     "minute": "27'",
+     "player": "Ché Adams",
+     "team": "تورينو",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "28'",
+     "player": "Daniel Maldini",
+     "team": "كالياري",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "29'",
+     "player": "Giovanni Simeone",
+     "team": "تورينو",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "36'",
+     "player": "Gaetano Oristanio",
+     "team": "تورينو",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "43'",
+     "player": "Cesare Casadei",
+     "team": "تورينو",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "45'",
+     "player": "Giovanni Simeone",
+     "team": "تورينو",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "56'",
+     "player": "Cesare Casadei",
+     "team": "تورينو",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "65'",
+     "player": "Adam Obert",
+     "team": "كالياري",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "85'",
+     "player": "Adam Obert",
+     "team": "كالياري",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "89'",
+     "player": "Alessandro Romano",
+     "team": "كالياري",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "90'+2'",
+     "player": "Yanis Massolin",
+     "team": "كالياري",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "90'+5'",
+     "player": "Yanis Massolin",
+     "team": "كالياري",
+     "type": "على المرمى"
+    }
+   ],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "finished",
+   "league": "SA",
+   "league_name": "الدوري الإيطالي"
+  },
+  {
+   "id": "401875045",
+   "home": "جنوى",
+   "away": "أودينيزي",
+   "kickoff_utc": "2026-12-20T17:00Z",
+   "date_cairo": "2026-12-20",
+   "time_cairo": "19:00",
+   "venue": "Stadio Luigi Ferraris",
+   "score": {
+    "home": 0,
+    "away": 2
+   },
+   "goals": [
+    {
+     "minute": "68'",
+     "team": "أودينيزي",
+     "player": "Oier Zarraga",
+     "assist": "Jurgen Ekkelenkamp",
+     "type": "goal"
+    },
+    {
+     "minute": "77'",
+     "team": "أودينيزي",
+     "player": "Idrissa Gueye",
+     "assist": "Hassane Kamara",
+     "type": "goal"
+    }
+   ],
+   "goals_video": "https://www.youtube.com/embed/B9amJp_SV7U",
+   "goals_video_fallback": "https://www.youtube.com/watch?v=B9amJp_SV7U",
+   "goals_thumbnail": "https://i.ytimg.com/vi/B9amJp_SV7U/hqdefault.jpg",
+   "goals_video_embeddable": true,
+   "highlights": {
+    "video_id": "B9amJp_SV7U",
+    "embed_url": "https://www.youtube.com/embed/B9amJp_SV7U",
+    "thumbnail_url": "https://i.ytimg.com/vi/B9amJp_SV7U/hqdefault.jpg",
+    "source": "الدوري الإيطالي — القناة الرسمية",
+    "title": "جنوى 0-2 أودينيزي — أهداف وملخص الماتش"
+   },
+   "chances": [
+    {
+     "minute": "15'",
+     "player": "Junior Messias",
+     "team": "جنوى",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "28'",
+     "player": "Bayo Youssouf",
+     "team": "أودينيزي",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "37'",
+     "player": "Nicolò Zaniolo",
+     "team": "أودينيزي",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "42'",
+     "player": "Matteo Palma",
+     "team": "أودينيزي",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "51'",
+     "player": "Mikael Ellertsson",
+     "team": "جنوى",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "56'",
+     "player": "Nicolò Zaniolo",
+     "team": "أودينيزي",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "61'",
+     "player": "Jurgen Ekkelenkamp",
+     "team": "أودينيزي",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "62'",
+     "player": "Oumar Solet",
+     "team": "أودينيزي",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "66'",
+     "player": "Nicolò Zaniolo",
+     "team": "أودينيزي",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "72'",
+     "player": "Matteo Palma",
+     "team": "أودينيزي",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "82'",
+     "player": "Tommaso Baldanzi",
+     "team": "جنوى",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "83'",
+     "player": "Jurgen Ekkelenkamp",
+     "team": "أودينيزي",
+     "type": "على المرمى"
+    }
+   ],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "finished",
+   "league": "SA",
+   "league_name": "الدوري الإيطالي"
+  },
+  {
+   "id": "401874777",
+   "home": "أتالانتا",
+   "away": "نابولي",
+   "kickoff_utc": "2026-12-20T19:45Z",
+   "date_cairo": "2026-12-20",
+   "time_cairo": "21:45",
+   "venue": "New Balance Arena",
+   "score": {
+    "home": 2,
+    "away": 2
+   },
+   "goals": [
+    {
+     "minute": "15'",
+     "team": "نابولي",
+     "player": "Rasmus Højlund",
+     "assist": "Matteo Politano",
+     "type": "goal"
+    },
+    {
+     "minute": "40'",
+     "team": "أتالانتا",
+     "player": "Franck Kessié",
+     "assist": "",
+     "type": "penalty"
+    },
+    {
+     "minute": "45'+1'",
+     "team": "نابولي",
+     "player": "Scott McTominay",
+     "assist": "Giovanni Di Lorenzo",
+     "type": "goal"
+    },
+    {
+     "minute": "65'",
+     "team": "أتالانتا",
+     "player": "Nikola Krstovic",
+     "assist": "Nicola Zalewski",
+     "type": "goal"
+    }
+   ],
+   "goals_video": "https://www.youtube.com/embed/GMQVzvfaQkw",
+   "goals_video_fallback": "https://www.youtube.com/watch?v=GMQVzvfaQkw",
+   "goals_thumbnail": "https://i.ytimg.com/vi/GMQVzvfaQkw/hqdefault.jpg",
+   "goals_video_embeddable": true,
+   "highlights": {
+    "video_id": "GMQVzvfaQkw",
+    "embed_url": "https://www.youtube.com/embed/GMQVzvfaQkw",
+    "thumbnail_url": "https://i.ytimg.com/vi/GMQVzvfaQkw/hqdefault.jpg",
+    "source": "الدوري الإيطالي — القناة الرسمية",
+    "title": "أتالانتا 2-2 نابولي — أهداف وملخص الماتش"
+   },
+   "chances": [
+    {
+     "minute": "6'",
+     "player": "Nicola Zalewski",
+     "team": "أتالانتا",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "12'",
+     "player": "Nikola Krstovic",
+     "team": "أتالانتا",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "19'",
+     "player": "Charles De Ketelaere",
+     "team": "أتالانتا",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "34'",
+     "player": "Rasmus Højlund",
+     "team": "نابولي",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "38'",
+     "player": "Eljif Elmas",
+     "team": "أتالانتا",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "45'",
+     "player": "Noa Lang",
+     "team": "نابولي",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "56'",
+     "player": "Raoul Bellanova",
+     "team": "أتالانتا",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "64'",
+     "player": "Costantino Favasuli",
+     "team": "نابولي",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "76'",
+     "player": "Alisson Santos",
+     "team": "نابولي",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "84'",
+     "player": "Gianluca Gaetano",
+     "team": "أتالانتا",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "86'",
+     "player": "Leonardo Spinazzola",
+     "team": "نابولي",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "45'+5'",
+     "player": "Matteo Politano",
+     "team": "نابولي",
+     "type": "على المرمى"
+    }
+   ],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "finished",
+   "league": "SA",
+   "league_name": "الدوري الإيطالي"
+  },
+  {
+   "id": "401882766",
+   "home": "ألافيس",
+   "away": "إلتشي",
+   "kickoff_utc": "2026-12-20T17:30Z",
+   "date_cairo": "2026-12-20",
+   "time_cairo": "19:30",
+   "venue": "Mendizorrotza",
+   "score": {
+    "home": 2,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "59'",
+     "team": "ألافيس",
+     "player": "Toni Martínez",
+     "assist": "Abde Rebbach",
+     "type": "goal"
+    },
+    {
+     "minute": "71'",
+     "team": "ألافيس",
+     "player": "Lucas Boyé",
+     "assist": "Ángel Pérez",
+     "type": "goal"
+    }
+   ],
+   "goals_video": "https://www.youtube.com/embed/0rOsyl858kw",
+   "goals_video_fallback": "https://www.youtube.com/watch?v=0rOsyl858kw",
+   "goals_thumbnail": "https://i.ytimg.com/vi/0rOsyl858kw/hqdefault.jpg",
+   "goals_video_embeddable": true,
+   "highlights": {
+    "video_id": "0rOsyl858kw",
+    "embed_url": "https://www.youtube.com/embed/0rOsyl858kw",
+    "thumbnail_url": "https://i.ytimg.com/vi/0rOsyl858kw/hqdefault.jpg",
+    "source": "لاليجا — القناة الرسمية",
+    "title": "ألافيس 2-0 إلتشي — أهداف وملخص الماتش"
+   },
+   "chances": [
+    {
+     "minute": "5'",
+     "player": "Antonio Blanco",
+     "team": "ألافيس",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "6'",
+     "player": "Toni Martínez",
+     "team": "ألافيس",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "6'",
+     "player": "Pablo Ibáñez",
+     "team": "ألافيس",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "23'",
+     "player": "Lucas Boyé",
+     "team": "ألافيس",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "25'",
+     "player": "Pablo Ibáñez",
+     "team": "ألافيس",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "48'",
+     "player": "Pablo Ibáñez",
+     "team": "ألافيس",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "62'",
+     "player": "Fer Niño",
+     "team": "إلتشي",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "62'",
+     "player": "Martim Neto",
+     "team": "إلتشي",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "64'",
+     "player": "Lucas Boyé",
+     "team": "ألافيس",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "70'",
+     "player": "Abde Rebbach",
+     "team": "ألافيس",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "73'",
+     "player": "Abde Rebbach",
+     "team": "ألافيس",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "85'",
+     "player": "Abiel Osorio",
+     "team": "إلتشي",
+     "type": "على المرمى"
+    }
+   ],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "finished",
+   "league": "PD",
+   "league_name": "الدوري الإسباني"
+  },
+  {
+   "id": "401882763",
+   "home": "ديبورتيفو",
+   "away": "ريال مدريد",
+   "kickoff_utc": "2026-12-20T20:00Z",
+   "date_cairo": "2026-12-20",
+   "time_cairo": "22:00",
+   "venue": "Riazor",
+   "score": {
+    "home": 0,
+    "away": 3
+   },
+   "goals": [
+    {
+     "minute": "20'",
+     "team": "ريال مدريد",
+     "player": "Kylian Mbappé",
+     "assist": "",
+     "type": "penalty"
+    },
+    {
+     "minute": "65'",
+     "team": "ريال مدريد",
+     "player": "Kylian Mbappé",
+     "assist": "Arda Güler",
+     "type": "goal"
+    },
+    {
+     "minute": "78'",
+     "team": "ريال مدريد",
+     "player": "Jude Bellingham",
+     "assist": "Kylian Mbappé",
+     "type": "goal"
+    }
+   ],
+   "goals_video": "https://www.youtube.com/embed/md9r57AJI7g",
+   "goals_video_fallback": "https://www.youtube.com/watch?v=md9r57AJI7g",
+   "goals_thumbnail": "https://i.ytimg.com/vi/md9r57AJI7g/hqdefault.jpg",
+   "goals_video_embeddable": true,
+   "highlights": {
+    "video_id": "md9r57AJI7g",
+    "embed_url": "https://www.youtube.com/embed/md9r57AJI7g",
+    "thumbnail_url": "https://i.ytimg.com/vi/md9r57AJI7g/hqdefault.jpg",
+    "source": "ريال مدريد — القناة الرسمية",
+    "title": "ديبورتيفو 0-3 ريال مدريد — أهداف وملخص الماتش"
+   },
+   "chances": [
+    {
+     "minute": "1'",
+     "player": "Kylian Mbappé",
+     "team": "ريال مدريد",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "3'",
+     "player": "Mario Soriano Carreno",
+     "team": "ديبورتيفو",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "4'",
+     "player": "Yan Diomande",
+     "team": "ريال مدريد",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "14'",
+     "player": "Bil Nsongo",
+     "team": "ديبورتيفو",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "18'",
+     "player": "Bil Nsongo",
+     "team": "ديبورتيفو",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "23'",
+     "player": "Giacomo Quagliata",
+     "team": "ديبورتيفو",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "23'",
+     "player": "Giacomo Quagliata",
+     "team": "ديبورتيفو",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "40'",
+     "player": "Pierre-Emerick Aubameyang",
+     "team": "ديبورتيفو",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "44'",
+     "player": "Jude Bellingham",
+     "team": "ريال مدريد",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "51'",
+     "player": "Giacomo Quagliata",
+     "team": "ديبورتيفو",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "75'",
+     "player": "Kylian Mbappé",
+     "team": "ريال مدريد",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "82'",
+     "player": "Marc Casadó",
+     "team": "ديبورتيفو",
+     "type": "على المرمى"
+    }
+   ],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "finished",
+   "league": "PD",
+   "league_name": "الدوري الإسباني"
+  },
+  {
+   "id": "401882765",
+   "home": "أتلتيك بيلباو",
+   "away": "ريال بيتيس",
+   "kickoff_utc": "2026-12-21T20:00Z",
+   "date_cairo": "2026-12-21",
+   "time_cairo": "22:00",
+   "venue": "San Mamés",
+   "score": {
+    "home": 2,
+    "away": 1
+   },
+   "goals": [
+    {
+     "minute": "10'",
+     "team": "ريال بيتيس",
+     "player": "Nelson Deossa",
+     "assist": "Aitor Ruibal",
+     "type": "goal"
+    },
+    {
+     "minute": "49'",
+     "team": "أتلتيك بيلباو",
+     "player": "Robert Navarro",
+     "assist": "Oihan Sancet",
+     "type": "goal"
+    },
+    {
+     "minute": "66'",
+     "team": "أتلتيك بيلباو",
+     "player": "Nico Williams",
+     "assist": "",
+     "type": "goal"
+    }
+   ],
+   "goals_video": "https://www.youtube.com/embed/4Xh2J4SzQk8",
+   "goals_video_fallback": "https://www.youtube.com/watch?v=4Xh2J4SzQk8",
+   "goals_thumbnail": "https://i.ytimg.com/vi/4Xh2J4SzQk8/hqdefault.jpg",
+   "goals_video_embeddable": true,
+   "highlights": {
+    "video_id": "4Xh2J4SzQk8",
+    "embed_url": "https://www.youtube.com/embed/4Xh2J4SzQk8",
+    "thumbnail_url": "https://i.ytimg.com/vi/4Xh2J4SzQk8/hqdefault.jpg",
+    "source": "لاليجا — القناة الرسمية",
+    "title": "أتلتيك بيلباو 2-1 ريال بيتيس — أهداف وملخص الماتش"
+   },
+   "chances": [
+    {
+     "minute": "15'",
+     "player": "Oihan Sancet",
+     "team": "أتلتيك بيلباو",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "25'",
+     "player": "Nico Williams",
+     "team": "أتلتيك بيلباو",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "25'",
+     "player": "Robert Navarro",
+     "team": "أتلتيك بيلباو",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "31'",
+     "player": "Nico Williams",
+     "team": "أتلتيك بيلباو",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "32'",
+     "player": "Isco",
+     "team": "ريال بيتيس",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "35'",
+     "player": "Nico Williams",
+     "team": "أتلتيك بيلباو",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "36'",
+     "player": "Hugo Rincón",
+     "team": "أتلتيك بيلباو",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "37'",
+     "player": "Peio Canales",
+     "team": "أتلتيك بيلباو",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "42'",
+     "player": "Oihan Sancet",
+     "team": "أتلتيك بيلباو",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "85'",
+     "player": "Oihan Sancet",
+     "team": "أتلتيك بيلباو",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "90'",
+     "player": "Aitor Ruibal",
+     "team": "ريال بيتيس",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "90'+9'",
+     "player": "Rodrigo Riquelme",
+     "team": "ريال بيتيس",
+     "type": "على المرمى"
+    }
+   ],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "finished",
+   "league": "PD",
+   "league_name": "الدوري الإسباني"
+  },
+  {
+   "id": "401878739",
+   "home": "برايتون",
+   "away": "إبسويتش تاون",
+   "kickoff_utc": "2026-12-20T14:00Z",
+   "date_cairo": "2026-12-20",
+   "time_cairo": "16:00",
+   "venue": "American Express Stadium",
+   "score": {
+    "home": 4,
+    "away": 0
+   },
+   "goals": [
+    {
+     "minute": "36'",
+     "team": "برايتون",
+     "player": "Diego Gómez",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "59'",
+     "team": "برايتون",
+     "player": "Diego Gómez",
+     "assist": "Chema Andrés",
+     "type": "goal"
+    },
+    {
+     "minute": "68'",
+     "team": "برايتون",
+     "player": "Pascal Gross",
+     "assist": "Maxim De Cuyper",
+     "type": "goal"
+    },
+    {
+     "minute": "82'",
+     "team": "برايتون",
+     "player": "Yankuba Minteh",
+     "assist": "Maxim De Cuyper",
+     "type": "goal"
+    }
+   ],
+   "goals_video": "https://www.youtube.com/embed/Tp4xTWFcYgs",
+   "goals_video_fallback": "https://www.youtube.com/watch?v=Tp4xTWFcYgs",
+   "goals_thumbnail": "https://i.ytimg.com/vi/Tp4xTWFcYgs/hqdefault.jpg",
+   "goals_video_embeddable": true,
+   "highlights": {
+    "video_id": "Tp4xTWFcYgs",
+    "embed_url": "https://www.youtube.com/embed/Tp4xTWFcYgs",
+    "thumbnail_url": "https://i.ytimg.com/vi/Tp4xTWFcYgs/hqdefault.jpg",
+    "source": "إبسويتش تاون — القناة الرسمية",
+    "title": "برايتون 4-0 إبسويتش تاون — أهداف وملخص الماتش"
+   },
+   "chances": [
+    {
+     "minute": "8'",
+     "player": "Charalambos Kostoulas",
+     "team": "برايتون",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "12'",
+     "player": "Jack Hinshelwood",
+     "team": "برايتون",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "17'",
+     "player": "Jack Hinshelwood",
+     "team": "برايتون",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "17'",
+     "player": "Pascal Gross",
+     "team": "برايتون",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "25'",
+     "player": "Fatawu Issahaku",
+     "team": "إبسويتش تاون",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "27'",
+     "player": "Jack Hinshelwood",
+     "team": "برايتون",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "40'",
+     "player": "Charalambos Kostoulas",
+     "team": "برايتون",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "50'",
+     "player": "Issa Diop",
+     "team": "إبسويتش تاون",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "50'",
+     "player": "Daizen Maeda",
+     "team": "إبسويتش تاون",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "53'",
+     "player": "Diego Gómez",
+     "team": "برايتون",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "74'",
+     "player": "Charalambos Kostoulas",
+     "team": "برايتون",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "78'",
+     "player": "Chuba Akpom",
+     "team": "إبسويتش تاون",
+     "type": "على المرمى"
+    }
+   ],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "finished",
+   "league": "PL",
+   "league_name": "الدوري الإنجليزي"
+  },
+  {
+   "id": "401879204",
+   "home": "أرسنال",
+   "away": "مانشستر يونايتد",
+   "kickoff_utc": "2026-12-20T16:30Z",
+   "date_cairo": "2026-12-20",
+   "time_cairo": "18:30",
+   "venue": "Emirates Stadium",
+   "score": {
+    "home": 3,
+    "away": 2
+   },
+   "goals": [
+    {
+     "minute": "7'",
+     "team": "أرسنال",
+     "player": "Christos Tzolis",
+     "assist": "Gabriel Magalhães",
+     "type": "goal"
+    },
+    {
+     "minute": "32'",
+     "team": "أرسنال",
+     "player": "Piero Hincapié",
+     "assist": "Ben White",
+     "type": "goal"
+    },
+    {
+     "minute": "45'+4'",
+     "team": "مانشستر يونايتد",
+     "player": "Bruno Fernandes",
+     "assist": "",
+     "type": "penalty"
+    },
+    {
+     "minute": "49'",
+     "team": "أرسنال",
+     "player": "Kai Havertz",
+     "assist": "Ben White",
+     "type": "goal"
+    },
+    {
+     "minute": "52'",
+     "team": "مانشستر يونايتد",
+     "player": "Bruno Fernandes",
+     "assist": "Marcus Rashford",
+     "type": "goal"
+    }
+   ],
+   "goals_video": "https://www.youtube.com/embed/q8cYJ7AG1v8",
+   "goals_video_fallback": "https://www.youtube.com/watch?v=q8cYJ7AG1v8",
+   "goals_thumbnail": "https://i.ytimg.com/vi/q8cYJ7AG1v8/hqdefault.jpg",
+   "goals_video_embeddable": true,
+   "highlights": {
+    "video_id": "q8cYJ7AG1v8",
+    "embed_url": "https://www.youtube.com/embed/q8cYJ7AG1v8",
+    "thumbnail_url": "https://i.ytimg.com/vi/q8cYJ7AG1v8/hqdefault.jpg",
+    "source": "مانشستر يونايتد — القناة الرسمية",
+    "title": "أرسنال 3-2 مانشستر يونايتد — أهداف وملخص الماتش"
+   },
+   "chances": [
+    {
+     "minute": "11'",
+     "player": "Bruno Guimarães",
+     "team": "أرسنال",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "16'",
+     "player": "Bruno Fernandes",
+     "team": "مانشستر يونايتد",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "17'",
+     "player": "Marcus Rashford",
+     "team": "مانشستر يونايتد",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "25'",
+     "player": "Mason Mount",
+     "team": "مانشستر يونايتد",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "25'",
+     "player": "Mason Mount",
+     "team": "مانشستر يونايتد",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "29'",
+     "player": "Piero Hincapié",
+     "team": "أرسنال",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "29'",
+     "player": "Noni Madueke",
+     "team": "أرسنال",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "30'",
+     "player": "Ezri Konsa",
+     "team": "أرسنال",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "43'",
+     "player": "Christos Tzolis",
+     "team": "أرسنال",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "44'",
+     "player": "Noni Madueke",
+     "team": "أرسنال",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "69'",
+     "player": "Marcus Rashford",
+     "team": "مانشستر يونايتد",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "71'",
+     "player": "Bruno Fernandes",
+     "team": "مانشستر يونايتد",
+     "type": "على المرمى"
+    }
+   ],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "finished",
+   "league": "PL",
+   "league_name": "الدوري الإنجليزي"
+  },
+  {
+   "id": "401879202",
+   "home": "تشيلسي",
+   "away": "أستون فيلا",
+   "kickoff_utc": "2026-12-21T20:00Z",
+   "date_cairo": "2026-12-21",
+   "time_cairo": "22:00",
+   "venue": "Stamford Bridge",
+   "score": {
+    "home": 0,
+    "away": 2
+   },
+   "goals": [
+    {
+     "minute": "9'",
+     "team": "أستون فيلا",
+     "player": "Alysson",
+     "assist": "Johan Manzambi",
+     "type": "goal"
+    },
+    {
+     "minute": "37'",
+     "team": "أستون فيلا",
+     "player": "Alysson",
+     "assist": "Johan Manzambi",
+     "type": "goal"
+    }
+   ],
+   "goals_video": "https://www.youtube.com/embed/Bok8A8zRau0",
+   "goals_video_fallback": "https://www.youtube.com/watch?v=Bok8A8zRau0",
+   "goals_thumbnail": "https://i.ytimg.com/vi/Bok8A8zRau0/hqdefault.jpg",
+   "goals_video_embeddable": true,
+   "highlights": {
+    "video_id": "Bok8A8zRau0",
+    "embed_url": "https://www.youtube.com/embed/Bok8A8zRau0",
+    "thumbnail_url": "https://i.ytimg.com/vi/Bok8A8zRau0/hqdefault.jpg",
+    "source": "تشيلسي — القناة الرسمية",
+    "title": "تشيلسي 0-2 أستون فيلا — أهداف وملخص الماتش"
+   },
+   "chances": [
+    {
+     "minute": "9'",
+     "player": "Pedro Neto",
+     "team": "تشيلسي",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "30'",
+     "player": "Morgan Rogers",
+     "team": "تشيلسي",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "31'",
+     "player": "Estêvão",
+     "team": "تشيلسي",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "41'",
+     "player": "Estêvão",
+     "team": "تشيلسي",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "63'",
+     "player": "Ian Maatsen",
+     "team": "أستون فيلا",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "74'",
+     "player": "Cole Palmer",
+     "team": "تشيلسي",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "80'",
+     "player": "Cole Palmer",
+     "team": "تشيلسي",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "45'+3'",
+     "player": "Alysson",
+     "team": "أستون فيلا",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "90'+2'",
+     "player": "Cole Palmer",
+     "team": "تشيلسي",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "90'+2'",
+     "player": "Danny Welbeck",
+     "team": "تشيلسي",
+     "type": "على المرمى"
+    },
+    {
+     "minute": "90'+2'",
+     "player": "Estêvão",
+     "team": "تشيلسي",
+     "type": "تسديدة مصدودة"
+    },
+    {
+     "minute": "90'+4'",
+     "player": "Morgan Rogers",
+     "team": "تشيلسي",
+     "type": "على المرمى"
+    }
+   ],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false,
+   "status": "finished",
+   "league": "PL",
+   "league_name": "الدوري الإنجليزي"
   }
  ]
 }
