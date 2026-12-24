@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated_at": "2026-12-24T18:15:00Z",
+ "generated_at": "2026-12-24T18:25:00Z",
  "matches": [
   {
    "id": "560699",
@@ -104,7 +104,8 @@
    },
    "goals_video": "https://www.youtube.com/embed/q8cYJ7AG1v8",
    "goals_video_fallback": "https://www.youtube.com/watch?v=q8cYJ7AG1v8",
-   "goals_thumbnail": "https://i.ytimg.com/vi/q8cYJ7AG1v8/hqdefault.jpg"
+   "goals_thumbnail": "https://i.ytimg.com/vi/q8cYJ7AG1v8/hqdefault.jpg",
+   "goals_video_embeddable": true
   },
   {
    "id": "401879202",
@@ -196,7 +197,8 @@
    },
    "goals_video": "https://www.youtube.com/embed/Bok8A8zRau0",
    "goals_video_fallback": "https://www.youtube.com/watch?v=Bok8A8zRau0",
-   "goals_thumbnail": "https://i.ytimg.com/vi/Bok8A8zRau0/hqdefault.jpg"
+   "goals_thumbnail": "https://i.ytimg.com/vi/Bok8A8zRau0/hqdefault.jpg",
+   "goals_video_embeddable": true
   },
   {
    "id": "401874813",
@@ -276,7 +278,8 @@
    },
    "goals_video": "https://www.youtube.com/embed/Ra8aiwdMw6A",
    "goals_video_fallback": "https://www.youtube.com/watch?v=Ra8aiwdMw6A",
-   "goals_thumbnail": "https://i.ytimg.com/vi/Ra8aiwdMw6A/hqdefault.jpg"
+   "goals_thumbnail": "https://i.ytimg.com/vi/Ra8aiwdMw6A/hqdefault.jpg",
+   "goals_video_embeddable": true
   },
   {
    "id": "401882762",
@@ -344,7 +347,8 @@
    },
    "goals_video": "https://www.youtube.com/embed/y4r-IIDVqWY",
    "goals_video_fallback": "https://www.youtube.com/watch?v=y4r-IIDVqWY",
-   "goals_thumbnail": "https://i.ytimg.com/vi/y4r-IIDVqWY/hqdefault.jpg"
+   "goals_thumbnail": "https://i.ytimg.com/vi/y4r-IIDVqWY/hqdefault.jpg",
+   "goals_video_embeddable": true
   },
   {
    "id": "401882763",
@@ -430,7 +434,8 @@
    },
    "goals_video": "https://www.youtube.com/embed/md9r57AJI7g",
    "goals_video_fallback": "https://www.youtube.com/watch?v=md9r57AJI7g",
-   "goals_thumbnail": "https://i.ytimg.com/vi/md9r57AJI7g/hqdefault.jpg"
+   "goals_thumbnail": "https://i.ytimg.com/vi/md9r57AJI7g/hqdefault.jpg",
+   "goals_video_embeddable": true
   },
   {
    "id": "401884699",
@@ -510,7 +515,8 @@
    },
    "goals_video": "https://www.youtube.com/embed/4WsdtOVA_Ac",
    "goals_video_fallback": "https://www.youtube.com/watch?v=4WsdtOVA_Ac",
-   "goals_thumbnail": "https://i.ytimg.com/vi/4WsdtOVA_Ac/hqdefault.jpg"
+   "goals_thumbnail": "https://i.ytimg.com/vi/4WsdtOVA_Ac/hqdefault.jpg",
+   "goals_video_embeddable": true
   },
   {
    "id": "401874777",
@@ -578,7 +584,8 @@
    },
    "goals_video": "https://www.youtube.com/embed/GMQVzvfaQkw",
    "goals_video_fallback": "https://www.youtube.com/watch?v=GMQVzvfaQkw",
-   "goals_thumbnail": "https://i.ytimg.com/vi/GMQVzvfaQkw/hqdefault.jpg"
+   "goals_thumbnail": "https://i.ytimg.com/vi/GMQVzvfaQkw/hqdefault.jpg",
+   "goals_video_embeddable": true
   },
   {
    "id": "filgoal-375975",
@@ -622,7 +629,8 @@
    },
    "goals_video": "https://www.youtube.com/embed/MoppvQSLnhU",
    "goals_video_fallback": "https://www.youtube.com/watch?v=MoppvQSLnhU",
-   "goals_thumbnail": "https://i.ytimg.com/vi/MoppvQSLnhU/hqdefault.jpg"
+   "goals_thumbnail": "https://i.ytimg.com/vi/MoppvQSLnhU/hqdefault.jpg",
+   "goals_video_embeddable": true
   },
   {
    "id": "filgoal-375974",
@@ -654,7 +662,8 @@
    "goals_video": "ملخص الأهداف لسه مش متاح",
    "goals_video_note": "ملخص الأهداف لسه مش متاح — أون سبورت نزّلت الماتش كامل بس، ومفيش فيديو أهداف رسمي للماتش ده.",
    "goals_video_fallback": "ملخص الأهداف لسه مش متاح",
-   "goals_thumbnail": ""
+   "goals_thumbnail": "",
+   "goals_video_embeddable": false
   },
   {
    "id": "filgoal-375973",
@@ -734,7 +743,8 @@
    },
    "goals_video": "https://www.youtube.com/embed/uXUrFi9_FI4",
    "goals_video_fallback": "https://www.youtube.com/watch?v=uXUrFi9_FI4",
-   "goals_thumbnail": "https://i.ytimg.com/vi/uXUrFi9_FI4/hqdefault.jpg"
+   "goals_thumbnail": "https://i.ytimg.com/vi/uXUrFi9_FI4/hqdefault.jpg",
+   "goals_video_embeddable": true
   }
  ],
  "leagues": [
@@ -1442,6 +1452,22 @@
    "country": "مصر",
    "fixtures": [
     {
+     "id": "375978",
+     "home": "سيراميكا كليوباترا",
+     "away": "الأهلي",
+     "date_cairo": "2026-12-24",
+     "time_cairo": "20:00",
+     "venue": "استاد المقاولون العرب"
+    },
+    {
+     "id": "375977",
+     "home": "م.السويس بتروجت",
+     "away": "مودرن سبورت",
+     "date_cairo": "2026-12-24",
+     "time_cairo": "20:00",
+     "venue": "استاد السويس"
+    },
+    {
      "id": "375980",
      "home": "الشرقية إنبي",
      "away": "البنك الأهلي",
@@ -1472,54 +1498,9 @@
      "date_cairo": "2026-12-28",
      "time_cairo": "20:00",
      "venue": "استاد السلام"
-    },
-    {
-     "id": "375986",
-     "home": "طلائع الجيش",
-     "away": "سيراميكا كليوباترا",
-     "date_cairo": "2026-12-29",
-     "time_cairo": "17:00",
-     "venue": "استاد جهاز الرياضة العسكري"
-    },
-    {
-     "id": "375982",
-     "home": "زد",
-     "away": "سموحة",
-     "date_cairo": "2026-12-29",
-     "time_cairo": "20:00",
-     "venue": "استاد المقاولون العرب"
     }
    ],
    "results": [
-    {
-     "id": "375976",
-     "home": "الاتحاد السكندري",
-     "away": "زد",
-     "date_cairo": "2026-12-24",
-     "time_cairo": "17:00",
-     "kickoff_utc": "2026-12-24T15:00:00Z",
-     "venue": "استاد الإسكندرية",
-     "score": {
-      "home": 2,
-      "away": 0
-     },
-     "goals": [
-      {
-       "minute": "60'",
-       "team": "الاتحاد السكندري",
-       "player": "يسري وحيد",
-       "assist": "",
-       "type": "goal"
-      },
-      {
-       "minute": "81'",
-       "team": "الاتحاد السكندري",
-       "player": "محمد توني",
-       "assist": "",
-       "type": "goal"
-      }
-     ]
-    },
     {
      "id": "375975",
      "home": "الزمالك",
@@ -1536,7 +1517,7 @@
       {
        "minute": "37'",
        "team": "الزمالك",
-       "player": "الدباغ",
+       "player": "عدي الدباغ",
        "assist": "",
        "type": "goal"
       }
@@ -1555,6 +1536,70 @@
       "away": 0
      },
      "goals": []
+    },
+    {
+     "id": "375973",
+     "home": "المصري",
+     "away": "الجونة",
+     "date_cairo": "2026-12-23",
+     "time_cairo": "17:00",
+     "kickoff_utc": "2026-12-23T15:00:00Z",
+     "venue": "استاد السويس",
+     "score": {
+      "home": 5,
+      "away": 2
+     },
+     "goals": [
+      {
+       "minute": "26'",
+       "team": "المصري",
+       "player": "السعداوي",
+       "assist": "",
+       "type": "goal"
+      },
+      {
+       "minute": "34'",
+       "team": "المصري",
+       "player": "سليمان",
+       "assist": "",
+       "type": "goal"
+      },
+      {
+       "minute": "51'",
+       "team": "المصري",
+       "player": "سليمان",
+       "assist": "",
+       "type": "goal"
+      },
+      {
+       "minute": "58'",
+       "team": "الجونة",
+       "player": "محمد رضا",
+       "assist": "",
+       "type": "goal"
+      },
+      {
+       "minute": "64'",
+       "team": "الجونة",
+       "player": "رضا صلاح",
+       "assist": "",
+       "type": "goal"
+      },
+      {
+       "minute": "69'",
+       "team": "المصري",
+       "player": "محسن",
+       "assist": "",
+       "type": "goal"
+      },
+      {
+       "minute": "82'",
+       "team": "المصري",
+       "player": "حسن",
+       "assist": "",
+       "type": "goal"
+      }
+     ]
     }
    ]
   },
