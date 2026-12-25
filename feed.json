@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated_at": "2026-12-25T05:08:55Z",
+ "generated_at": "2026-12-25T08:05:50Z",
  "matches": [
   {
    "id": "560699",
@@ -94,7 +94,43 @@
     "author": "تحليل أخبار الرياضة — من وقائع الماتش",
     "updated_at": "2026-12-24T14:35:00Z"
    },
-   "goals": [],
+   "goals": [
+    {
+     "minute": "7'",
+     "team": "أرسنال",
+     "player": "كريستوس تسوليس",
+     "assist": "جابرييل ماجالياس",
+     "type": "goal"
+    },
+    {
+     "minute": "32'",
+     "team": "أرسنال",
+     "player": "بييرو هينكابي",
+     "assist": "بن وايت",
+     "type": "goal"
+    },
+    {
+     "minute": "45+4'",
+     "team": "مانشستر يونايتد",
+     "player": "برونو فيرنانديز",
+     "assist": "",
+     "type": "penalty"
+    },
+    {
+     "minute": "49'",
+     "team": "أرسنال",
+     "player": "كاي هافيرتز",
+     "assist": "بن وايت",
+     "type": "goal"
+    },
+    {
+     "minute": "52'",
+     "team": "مانشستر يونايتد",
+     "player": "برونو فيرنانديز",
+     "assist": "ماركوس راشفورد",
+     "type": "goal"
+    }
+   ],
    "highlights": {
     "video_id": "q8cYJ7AG1v8",
     "embed_url": "https://www.youtube.com/embed/q8cYJ7AG1v8",
@@ -191,7 +227,22 @@
     "author": "تحليل أخبار الرياضة — من وقائع الماتش",
     "updated_at": "2026-12-24T14:35:00Z"
    },
-   "goals": [],
+   "goals": [
+    {
+     "minute": "9'",
+     "team": "أستون فيلا",
+     "player": "Alysson",
+     "assist": "Johan Manzambi",
+     "type": "goal"
+    },
+    {
+     "minute": "37'",
+     "team": "أستون فيلا",
+     "player": "Alysson",
+     "assist": "Johan Manzambi",
+     "type": "goal"
+    }
+   ],
    "highlights": {
     "video_id": "Bok8A8zRau0",
     "embed_url": "https://www.youtube.com/embed/Bok8A8zRau0",
@@ -349,7 +400,29 @@
     "author": "تحليل أخبار الرياضة — من وقائع الماتش",
     "updated_at": "2026-12-24T14:35:00Z"
    },
-   "goals": [],
+   "goals": [
+    {
+     "minute": "18'",
+     "team": "يوفنتوس",
+     "player": "Randal Kolo Muani",
+     "assist": "Jhon Lucumí",
+     "type": "goal"
+    },
+    {
+     "minute": "42'",
+     "team": "يوفنتوس",
+     "player": "Nick Woltemade",
+     "assist": "",
+     "type": "penalty"
+    },
+    {
+     "minute": "79'",
+     "team": "يوفنتوس",
+     "player": "Francisco Conceição",
+     "assist": "",
+     "type": "goal"
+    }
+   ],
    "highlights": {
     "video_id": "Ra8aiwdMw6A",
     "embed_url": "https://www.youtube.com/embed/Ra8aiwdMw6A",
@@ -422,7 +495,29 @@
     "author": "تحليل أخبار الرياضة — من وقائع الماتش",
     "updated_at": "2026-12-24T14:35:00Z"
    },
-   "goals": [],
+   "goals": [
+    {
+     "minute": "1'",
+     "team": "برشلونة",
+     "player": "Raphinha",
+     "assist": "Rodri",
+     "type": "goal"
+    },
+    {
+     "minute": "5'",
+     "team": "برشلونة",
+     "player": "Raphinha",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "51'",
+     "team": "برشلونة",
+     "player": "João Cancelo",
+     "assist": "Raphinha",
+     "type": "goal"
+    }
+   ],
    "highlights": {
     "video_id": "y4r-IIDVqWY",
     "embed_url": "https://www.youtube.com/embed/y4r-IIDVqWY",
@@ -515,7 +610,29 @@
     "author": "تحليل أخبار الرياضة — من وقائع الماتش",
     "updated_at": "2026-12-24T14:35:00Z"
    },
-   "goals": [],
+   "goals": [
+    {
+     "minute": "20'",
+     "team": "ريال مدريد",
+     "player": "Kylian Mbappé",
+     "assist": "",
+     "type": "penalty"
+    },
+    {
+     "minute": "65'",
+     "team": "ريال مدريد",
+     "player": "Kylian Mbappé",
+     "assist": "Arda Güler",
+     "type": "goal"
+    },
+    {
+     "minute": "78'",
+     "team": "ريال مدريد",
+     "player": "Jude Bellingham",
+     "assist": "Kylian Mbappé",
+     "type": "goal"
+    }
+   ],
    "highlights": {
     "video_id": "md9r57AJI7g",
     "embed_url": "https://www.youtube.com/embed/md9r57AJI7g",
@@ -675,7 +792,22 @@
     "author": "تحليل أخبار الرياضة — من وقائع الماتش",
     "updated_at": "2026-12-24T14:35:00Z"
    },
-   "goals": [],
+   "goals": [
+    {
+     "minute": "10'",
+     "team": "لايبزيج",
+     "player": "Christopher Nkunku",
+     "assist": "Antonio Nusa",
+     "type": "goal"
+    },
+    {
+     "minute": "81'",
+     "team": "لايبزيج",
+     "player": "Christopher Nkunku",
+     "assist": "Christoph Baumgartner",
+     "type": "goal"
+    }
+   ],
    "highlights": {
     "video_id": "4WsdtOVA_Ac",
     "embed_url": "https://www.youtube.com/embed/4WsdtOVA_Ac",
@@ -748,7 +880,36 @@
     "author": "تحليل أخبار الرياضة — من وقائع الماتش",
     "updated_at": "2026-12-24T14:35:00Z"
    },
-   "goals": [],
+   "goals": [
+    {
+     "minute": "15'",
+     "team": "نابولي",
+     "player": "Rasmus Højlund",
+     "assist": "Matteo Politano",
+     "type": "goal"
+    },
+    {
+     "minute": "40'",
+     "team": "أتالانتا",
+     "player": "Franck Kessié",
+     "assist": "",
+     "type": "penalty"
+    },
+    {
+     "minute": "45'+1'",
+     "team": "نابولي",
+     "player": "Scott McTominay",
+     "assist": "Giovanni Di Lorenzo",
+     "type": "goal"
+    },
+    {
+     "minute": "65'",
+     "team": "أتالانتا",
+     "player": "Nikola Krstovic",
+     "assist": "Nicola Zalewski",
+     "type": "goal"
+    }
+   ],
    "highlights": {
     "video_id": "GMQVzvfaQkw",
     "embed_url": "https://www.youtube.com/embed/GMQVzvfaQkw",
@@ -870,7 +1031,15 @@
     "author": "تحليل أخبار الرياضة — من وقائع الماتش",
     "updated_at": "2026-12-24T14:35:00Z"
    },
-   "goals": [],
+   "goals": [
+    {
+     "minute": "37'",
+     "team": "الزمالك",
+     "player": "عدي الدباغ",
+     "assist": "",
+     "type": "goal"
+    }
+   ],
    "highlights": {
     "video_id": "MoppvQSLnhU",
     "embed_url": "https://www.youtube.com/embed/MoppvQSLnhU",
@@ -992,7 +1161,57 @@
     "author": "تحليل أخبار الرياضة — من وقائع الماتش",
     "updated_at": "2026-12-24T14:35:00Z"
    },
-   "goals": [],
+   "goals": [
+    {
+     "minute": "26'",
+     "team": "المصري",
+     "player": "السعداوي",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "34'",
+     "team": "المصري",
+     "player": "سليمان",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "51'",
+     "team": "المصري",
+     "player": "سليمان",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "58'",
+     "team": "الجونة",
+     "player": "محمد رضا",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "64'",
+     "team": "الجونة",
+     "player": "رضا صلاح",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "69'",
+     "team": "المصري",
+     "player": "محسن",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "82'",
+     "team": "المصري",
+     "player": "حسن",
+     "assist": "",
+     "type": "goal"
+    }
+   ],
    "highlights": {
     "video_id": "uXUrFi9_FI4",
     "embed_url": "https://www.youtube.com/embed/uXUrFi9_FI4",
@@ -1076,7 +1295,36 @@
     "author": "تحليل أخبار الرياضة — من وقائع الماتش",
     "updated_at": "2026-12-24T19:20:00Z"
    },
-   "goals": [],
+   "goals": [
+    {
+     "minute": "36'",
+     "team": "برايتون",
+     "player": "Diego Gómez",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "59'",
+     "team": "برايتون",
+     "player": "Diego Gómez",
+     "assist": "Chema Andrés",
+     "type": "goal"
+    },
+    {
+     "minute": "68'",
+     "team": "برايتون",
+     "player": "Pascal Gross",
+     "assist": "Maxim De Cuyper",
+     "type": "goal"
+    },
+    {
+     "minute": "82'",
+     "team": "برايتون",
+     "player": "Yankuba Minteh",
+     "assist": "Maxim De Cuyper",
+     "type": "goal"
+    }
+   ],
    "highlights": {
     "video_id": "Tp4xTWFcYgs",
     "embed_url": "https://www.youtube.com/embed/Tp4xTWFcYgs",
@@ -1239,7 +1487,29 @@
     "author": "تحليل أخبار الرياضة — من وقائع الماتش",
     "updated_at": "2026-12-24T19:20:00Z"
    },
-   "goals": [],
+   "goals": [
+    {
+     "minute": "10'",
+     "team": "ريال بيتيس",
+     "player": "Nelson Deossa",
+     "assist": "Aitor Ruibal",
+     "type": "goal"
+    },
+    {
+     "minute": "49'",
+     "team": "أتلتيك بيلباو",
+     "player": "Robert Navarro",
+     "assist": "Oihan Sancet",
+     "type": "goal"
+    },
+    {
+     "minute": "66'",
+     "team": "أتلتيك بيلباو",
+     "player": "Nico Williams",
+     "assist": "",
+     "type": "goal"
+    }
+   ],
    "highlights": {
     "video_id": "4Xh2J4SzQk8",
     "embed_url": "https://www.youtube.com/embed/4Xh2J4SzQk8",
@@ -1396,7 +1666,22 @@
     "author": "تحليل أخبار الرياضة — من وقائع الماتش",
     "updated_at": "2026-12-24T19:20:00Z"
    },
-   "goals": [],
+   "goals": [
+    {
+     "minute": "59'",
+     "team": "ألافيس",
+     "player": "Toni Martínez",
+     "assist": "Abde Rebbach",
+     "type": "goal"
+    },
+    {
+     "minute": "71'",
+     "team": "ألافيس",
+     "player": "Lucas Boyé",
+     "assist": "Ángel Pérez",
+     "type": "goal"
+    }
+   ],
    "highlights": {
     "video_id": "0rOsyl858kw",
     "embed_url": "https://www.youtube.com/embed/0rOsyl858kw",
@@ -1541,7 +1826,22 @@
     "author": "تحليل أخبار الرياضة — من وقائع الماتش",
     "updated_at": "2026-12-24T19:20:00Z"
    },
-   "goals": [],
+   "goals": [
+    {
+     "minute": "68'",
+     "team": "أودينيزي",
+     "player": "Oier Zarraga",
+     "assist": "Jurgen Ekkelenkamp",
+     "type": "goal"
+    },
+    {
+     "minute": "77'",
+     "team": "أودينيزي",
+     "player": "Idrissa Gueye",
+     "assist": "Hassane Kamara",
+     "type": "goal"
+    }
+   ],
    "highlights": {
     "video_id": "B9amJp_SV7U",
     "embed_url": "https://www.youtube.com/embed/B9amJp_SV7U",
@@ -1692,7 +1992,15 @@
     "author": "تحليل أخبار الرياضة — من وقائع الماتش",
     "updated_at": "2026-12-24T19:20:00Z"
    },
-   "goals": [],
+   "goals": [
+    {
+     "minute": "31'",
+     "team": "تورينو",
+     "player": "Rolando Mandragora",
+     "assist": "",
+     "type": "penalty"
+    }
+   ],
    "highlights": {
     "video_id": "jNS4rwrJ3MQ",
     "embed_url": "https://www.youtube.com/embed/jNS4rwrJ3MQ",
@@ -1849,7 +2157,29 @@
     "author": "تحليل أخبار الرياضة — من وقائع الماتش",
     "updated_at": "2026-12-24T19:20:00Z"
    },
-   "goals": [],
+   "goals": [
+    {
+     "minute": "30'",
+     "team": "شالكه",
+     "player": "Hwang Hee-Chan",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "50'",
+     "team": "بوروسيا مونشنغلادباخ",
+     "player": "Tim Kleindienst",
+     "assist": "Robin Hack",
+     "type": "goal"
+    },
+    {
+     "minute": "90'+4'",
+     "team": "شالكه",
+     "player": "Mert Can Ayhan",
+     "assist": "Adil Aouchiche",
+     "type": "goal"
+    }
+   ],
    "highlights": {
     "video_id": "BEtKOwpf41s",
     "embed_url": "https://www.youtube.com/embed/BEtKOwpf41s",
@@ -2030,7 +2360,50 @@
     "author": "تحليل أخبار الرياضة — من وقائع الماتش",
     "updated_at": "2026-12-24T19:20:00Z"
    },
-   "goals": [],
+   "goals": [
+    {
+     "minute": "6'",
+     "team": "هوفنهايم",
+     "player": "Adam Daghim",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "14'",
+     "team": "هوفنهايم",
+     "player": "Adam Hlozek",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "43'",
+     "team": "هوفنهايم",
+     "player": "Adam Daghim",
+     "assist": "Fisnik Asllani",
+     "type": "goal"
+    },
+    {
+     "minute": "64'",
+     "team": "هوفنهايم",
+     "player": "Vladimír Coufal",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "79'",
+     "team": "يونيون برلين",
+     "player": "Leopold Querfeld",
+     "assist": "Livan Burcu",
+     "type": "goal"
+    },
+    {
+     "minute": "90'",
+     "team": "هوفنهايم",
+     "player": "Valentin Lässig",
+     "assist": "Andrej Kramaric",
+     "type": "goal"
+    }
+   ],
    "highlights": {
     "video_id": "qR4RD_9RRCs",
     "embed_url": "https://www.youtube.com/embed/qR4RD_9RRCs",
@@ -2175,7 +2548,29 @@
     "author": "تحليل أخبار الرياضة — من وقائع الماتش",
     "updated_at": "2026-12-24T19:20:00Z"
    },
-   "goals": [],
+   "goals": [
+    {
+     "minute": "16'",
+     "team": "فريبورج",
+     "player": "Yuito Suzuki",
+     "assist": "Lukas Kübler",
+     "type": "goal"
+    },
+    {
+     "minute": "48'",
+     "team": "شتوتجارت",
+     "player": "Maximilian Mittelstädt",
+     "assist": "Chris Führich",
+     "type": "goal"
+    },
+    {
+     "minute": "90'+4'",
+     "team": "فريبورج",
+     "player": "Keisuke Goto",
+     "assist": "Yannick Engelhardt",
+     "type": "goal"
+    }
+   ],
    "highlights": {
     "video_id": "OA_c_rJB9ls",
     "embed_url": "https://www.youtube.com/embed/OA_c_rJB9ls",
@@ -2356,7 +2751,50 @@
     "author": "تحليل أخبار الرياضة — من وقائع الماتش",
     "updated_at": "2026-12-24T19:20:00Z"
    },
-   "goals": [],
+   "goals": [
+    {
+     "minute": "2'",
+     "team": "ريال مدريد",
+     "player": "Kylian Mbappé",
+     "assist": "Yan Diomande",
+     "type": "goal"
+    },
+    {
+     "minute": "4'",
+     "team": "ريال مدريد",
+     "player": "Yan Diomande",
+     "assist": "Eduardo Camavinga",
+     "type": "goal"
+    },
+    {
+     "minute": "13'",
+     "team": "أرسنال",
+     "player": "Martin Ødegaard",
+     "assist": "Myles Lewis-Skelly",
+     "type": "goal"
+    },
+    {
+     "minute": "19'",
+     "team": "ريال مدريد",
+     "player": "Kylian Mbappé",
+     "assist": "Federico Valverde",
+     "type": "goal"
+    },
+    {
+     "minute": "38'",
+     "team": "أرسنال",
+     "player": "Viktor Gyökeres",
+     "assist": "Declan Rice",
+     "type": "goal"
+    },
+    {
+     "minute": "45'+3'",
+     "team": "ريال مدريد",
+     "player": "Jude Bellingham",
+     "assist": "Dean Huijsen",
+     "type": "goal"
+    }
+   ],
    "highlights": {
     "video_id": "ijx6_HKCjB4",
     "embed_url": "https://www.youtube.com/embed/ijx6_HKCjB4",
@@ -2513,7 +2951,29 @@
     "author": "تحليل أخبار الرياضة — من وقائع الماتش",
     "updated_at": "2026-12-24T19:20:00Z"
    },
-   "goals": [],
+   "goals": [
+    {
+     "minute": "44'",
+     "team": "إنتر ميلان",
+     "player": "Federico Dimarco",
+     "assist": "Lautaro Martínez",
+     "type": "goal"
+    },
+    {
+     "minute": "63'",
+     "team": "بوروسيا دورتموند",
+     "player": "Serhou Guirassy",
+     "assist": "",
+     "type": "penalty"
+    },
+    {
+     "minute": "90'+5'",
+     "team": "بوروسيا دورتموند",
+     "player": "Maximilian Beier",
+     "assist": "Fábio Silva",
+     "type": "goal"
+    }
+   ],
    "highlights": {
     "video_id": "KOY_RYyadUA",
     "embed_url": "https://www.youtube.com/embed/KOY_RYyadUA",
@@ -2682,7 +3142,36 @@
     "author": "تحليل أخبار الرياضة — من وقائع الماتش",
     "updated_at": "2026-12-24T19:20:00Z"
    },
-   "goals": [],
+   "goals": [
+    {
+     "minute": "26'",
+     "team": "فنربخشة",
+     "player": "Matteo Guendouzi",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "58'",
+     "team": "لاسك لينز",
+     "player": "Samuel Adeniran",
+     "assist": "Robert Ljubicic",
+     "type": "goal"
+    },
+    {
+     "minute": "76'",
+     "team": "فنربخشة",
+     "player": "Mason Greenwood",
+     "assist": "Archie Brown",
+     "type": "goal"
+    },
+    {
+     "minute": "83'",
+     "team": "لاسك لينز",
+     "player": "Christoph Lang",
+     "assist": "",
+     "type": "goal"
+    }
+   ],
    "highlights": {
     "video_id": "dVLqMGX0DAA",
     "embed_url": "https://www.youtube.com/embed/dVLqMGX0DAA",
@@ -2869,7 +3358,64 @@
     "author": "تحليل أخبار الرياضة — من وقائع الماتش",
     "updated_at": "2026-12-24T19:20:00Z"
    },
-   "goals": [],
+   "goals": [
+    {
+     "minute": "4'",
+     "team": "الشباب",
+     "player": "Josh Brownhill",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "13'",
+     "team": "الاتحاد",
+     "player": "Steven Bergwijn",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "29'",
+     "team": "الشباب",
+     "player": "Yannick Carrasco",
+     "assist": "",
+     "type": "penalty"
+    },
+    {
+     "minute": "32'",
+     "team": "الاتحاد",
+     "player": "Youssef En-Nesyri",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "44'",
+     "team": "الشباب",
+     "player": "Roger Martínez",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "88'",
+     "team": "الاتحاد",
+     "player": "Saleh Al-Shehri",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "90'",
+     "team": "الشباب",
+     "player": "Yannick Carrasco",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "90'+4'",
+     "team": "الاتحاد",
+     "player": "George Ilenikhena",
+     "assist": "",
+     "type": "goal"
+    }
+   ],
    "highlights": {
     "video_id": "QD80m632DcA",
     "embed_url": "https://www.youtube.com/embed/QD80m632DcA",
@@ -2959,7 +3505,36 @@
     "author": "تحليل أخبار الرياضة — من وقائع الماتش",
     "updated_at": "2026-12-24T19:20:00Z"
    },
-   "goals": [],
+   "goals": [
+    {
+     "minute": "26'",
+     "team": "الهلال",
+     "player": "Mohamed Kanno",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "43'",
+     "team": "الهلال",
+     "player": "Gabriel Martinelli",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "45'+1'",
+     "team": "الهلال",
+     "player": "Ollie Watkins",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "60'",
+     "team": "الهلال",
+     "player": "Theo Hernández",
+     "assist": "",
+     "type": "goal"
+    }
+   ],
    "highlights": {
     "video_id": "IKv17y6mgKY",
     "embed_url": "https://www.youtube.com/embed/IKv17y6mgKY",
@@ -3037,7 +3612,22 @@
     "author": "تحليل أخبار الرياضة — من وقائع الماتش",
     "updated_at": "2026-12-24T19:20:00Z"
    },
-   "goals": [],
+   "goals": [
+    {
+     "minute": "45'",
+     "team": "التعاون",
+     "player": "Younes El Bahraoui",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "49'",
+     "team": "التعاون",
+     "player": "Younes El Bahraoui",
+     "assist": "",
+     "type": "goal"
+    }
+   ],
    "highlights": {
     "video_id": "RFzCUkhoKPw",
     "embed_url": "https://www.youtube.com/embed/RFzCUkhoKPw",
@@ -3103,7 +3693,36 @@
     "author": "تحليل أخبار الرياضة — من وقائع الماتش",
     "updated_at": "2026-12-24T20:10:00Z"
    },
-   "goals": [],
+   "goals": [
+    {
+     "minute": "24'",
+     "team": "سيراميكا كليوباترا",
+     "player": "نيتس جراديشار",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "29'",
+     "team": "سيراميكا كليوباترا",
+     "player": "نيتس جراديشار",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "51'",
+     "team": "الأهلي",
+     "player": "أشرف بنشرقي",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "70'",
+     "team": "الأهلي",
+     "player": "أشرف بنشرقي",
+     "assist": "",
+     "type": "goal"
+    }
+   ],
    "highlights": {
     "video_id": "kl6YGXSaiPc",
     "embed_url": "https://www.youtube.com/embed/kl6YGXSaiPc",
@@ -3343,7 +3962,75 @@
      "chances_video": "ملخص الفرص لسه مش متاح",
      "chances_video_fallback": null,
      "chances_video_embeddable": false,
-     "status": "finished"
+     "status": "finished",
+     "analysis": {
+      "headline": "أليسون بهدفين وطرد… فيلا يكسب تشيلسي بعشرة لاعبين",
+      "body": "أستون فيلا كسب تشيلسي 2-0 في ستامفورد بريدج، وكل الأهداف جاءت في الشوط الأول عن طريق أليسون: رأسية في الدقيقة 9 من عرضية جوهان مانزامبي، ثم هدف ثانٍ في الدقيقة 37 بعد مراجعة الفيديو (VAR) بنفس الثنائية.\n\nالمباراة اتقلبت في الدقيقة 55 لما اتحول جواو جوميز للطرد بإنذار ثانٍ، فلعب فيلا آخر 35 دقيقة بعشرة لاعبين وحافظ على نظافة شباكه.\n\nالإنذارات كانت سمة الماتش: 6 إنذارات بينهم إنذاران لجوميز (21 و42) وإنذار لأليسون صاحب الهدفين، وأطول وقت إضافي وصل للدقيقة 90+7.\n\nبالنتيجة، فيلا بقى سابعًا بـ25 نقطة، وتشيلسي عاشرًا بـ23 نقطة بعد 16 جولة، في وقت سجل فيه تشيلسي 30 هدفًا واستقبل 29 مقابل 29-23 لفيلا.",
+      "key_points": [
+       "أليسون هدفين: 9' و37' (الثاني بعد VAR)",
+       "طرد جواو جوميز د.55 — فيلا لعب بعشرة لاعبين",
+       "6 إنذارات في المباراة",
+       "فيلا 25 نقطة سابعًا وتشيلسي 23 نقطة عاشرًا"
+      ],
+      "timeline": [
+       {
+        "minute": "9'",
+        "type": "goal",
+        "team": "أستون فيلا",
+        "text": "أليسون برأسية (صناعة جوهان مانزامبي) — 0-1"
+       },
+       {
+        "minute": "21'",
+        "type": "yellow",
+        "team": "أستون فيلا",
+        "text": "جون ماكجين"
+       },
+       {
+        "minute": "36'",
+        "type": "yellow",
+        "team": "تشيلسي",
+        "text": "ليفي كولويل"
+       },
+       {
+        "minute": "36'",
+        "type": "yellow",
+        "team": "أستون فيلا",
+        "text": "تسيون سوزوكي"
+       },
+       {
+        "minute": "37'",
+        "type": "goal",
+        "team": "أستون فيلا",
+        "text": "أليسون — الهدف تأكد بعد مراجعة الفيديو — 0-2"
+       },
+       {
+        "minute": "42'",
+        "type": "yellow",
+        "team": "أستون فيلا",
+        "text": "جواو جوميز"
+       },
+       {
+        "minute": "55'",
+        "type": "red",
+        "team": "أستون فيلا",
+        "text": "جواو جوميز (إنذار ثانٍ)"
+       },
+       {
+        "minute": "68'",
+        "type": "yellow",
+        "team": "أستون فيلا",
+        "text": "أليسون"
+       },
+       {
+        "minute": "90+7'",
+        "type": "yellow",
+        "team": "تشيلسي",
+        "text": "فالنتين باركو"
+       }
+      ],
+      "author": "تحليل أخبار الرياضة — من وقائع الماتش",
+      "updated_at": "2026-12-24T14:35:00Z"
+     }
     },
     {
      "id": "401879204",
@@ -3482,7 +4169,87 @@
      "chances_video": "ملخص الفرص لسه مش متاح",
      "chances_video_fallback": null,
      "chances_video_embeddable": false,
-     "status": "finished"
+     "status": "finished",
+     "analysis": {
+      "headline": "أرسنال يحسم قمة الأول مع الأخير 3-2… وبرونو يرد بهدفين",
+      "body": "أرسنال كسب مانشستر يونايتد 3-2 في الجولة 16، بعد شوط أول سيطر عليه تمامًا: كريستوس تسوليس افتتح في الدقيقة 7، وبييرو هينكابي ضاعف برأسية في الدقيقة 32، قبل أن يقلص برونو فيرنانديز الفارق من ركلة جزاء في الوقت بدل الضائع للشوط الأول (45+4).\n\nفي الشوط الثاني سجل كاي هافيرتز الهدف الثالث لأرسنال في الدقيقة 49، لكن برونو رد برأسية في الدقيقة 52 جعل النتيجة 3-2 وأعاد يونايتد للمباراة حتى النهاية.\n\nالمباراة كانت عصبية: 7 إنذارات بين الفريقين، منها إنذاران لأرسنال في الوقت بدل الضائع للشوط الأول (تسوليس وجابرييل ماجالياس) قبل ركلة الجزاء مباشرة.\n\nبالنتيجة، أرسنال في الصدارة بـ37 نقطة من 16 مباراة (11 فوزًا و4 تعادلات وخسارة واحدة)، ويونايتد في القاع بـ11 نقطة و9 هزائم.",
+      "key_points": [
+       "تسوليس 7' وهينكابي 32' وهافيرتز 49' لأرسنال",
+       "برونو فيرنانديز هدفين: ركلة جزاء 45+4 ورأسية 52",
+       "7 إنذارات في المباراة",
+       "أرسنال الأول بـ37 نقطة ويونايتد الأخير بـ11"
+      ],
+      "timeline": [
+       {
+        "minute": "7'",
+        "type": "goal",
+        "team": "أرسنال",
+        "text": "كريستوس تسوليس (صناعة جابرييل ماجالياس) — 1-0"
+       },
+       {
+        "minute": "32'",
+        "type": "goal",
+        "team": "أرسنال",
+        "text": "بييرو هينكابي برأسية (صناعة بن وايت) — 2-0"
+       },
+       {
+        "minute": "35'",
+        "type": "yellow",
+        "team": "مانشستر يونايتد",
+        "text": "ماسون ماونت"
+       },
+       {
+        "minute": "45+1'",
+        "type": "yellow",
+        "team": "أرسنال",
+        "text": "كريستوس تسوليس"
+       },
+       {
+        "minute": "45+2'",
+        "type": "yellow",
+        "team": "أرسنال",
+        "text": "جابرييل ماجالياس"
+       },
+       {
+        "minute": "45+4'",
+        "type": "penalty",
+        "team": "مانشستر يونايتد",
+        "text": "برونو فيرنانديز من ركلة جزاء — 2-1"
+       },
+       {
+        "minute": "49'",
+        "type": "goal",
+        "team": "أرسنال",
+        "text": "كاي هافيرتز (صناعة بن وايت) — 3-1"
+       },
+       {
+        "minute": "52'",
+        "type": "goal",
+        "team": "مانشستر يونايتد",
+        "text": "برونو فيرنانديز برأسية (صناعة ماركوس راشفورد) — 3-2"
+       },
+       {
+        "minute": "64'",
+        "type": "yellow",
+        "team": "مانشستر يونايتد",
+        "text": "أندريه سانتوس"
+       },
+       {
+        "minute": "74'",
+        "type": "yellow",
+        "team": "مانشستر يونايتد",
+        "text": "ماركوس راشفورد"
+       },
+       {
+        "minute": "83'",
+        "type": "yellow",
+        "team": "مانشستر يونايتد",
+        "text": "نصير مزراوي"
+       }
+      ],
+      "author": "تحليل أخبار الرياضة — من وقائع الماتش",
+      "updated_at": "2026-12-24T14:35:00Z"
+     }
     },
     {
      "id": "401878739",
@@ -3614,7 +4381,62 @@
      "chances_video": "ملخص الفرص لسه مش متاح",
      "chances_video_fallback": null,
      "chances_video_embeddable": false,
-     "status": "finished"
+     "status": "finished",
+     "analysis": {
+      "headline": "دييغو جوميز بهدفين… برايتون يكتسح إبسويتش برباعية",
+      "body": "برايتون كسب إبسويتش تاون 4-0، وكل الأهداف جاءت بعد الدقيقة 36: دييغو جوميز افتتح في الدقيقة 36، وأضاف الثاني في الدقيقة 59 بصناعة شيما أندريس، ثم سجل باسكال جروس الثالث في الدقيقة 68، وأكمل يانكوبا مينتيه الرباعية برأسية في الدقيقة 82.\n\nالمباراة كانت نظيفة نسبيًا: إنذاران لإبسويتش (جريفز 7، والتون 86) وإنذار واحد لبرايتون (هينشلوود 49)، وهو ما يعكس السيطرة الكاملة لأصحاب الأرض.\n\nبرايتون بذلك يرفع رصيده إلى 30 نقطة في المركز الثالث، وهو صاحب أفضل خط دفاع في الدوري بـ11 هدفًا فقط استقبلها في 16 مباراة.",
+      "key_points": [
+       "دييغو جوميز هدفين: 36 و59",
+       "جروس 68 ومينتيه 82",
+       "برايتون ثالث بـ30 نقطة وأفضل دفاع في الدوري (11 هدفًا)"
+      ],
+      "timeline": [
+       {
+        "minute": "7'",
+        "type": "yellow",
+        "team": "إبسويتش تاون",
+        "text": "جاكوب جريفز"
+       },
+       {
+        "minute": "36'",
+        "type": "goal",
+        "team": "برايتون",
+        "text": "دييغو جوميز — 1-0"
+       },
+       {
+        "minute": "49'",
+        "type": "yellow",
+        "team": "برايتون",
+        "text": "جاك هينشلوود"
+       },
+       {
+        "minute": "59'",
+        "type": "goal",
+        "team": "برايتون",
+        "text": "دييغو جوميز (صناعة شيما أندريس) — 2-0"
+       },
+       {
+        "minute": "68'",
+        "type": "goal",
+        "team": "برايتون",
+        "text": "باسكال جروس (صناعة ماكسيم دي كويبر) — 3-0"
+       },
+       {
+        "minute": "82'",
+        "type": "goal",
+        "team": "برايتون",
+        "text": "يانكوبا مينتيه برأسية (صناعة ماكسيم دي كويبر) — 4-0"
+       },
+       {
+        "minute": "86'",
+        "type": "yellow",
+        "team": "إبسويتش تاون",
+        "text": "كريستيان والتون"
+       }
+      ],
+      "author": "تحليل أخبار الرياضة — من وقائع الماتش",
+      "updated_at": "2026-12-24T19:20:00Z"
+     }
     }
    ],
    "live": []
@@ -3833,7 +4655,68 @@
      "chances_video": "ملخص الفرص لسه مش متاح",
      "chances_video_fallback": null,
      "chances_video_embeddable": false,
-     "status": "finished"
+     "status": "finished",
+     "analysis": {
+      "headline": "بعشرة لاعبين… بيلباو يقلبها على بيتيس بثنائية",
+      "body": "أتلتيك بيلباو كسب ريال بيتيس 2-1 رغم لعبه بعشرة لاعبين من الدقيقة 44 بعد طرد إينياكي ويليامز، وبعد تأخره بهدف نيلسون ديوسا في الدقيقة 10.\n\nروبرت نافارو أدرك التعادل في الدقيقة 49 بصناعة أويان سانسيت، ثم سجل نيكو ويليامز هدف الفوز من ركلة حرة مباشرة في الدقيقة 66.\n\nالمباراة كانت عصبية في نهايتها: بيتيس أخذ 4 إنذارات (فيربو 51، ناتان وديوسا في 90+7) مقابل إنذارين لبيلباو، لكن الفريق الباسكي حافظ على تقدمه حتى النهاية.",
+      "key_points": [
+       "طرد إينياكي ويليامز د.44 وبيلباو كمل بعشرة",
+       "نافارو 49 ونيكو ويليامز من ركلة حرة 66",
+       "بيتيس تقدم أولًا بهدف ديوسا 10"
+      ],
+      "timeline": [
+       {
+        "minute": "10'",
+        "type": "goal",
+        "team": "ريال بيتيس",
+        "text": "نيلسون ديوسا (صناعة أيتور رويبال) — 0-1"
+       },
+       {
+        "minute": "44'",
+        "type": "red",
+        "team": "أتلتيك بيلباو",
+        "text": "إينياكي ويليامز"
+       },
+       {
+        "minute": "45+4'",
+        "type": "yellow",
+        "team": "أتلتيك بيلباو",
+        "text": "إيميريك لابورتي"
+       },
+       {
+        "minute": "49'",
+        "type": "goal",
+        "team": "أتلتيك بيلباو",
+        "text": "روبرت نافارو (صناعة أويان سانسيت) — 1-1"
+       },
+       {
+        "minute": "51'",
+        "type": "yellow",
+        "team": "ريال بيتيس",
+        "text": "جونيور فيربو"
+       },
+       {
+        "minute": "66'",
+        "type": "goal",
+        "team": "أتلتيك بيلباو",
+        "text": "نيكو ويليامز من ركلة حرة مباشرة — 2-1"
+       },
+       {
+        "minute": "90+7'",
+        "type": "yellow",
+        "team": "ريال بيتيس",
+        "text": "ناتان"
+       },
+       {
+        "minute": "90+7'",
+        "type": "yellow",
+        "team": "ريال بيتيس",
+        "text": "نيلسون ديوسا"
+       }
+      ],
+      "author": "تحليل أخبار الرياضة — من وقائع الماتش",
+      "updated_at": "2026-12-24T19:20:00Z"
+     }
     },
     {
      "id": "401882763",
@@ -3960,7 +4843,69 @@
      "chances_video": "ملخص الفرص لسه مش متاح",
      "chances_video_fallback": null,
      "chances_video_embeddable": false,
-     "status": "finished"
+     "status": "finished",
+     "analysis": {
+      "headline": "مبابي بهدفين وبيلينجهام… ريال مدريد ينهي 2026 بثلاثية",
+      "body": "ريال مدريد كسب ديبورتيفو 3-0: ركلة جزاء نفذها كيليان مبابي في الدقيقة 20، ثم هدف ثانٍ لمبابي في الدقيقة 65 بعد تمريرة أردا جولر، وهدف ثالث لجود بيلينجهام في الدقيقة 78 بصناعة من مبابي.\n\nديبورتيفو لم يسجل، لكنه كان الطرف الأكثر خشونة في آخر عشر دقايق: 3 إنذارات بين الدقيقة 84 و89 (لورييرو، كاسادو، ألتيميرا) مقابل إنذارين لريال مدريد (كامافينجا 13، مبابي 87).\n\nبالنتيجة، ريال مدريد رفع رصيده إلى 43 نقطة في المركز الثاني من 18 مباراة (14 فوزًا و3 هزائم)، وهو أفضل خط دفاع في الدوري بـ14 هدفًا فقط استقبلها.\n\nديبورتيفو بقى 13 بـ19 نقطة (4 انتصارات و7 تعادلات و6 هزائم)، ويبتعد عن مراكز الأمان بفارق بسيط قبل النصف الثاني من الموسم.",
+      "key_points": [
+       "مبابي: ركلة جزاء 20' وهدف 65'",
+       "بيلينجهام 78' بصناعة مبابي",
+       "ريال مدريد 43 نقطة وأفضل دفاع في الدوري (14 هدفًا)",
+       "ديبورتيفو 13 بـ19 نقطة و7 تعادلات"
+      ],
+      "timeline": [
+       {
+        "minute": "13'",
+        "type": "yellow",
+        "team": "ريال مدريد",
+        "text": "إدواردو كامافينجا"
+       },
+       {
+        "minute": "20'",
+        "type": "penalty",
+        "team": "ريال مدريد",
+        "text": "كيليان مبابي من ركلة جزاء — 0-1"
+       },
+       {
+        "minute": "65'",
+        "type": "goal",
+        "team": "ريال مدريد",
+        "text": "كيليان مبابي (صناعة أردا جولر) — 0-2"
+       },
+       {
+        "minute": "78'",
+        "type": "goal",
+        "team": "ريال مدريد",
+        "text": "جود بيلينجهام (صناعة كيليان مبابي) — 0-3"
+       },
+       {
+        "minute": "84'",
+        "type": "yellow",
+        "team": "ديبورتيفو",
+        "text": "ميجل لورييرو"
+       },
+       {
+        "minute": "87'",
+        "type": "yellow",
+        "team": "ريال مدريد",
+        "text": "كيليان مبابي"
+       },
+       {
+        "minute": "87'",
+        "type": "yellow",
+        "team": "ديبورتيفو",
+        "text": "مارك كاسادو"
+       },
+       {
+        "minute": "89'",
+        "type": "yellow",
+        "team": "ديبورتيفو",
+        "text": "أدريا ألتيميرا"
+       }
+      ],
+      "author": "تحليل أخبار الرياضة — من وقائع الماتش",
+      "updated_at": "2026-12-24T14:35:00Z"
+     }
     },
     {
      "id": "401882766",
@@ -4078,7 +5023,62 @@
      "chances_video": "ملخص الفرص لسه مش متاح",
      "chances_video_fallback": null,
      "chances_video_embeddable": false,
-     "status": "finished"
+     "status": "finished",
+     "analysis": {
+      "headline": "مارتينيز وبويه يقودان ألافيس لفوز نظيف على إلتشي",
+      "body": "ألافيس كسب إلتشي 2-0 بهدفين في الشوط الثاني: توني مارتينيز افتتح في الدقيقة 59 بصناعة عبده الرباح، وأضاف لوكاس بويه الثاني برأسية في الدقيقة 71 بصناعة أنخيل بيريز.\n\nالمباراة كانت خشنة من جانب ألافيس: 6 إنذارات للفريق (منها إنذاران في الدقيقة 66 لتيناليا ومارتينيز)، مقابل إنذار واحد لإلتشي في الوقت بدل الضائع.\n\nالفوز يمنح ألافيس ثلاث نقاط كاملة دون أن يستقبل أي هدف، في مباراة لم يسدد فيها إلتشي ما يكفي لتهديد المرمى.",
+      "key_points": [
+       "مارتينيز 59 وبويه 71",
+       "ألافيس 6 إنذارات وإلتشي إنذار واحد",
+       "شباك إلتشي استقبلت هدفين في آخر 12 دقيقة من الشوط الثاني"
+      ],
+      "timeline": [
+       {
+        "minute": "44'",
+        "type": "yellow",
+        "team": "ألافيس",
+        "text": "أنخيل بيريز"
+       },
+       {
+        "minute": "59'",
+        "type": "goal",
+        "team": "ألافيس",
+        "text": "توني مارتينيز (صناعة عبده الرباح) — 1-0"
+       },
+       {
+        "minute": "66'",
+        "type": "yellow",
+        "team": "ألافيس",
+        "text": "ناهويل تيناليا"
+       },
+       {
+        "minute": "66'",
+        "type": "yellow",
+        "team": "ألافيس",
+        "text": "توني مارتينيز"
+       },
+       {
+        "minute": "69'",
+        "type": "yellow",
+        "team": "ألافيس",
+        "text": "عبده الرباح"
+       },
+       {
+        "minute": "71'",
+        "type": "goal",
+        "team": "ألافيس",
+        "text": "لوكاس بويه برأسية (صناعة أنخيل بيريز) — 2-0"
+       },
+       {
+        "minute": "90+2'",
+        "type": "yellow",
+        "team": "إلتشي",
+        "text": "إثيكيل بونثي"
+       }
+      ],
+      "author": "تحليل أخبار الرياضة — من وقائع الماتش",
+      "updated_at": "2026-12-24T19:20:00Z"
+     }
     }
    ],
    "live": []
@@ -4304,7 +5304,51 @@
      "chances_video": "ملخص الفرص لسه مش متاح",
      "chances_video_fallback": null,
      "chances_video_embeddable": false,
-     "status": "finished"
+     "status": "finished",
+     "analysis": {
+      "headline": "هويلوند وماكتوميناي في مواجهة كيسييه وكرستوفيتش… تعادل أربعة أهداف",
+      "body": "أتالانتا ونابولي تعادلا 2-2 في الجولة 16: راسموس هويلوند افتتح لنابولي في الدقيقة 15، وفرانك كيسييه عادل من ركلة جزاء في الدقيقة 40، ثم أعاد سكوت ماكتوميناي التقدم لنابولي برأسية في الدقيقة 45+1، وأدرك نيكولا كرستوفيتش التعادل لأتالانتا في الدقيقة 65.\n\nالتبادل في النتيجة جاء من أربعة لاعبين مختلفين، والإنذارات كانت قليلة (كيسييه 55 فقط)، وهو ما يعكس مباراة مفتوحة أكثر منها خشنة.\n\nقبل المباراة كان أتالانتا تاسعًا بـ23 نقطة ونابولي عاشرًا بـ21 نقطة، والفريقان متقاربان في الأرقام: أتالانتا 30 هدفًا سجل و29 استقبل، ونابولي 22 سجل و18 استقبل.\n\nالتعادل يحافظ على الفارق بين الفريقين في وسط الجدول ويبعد كلاهما عن المراكز الأوروبية.",
+      "key_points": [
+       "هويلوند 15' وكيسييه ركلة جزاء 40'",
+       "ماكتوميناي 45+1' وكرستوفيتش 65'",
+       "4 أهداف لـ4 لاعبين مختلفين",
+       "أتالانتا 23 نقطة ونابولي 21 قبل المباراة"
+      ],
+      "timeline": [
+       {
+        "minute": "15'",
+        "type": "goal",
+        "team": "نابولي",
+        "text": "راسموس هويلوند (صناعة ماتيو بوليتانو) — 0-1"
+       },
+       {
+        "minute": "40'",
+        "type": "penalty",
+        "team": "أتالانتا",
+        "text": "فرانك كيسييه من ركلة جزاء — 1-1"
+       },
+       {
+        "minute": "45+1'",
+        "type": "goal",
+        "team": "نابولي",
+        "text": "سكوت ماكتوميناي برأسية (صناعة جيوفاني دي لورينزو) — 1-2"
+       },
+       {
+        "minute": "55'",
+        "type": "yellow",
+        "team": "أتالانتا",
+        "text": "فرانك كيسييه"
+       },
+       {
+        "minute": "65'",
+        "type": "goal",
+        "team": "أتالانتا",
+        "text": "نيكولا كرستوفيتش (صناعة نيكولا زاليفسكي) — 2-2"
+       }
+      ],
+      "author": "تحليل أخبار الرياضة — من وقائع الماتش",
+      "updated_at": "2026-12-24T14:35:00Z"
+     }
     },
     {
      "id": "401875045",
@@ -4422,7 +5466,50 @@
      "chances_video": "ملخص الفرص لسه مش متاح",
      "chances_video_fallback": null,
      "chances_video_embeddable": false,
-     "status": "finished"
+     "status": "finished",
+     "analysis": {
+      "headline": "أودينيزي يحسمها في 9 دقايق… هدفان في آخر 25 دقيقة بجنوى",
+      "body": "أودينيزي كسب جنوى 2-0 في الدوري الإيطالي، بهدف أويير زاراجا في الدقيقة 68 بصناعة يورخن إيكلينكامب، ثم هدف إدريسا غاي في الدقيقة 77 بصناعة حسني كامارا.\n\nالمباراة كانت متكافئة حتى الدقيقة 68، لكن أودينيزي استغل الفرصتين وسجل في 9 دقائق، بينما لم ينجح جنوى في الوصول للشباك.\n\nالإنذارات توزعت في آخر الدقائق: زاراجا 83، ثم إيبوسي وفيتينيا في الدقيقة 90+4.",
+      "key_points": [
+       "زاراجا 68 وغاي 77",
+       "هدفان في 9 دقائق",
+       "جنوى فشل في التسجيل رغم لعبه على ملعبه"
+      ],
+      "timeline": [
+       {
+        "minute": "68'",
+        "type": "goal",
+        "team": "أودينيزي",
+        "text": "أويير زاراجا (صناعة يورخن إيكلينكامب) — 0-1"
+       },
+       {
+        "minute": "77'",
+        "type": "goal",
+        "team": "أودينيزي",
+        "text": "إدريسا غاي (صناعة حسني كامارا) — 0-2"
+       },
+       {
+        "minute": "83'",
+        "type": "yellow",
+        "team": "أودينيزي",
+        "text": "أويير زاراجا"
+       },
+       {
+        "minute": "90+4'",
+        "type": "yellow",
+        "team": "أودينيزي",
+        "text": "إنزو إيبوسي"
+       },
+       {
+        "minute": "90+4'",
+        "type": "yellow",
+        "team": "جنوى",
+        "text": "فيتينيا"
+       }
+      ],
+      "author": "تحليل أخبار الرياضة — من وقائع الماتش",
+      "updated_at": "2026-12-24T19:20:00Z"
+     }
     },
     {
      "id": "401874785",
@@ -4533,7 +5620,56 @@
      "chances_video": "ملخص الفرص لسه مش متاح",
      "chances_video_fallback": null,
      "chances_video_embeddable": false,
-     "status": "finished"
+     "status": "finished",
+     "analysis": {
+      "headline": "ركلة جزاء ماندراغورا تمنح تورينو الفوز على كالياري",
+      "body": "تورينو كسب كالياري 1-0 بهدف رولاندو ماندراغورا من ركلة جزاء في الدقيقة 31، في مباراة حسمها هدف واحد.\n\nكالياري حاول بعد التأخر لكنه لم يسجل، وأخذ إنذارًا واحدًا (ييري مينا 30) مقابل 4 إنذارات لتورينو (باترسون 11، كاسادي 83، أبوقحلال 88، بيري 90+1).\n\nالثلاث نقاط ترفع رصيد تورينو في منتصف الجدول، وتترك كالياري بدون نقاط من هذه المباراة.",
+      "key_points": [
+       "هدف المباراة الوحيد: ماندراغورا من ركلة جزاء د.31",
+       "تورينو 4 إنذارات وكالياري إنذار واحد",
+       "كالياري لم يسجل رغم لعبه 60 دقيقة بعد الهدف"
+      ],
+      "timeline": [
+       {
+        "minute": "11'",
+        "type": "yellow",
+        "team": "تورينو",
+        "text": "ناثان باترسون"
+       },
+       {
+        "minute": "30'",
+        "type": "yellow",
+        "team": "كالياري",
+        "text": "ييري مينا"
+       },
+       {
+        "minute": "31'",
+        "type": "penalty",
+        "team": "تورينو",
+        "text": "رولاندو ماندراغورا من ركلة جزاء — 1-0"
+       },
+       {
+        "minute": "83'",
+        "type": "yellow",
+        "team": "تورينو",
+        "text": "تشيزاري كاسادي"
+       },
+       {
+        "minute": "88'",
+        "type": "yellow",
+        "team": "تورينو",
+        "text": "زكريا أبوقحلال"
+       },
+       {
+        "minute": "90+1'",
+        "type": "yellow",
+        "team": "تورينو",
+        "text": "لوكاس بيري"
+       }
+      ],
+      "author": "تحليل أخبار الرياضة — من وقائع الماتش",
+      "updated_at": "2026-12-24T19:20:00Z"
+     }
     }
    ],
    "live": []
@@ -4752,7 +5888,62 @@
      "chances_video": "ملخص الفرص لسه مش متاح",
      "chances_video_fallback": null,
      "chances_video_embeddable": false,
-     "status": "finished"
+     "status": "finished",
+     "analysis": {
+      "headline": "أيخان في الدقيقة 90+4… شالكه يخطف الفوز من مونشنغلادباخ",
+      "body": "شالكه كسب بوروسيا مونشنغلادباخ 2-1 بهدف قاتل لميرت جان أيخان برأسية في الدقيقة 90+4 بصناعة عادل أوشيش، بعدما كان مونشنغلادباخ قد أدرك التعادل في الدقيقة 50 عبر تيم كلايندينست بصناعة روبن هالك.\n\nهوانغ هي تشان كان افتتح التسجيل لشالكه في الدقيقة 30، وهو أول أهداف الفريق على ملعبه هذا الموسم بحسب ملخص البوندسليجا الرسمي.\n\nالمباراة شهدت 4 إنذارات: نويهاوس (مونشنغلادباخ) 17، غانتنباين 33، أونو 56، وأيخان نفسه في 90+2 قبل أن يسجل هدف الفوز بدقيقتين.",
+      "key_points": [
+       "هوانغ 30 وأيخان 90+4 لشالكه",
+       "كلايندينست أدرك التعادل 50",
+       "أول أهداف شالكه على ملعبه هذا الموسم (ملخص البوندسليجا الرسمي)"
+      ],
+      "timeline": [
+       {
+        "minute": "17'",
+        "type": "yellow",
+        "team": "بوروسيا مونشنغلادباخ",
+        "text": "فلوريان نويهاوس"
+       },
+       {
+        "minute": "30'",
+        "type": "goal",
+        "team": "شالكه",
+        "text": "هوانغ هي تشان — 1-0"
+       },
+       {
+        "minute": "33'",
+        "type": "yellow",
+        "team": "شالكه",
+        "text": "أدريان غانتنباين"
+       },
+       {
+        "minute": "50'",
+        "type": "goal",
+        "team": "بوروسيا مونشنغلادباخ",
+        "text": "تيم كلايندينست (صناعة روبن هالك) — 1-1"
+       },
+       {
+        "minute": "56'",
+        "type": "yellow",
+        "team": "بوروسيا مونشنغلادباخ",
+        "text": "زينتو أونو"
+       },
+       {
+        "minute": "90+2'",
+        "type": "yellow",
+        "team": "شالكه",
+        "text": "ميرت جان أيخان"
+       },
+       {
+        "minute": "90+4'",
+        "type": "goal",
+        "team": "شالكه",
+        "text": "ميرت جان أيخان برأسية (صناعة عادل أوشيش) — 2-1"
+       }
+      ],
+      "author": "تحليل أخبار الرياضة — من وقائع الماتش",
+      "updated_at": "2026-12-24T19:20:00Z"
+     }
     },
     {
      "id": "401884694",
@@ -4898,7 +6089,86 @@
      "chances_video": "ملخص الفرص لسه مش متاح",
      "chances_video_fallback": null,
      "chances_video_embeddable": false,
-     "status": "finished"
+     "status": "finished",
+     "analysis": {
+      "headline": "خماسية هوفنهايم… داغيم بهدفين ويونيون برلين ينهار في ملعبه",
+      "body": "هوفنهايم كسب يونيون برلين 5-1 خارج ملعبه، بثلاثية في الشوط الأول: آدم داغيم في الدقيقة 6، آدم هولوتشيك في الدقيقة 14، ثم داغيم مرة أخرى في الدقيقة 43 بصناعة فيسنيك أصالاني.\n\nفي الشوط الثاني أضاف فلاديمير كوفال الرابع من ركلة حرة في الدقيقة 64، وقلص ليوبولد كويرفيلد النتيجة برأسية في الدقيقة 79، قبل أن يعيد فالنتين لاسيغ الفارق بهدف خامس في الدقيقة 90 بصناعة أندريه كراماريتش.\n\nيونيون برلين أخذ 3 إنذارات في الشوط الثاني (فان دين بوش، شيفر، تريمل) مقابل إنذارين لهوفنهايم، في مباراة انتهت بفارق أربعة أهداف.",
+      "key_points": [
+       "داغيم هدفين (6 و43) وهولوتشيك 14",
+       "كوفال من ركلة حرة 64 ولاسيغ 90",
+       "يونيون برلين استقبل 3 أهداف في أول 43 دقيقة"
+      ],
+      "timeline": [
+       {
+        "minute": "6'",
+        "type": "goal",
+        "team": "هوفنهايم",
+        "text": "آدم داغيم — 0-1"
+       },
+       {
+        "minute": "14'",
+        "type": "goal",
+        "team": "هوفنهايم",
+        "text": "آدم هولوتشيك — 0-2"
+       },
+       {
+        "minute": "43'",
+        "type": "goal",
+        "team": "هوفنهايم",
+        "text": "آدم داغيم (صناعة فيسنيك أصالاني) — 0-3"
+       },
+       {
+        "minute": "47'",
+        "type": "yellow",
+        "team": "هوفنهايم",
+        "text": "بامباسي كونتيه"
+       },
+       {
+        "minute": "52'",
+        "type": "yellow",
+        "team": "يونيون برلين",
+        "text": "زينو فان دين بوش"
+       },
+       {
+        "minute": "63'",
+        "type": "yellow",
+        "team": "يونيون برلين",
+        "text": "أندراش شيفر"
+       },
+       {
+        "minute": "64'",
+        "type": "goal",
+        "team": "هوفنهايم",
+        "text": "فلاديمير كوفال من ركلة حرة — 0-4"
+       },
+       {
+        "minute": "69'",
+        "type": "yellow",
+        "team": "يونيون برلين",
+        "text": "كريستوفر تريمل"
+       },
+       {
+        "minute": "74'",
+        "type": "yellow",
+        "team": "هوفنهايم",
+        "text": "كوكي ماتشيدا"
+       },
+       {
+        "minute": "79'",
+        "type": "goal",
+        "team": "يونيون برلين",
+        "text": "ليوبولد كويرفيلد برأسية (صناعة ليفان بورجو) — 1-4"
+       },
+       {
+        "minute": "90'",
+        "type": "goal",
+        "team": "هوفنهايم",
+        "text": "فالنتين لاسيغ (صناعة أندريه كراماريتش) — 1-5"
+       }
+      ],
+      "author": "تحليل أخبار الرياضة — من وقائع الماتش",
+      "updated_at": "2026-12-24T19:20:00Z"
+     }
     },
     {
      "id": "401884697",
@@ -5023,7 +6293,50 @@
      "chances_video": "ملخص الفرص لسه مش متاح",
      "chances_video_fallback": null,
      "chances_video_embeddable": false,
-     "status": "finished"
+     "status": "finished",
+     "analysis": {
+      "headline": "جوتو في الدقيقة 90+4… فريبورج يخطف ديربي شتوتجارت",
+      "body": "فريبورج كسب شتوتجارت 2-1 بهدف قاتل لكيسوكي جوتو برأسية في الدقيقة 90+4 بصناعة يانيك إنغلرهارت، في ديربي حسمه الفريق صاحب الأرض في الوقت بدل الضائع.\n\nيوتو سوزوكي كان افتتح التسجيل لفريبورج في الدقيقة 16 بصناعة لوكاس كوبلر، وأدرك مكسيميليان ميتلشتات التعادل لشتوتجارت في الدقيقة 48 بصناعة كريس فوريش.\n\nشتوتجارت لعب آخر 11 دقيقة بعشرة لاعبين بعد طرد أنجيلو شتيلر بإنذار ثانٍ في الدقيقة 89، وهي التي سبقت هدف الفوز مباشرة.",
+      "key_points": [
+       "سوزوكي 16 وجوتو 90+4",
+       "ميتلشتات أدرك التعادل 48",
+       "طرد شتيلر (إنذار ثانٍ) د.89 قبل هدف الفوز"
+      ],
+      "timeline": [
+       {
+        "minute": "16'",
+        "type": "goal",
+        "team": "فريبورج",
+        "text": "يوتو سوزوكي (صناعة لوكاس كوبلر) — 1-0"
+       },
+       {
+        "minute": "36'",
+        "type": "yellow",
+        "team": "شتوتجارت",
+        "text": "أنجيلو شتيلر"
+       },
+       {
+        "minute": "48'",
+        "type": "goal",
+        "team": "شتوتجارت",
+        "text": "مكسيميليان ميتلشتات (صناعة كريس فوريش) — 1-1"
+       },
+       {
+        "minute": "89'",
+        "type": "red",
+        "team": "شتوتجارت",
+        "text": "أنجيلو شتيلر (إنذار ثانٍ)"
+       },
+       {
+        "minute": "90+4'",
+        "type": "goal",
+        "team": "فريبورج",
+        "text": "كيسوكي جوتو برأسية (صناعة يانيك إنغلرهارت) — 2-1"
+       }
+      ],
+      "author": "تحليل أخبار الرياضة — من وقائع الماتش",
+      "updated_at": "2026-12-24T19:20:00Z"
+     }
     }
    ],
    "live": []
@@ -5171,7 +6484,44 @@
      "chances_video": "ملخص الفرص لسه مش متاح",
      "chances_video_fallback": null,
      "chances_video_embeddable": false,
-     "status": "finished"
+     "status": "finished",
+     "analysis": {
+      "headline": "جراديشار بهدفين وبنشرقي يرد… سيراميكا والأهلي 2-2",
+      "body": "سيراميكا كليوباترا تعادل مع الأهلي 2-2 في الجولة 12 من الدوري المصري، بعدما كان متقدمًا بهدفين نظيفين.\n\nنيتس جراديشار سجل هدفين متتاليين في الدقيقتين 24 و29، ليدخل سيراميكا الشوط الثاني متقدمًا 2-0، قبل أن يرد أشرف بنشرقي بهدفين في الدقيقتين 51 و70 ليخرج الأهلي بنقطة من مباراة كان قريبًا من خسارتها.\n\nالأهلي دخل المباراة ثانيًا بـ26 نقطة، وسيراميكا رابعًا بـ20 نقطة، والنقطة ترفع رصيد كل منهما نقطة واحدة في صراع المراكز الأولى خلف بيراميدز المتصدر (34 نقطة).",
+      "key_points": [
+       "جراديشار هدفين: 24 و29",
+       "بنشرقي هدفين: 51 و70",
+       "الأهلي عاد من تأخره 0-2 إلى 2-2"
+      ],
+      "timeline": [
+       {
+        "minute": "24'",
+        "type": "goal",
+        "team": "سيراميكا كليوباترا",
+        "text": "نيتس جراديشار — 1-0"
+       },
+       {
+        "minute": "29'",
+        "type": "goal",
+        "team": "سيراميكا كليوباترا",
+        "text": "نيتس جراديشار — 2-0"
+       },
+       {
+        "minute": "51'",
+        "type": "goal",
+        "team": "الأهلي",
+        "text": "أشرف بنشرقي — 2-1"
+       },
+       {
+        "minute": "70'",
+        "type": "goal",
+        "team": "الأهلي",
+        "text": "أشرف بنشرقي — 2-2"
+       }
+      ],
+      "author": "تحليل أخبار الرياضة — من وقائع الماتش",
+      "updated_at": "2026-12-24T20:10:00Z"
+     }
     },
     {
      "id": "375977",
@@ -5489,7 +6839,86 @@
      "chances_video": "ملخص الفرص لسه مش متاح",
      "chances_video_fallback": null,
      "chances_video_embeddable": false,
-     "status": "finished"
+     "status": "finished",
+     "analysis": {
+      "headline": "مبابي بهدفين وثنائية ديوماندي… ريال مدريد يضرب أرسنال برباعية",
+      "body": "ريال مدريد كسب أرسنال 4-2 في دوري أبطال أوروبا، في مباراة شهدت 6 أهداف في أول 45 دقيقة: مبابي افتتح في الدقيقة 2، ويان ديوماندي أضاف الثاني في الدقيقة 4، قبل أن يقلص أوديغارد النتيجة في الدقيقة 13.\n\nمبابي عاد وسجل الثالث في الدقيقة 19، وقلص غيوكيريس النتيجة برأسية في الدقيقة 38، لكن جود بيلينجهام أنهى الشوط الأول بهدف رابع في الدقيقة 45+3 بصناعة دين هويسن.\n\nالشوط الثاني كان أكثر هدوءًا وانتهى بإنذارات فقط (ليويس-كيلي 25، تشواميني 41، برونو غيماريش 60، أوديغارد 64، كوناتي 90+1)، ليخرج ريال مدريد بفوز خارجي مهم.",
+      "key_points": [
+       "مبابي هدفين: 2 و19",
+       "ديوماندي 4 وبيلينجهام 45+3",
+       "6 أهداف في الشوط الأول (4-2)"
+      ],
+      "timeline": [
+       {
+        "minute": "2'",
+        "type": "goal",
+        "team": "ريال مدريد",
+        "text": "كيليان مبابي (صناعة يان ديوماندي) — 0-1"
+       },
+       {
+        "minute": "4'",
+        "type": "goal",
+        "team": "ريال مدريد",
+        "text": "يان ديوماندي (صناعة إدواردو كامافينجا) — 0-2"
+       },
+       {
+        "minute": "13'",
+        "type": "goal",
+        "team": "أرسنال",
+        "text": "مارتن أوديغارد (صناعة مايلز ليويس-كيلي) — 1-2"
+       },
+       {
+        "minute": "19'",
+        "type": "goal",
+        "team": "ريال مدريد",
+        "text": "كيليان مبابي (صناعة فيديريكو فالفيردي) — 1-3"
+       },
+       {
+        "minute": "25'",
+        "type": "yellow",
+        "team": "أرسنال",
+        "text": "مايلز ليويس-كيلي"
+       },
+       {
+        "minute": "38'",
+        "type": "goal",
+        "team": "أرسنال",
+        "text": "فيكتور غيوكيريس برأسية (صناعة ديكلان رايس) — 2-3"
+       },
+       {
+        "minute": "41'",
+        "type": "yellow",
+        "team": "ريال مدريد",
+        "text": "أوريلين تشواميني"
+       },
+       {
+        "minute": "45+3'",
+        "type": "goal",
+        "team": "ريال مدريد",
+        "text": "جود بيلينجهام (صناعة دين هويسن) — 2-4"
+       },
+       {
+        "minute": "60'",
+        "type": "yellow",
+        "team": "أرسنال",
+        "text": "برونو غيماريش"
+       },
+       {
+        "minute": "64'",
+        "type": "yellow",
+        "team": "أرسنال",
+        "text": "مارتن أوديغارد"
+       },
+       {
+        "minute": "90+1'",
+        "type": "yellow",
+        "team": "ريال مدريد",
+        "text": "إبراهيما كوناتي"
+       }
+      ],
+      "author": "تحليل أخبار الرياضة — من وقائع الماتش",
+      "updated_at": "2026-12-24T19:20:00Z"
+     }
     },
     {
      "id": "401915368",
@@ -5614,7 +7043,62 @@
      "chances_video": "ملخص الفرص لسه مش متاح",
      "chances_video_fallback": null,
      "chances_video_embeddable": false,
-     "status": "finished"
+     "status": "finished",
+     "analysis": {
+      "headline": "بيير في الدقيقة 90+5… دورتموند يقلبها على إنتر",
+      "body": "بوروسيا دورتموند كسب إنتر ميلان 2-1 في دوري أبطال أوروبا، بهدف قاتل لمكسيميليان بيير في الدقيقة 90+5 بصناعة فابيو سيلفا، بعدما كان إنتر متقدمًا بهدف ديماركو في الدقيقة 44 بصناعة لاوتارو مارتينيز.\n\nسيرهو غيراسي أدرك التعادل لدورتموند من ركلة جزاء في الدقيقة 63، في وقت كان إنتر قد أخذ 3 إنذارات (أكانجي 42، خوسيه مارتينيز 60، باريلا 63).\n\nدورتموند لعب الشوط الثاني بضغط أعلى، ونجح في تسجيل هدف الفوز في الوقت بدل الضائع، ليحصد ثلاث نقاط ثمينة في دور المجموعة.",
+      "key_points": [
+       "ديماركو 44 لإنتر وغيراسي من ركلة جزاء 63",
+       "بيير 90+5 هدف الفوز",
+       "إنتر 3 إنذارات ودورتموند إنذار واحد"
+      ],
+      "timeline": [
+       {
+        "minute": "42'",
+        "type": "yellow",
+        "team": "إنتر ميلان",
+        "text": "مانويل أكانجي"
+       },
+       {
+        "minute": "44'",
+        "type": "goal",
+        "team": "إنتر ميلان",
+        "text": "فيديريكو ديماركو (صناعة لاوتارو مارتينيز) — 0-1"
+       },
+       {
+        "minute": "45+2'",
+        "type": "yellow",
+        "team": "بوروسيا دورتموند",
+        "text": "جوي فيرمان"
+       },
+       {
+        "minute": "60'",
+        "type": "yellow",
+        "team": "إنتر ميلان",
+        "text": "خوسيه مارتينيز"
+       },
+       {
+        "minute": "63'",
+        "type": "yellow",
+        "team": "إنتر ميلان",
+        "text": "نيكولو باريلا"
+       },
+       {
+        "minute": "63'",
+        "type": "penalty",
+        "team": "بوروسيا دورتموند",
+        "text": "سيرهو غيراسي من ركلة جزاء — 1-1"
+       },
+       {
+        "minute": "90+5'",
+        "type": "goal",
+        "team": "بوروسيا دورتموند",
+        "text": "مكسيميليان بيير (صناعة فابيو سيلفا) — 2-1"
+       }
+      ],
+      "author": "تحليل أخبار الرياضة — من وقائع الماتش",
+      "updated_at": "2026-12-24T19:20:00Z"
+     }
     },
     {
      "id": "401915281",
@@ -5746,7 +7230,74 @@
      "chances_video": "ملخص الفرص لسه مش متاح",
      "chances_video_fallback": null,
      "chances_video_embeddable": false,
-     "status": "finished"
+     "status": "finished",
+     "analysis": {
+      "headline": "لاسك يخطف تعادلًا مثيرًا مع فنربخشة في 90 دقيقة",
+      "body": "لاسك لينز وفنربخشة تعادلا 2-2 في دوري أبطال أوروبا: ماتيو غيندوزي افتتح لفنربخشة في الدقيقة 26، وأدرك صامويل أدينيران التعادل للاسك في الدقيقة 58 بصناعة روبرت ليوبيتشيتش.\n\nماسون غرينوود أعاد التقدم لفنربخشة في الدقيقة 76 بصناعة آرشي براون، لكن كريستوف لانغ سجل هدف التعادل الثاني للاسك في الدقيقة 83.\n\nالمباراة كانت خشنة من جانب لاسك: 3 إنذارات في الشوط الأول (بوغارده 32، أليماو 37، ديبانغو 45) مقابل إنذارين لفنربخشة في الشوط الثاني (غيندوزي 79، براون 90).",
+      "key_points": [
+       "غيندوزي 26 وغرينوود 76 لفنربخشة",
+       "أدينيران 58 ولانغ 83 للاسك",
+       "لاسك 3 إنذارات في الشوط الأول"
+      ],
+      "timeline": [
+       {
+        "minute": "26'",
+        "type": "goal",
+        "team": "فنربخشة",
+        "text": "ماتيو غيندوزي — 0-1"
+       },
+       {
+        "minute": "32'",
+        "type": "yellow",
+        "team": "لاسك لينز",
+        "text": "ميلايو بوغارده"
+       },
+       {
+        "minute": "37'",
+        "type": "yellow",
+        "team": "لاسك لينز",
+        "text": "أليماو"
+       },
+       {
+        "minute": "45'",
+        "type": "yellow",
+        "team": "لاسك لينز",
+        "text": "إيفان ديبانغو"
+       },
+       {
+        "minute": "58'",
+        "type": "goal",
+        "team": "لاسك لينز",
+        "text": "صامويل أدينيران (صناعة روبرت ليوبيتشيتش) — 1-1"
+       },
+       {
+        "minute": "76'",
+        "type": "goal",
+        "team": "فنربخشة",
+        "text": "ماسون غرينوود (صناعة آرشي براون) — 1-2"
+       },
+       {
+        "minute": "79'",
+        "type": "yellow",
+        "team": "فنربخشة",
+        "text": "ماتيو غيندوزي"
+       },
+       {
+        "minute": "83'",
+        "type": "goal",
+        "team": "لاسك لينز",
+        "text": "كريستوف لانغ — 2-2"
+       },
+       {
+        "minute": "90'",
+        "type": "yellow",
+        "team": "فنربخشة",
+        "text": "آرشي براون"
+       }
+      ],
+      "author": "تحليل أخبار الرياضة — من وقائع الماتش",
+      "updated_at": "2026-12-24T19:20:00Z"
+     }
     }
    ],
    "live": []
@@ -5927,7 +7478,92 @@
      "chances_video": "ملخص الفرص لسه مش متاح",
      "chances_video_fallback": null,
      "chances_video_embeddable": false,
-     "status": "finished"
+     "status": "finished",
+     "analysis": {
+      "headline": "8 أهداف و4-4… الاتحاد والشباب في أعنف تعادل بالدوري السعودي",
+      "body": "الاتحاد والشباب تعادلا 4-4 في مباراة شهدت 8 أهداف، بدأت بهدف جوش براونهيل للشباب في الدقيقة 4، ورد عليه ستيفن بيرغفين للاتحاد في الدقيقة 13.\n\nيانيك كاراسكو أعاد التقدم للشباب من ركلة جزاء في الدقيقة 29، وأدرك يوسف النصيري التعادل في الدقيقة 32، قبل أن يسجل روجر مارتينيز هدف الشباب الثالث في الدقيقة 44.\n\nفي الشوط الثاني سجل صالح الشهري التعادل الثالث للاتحاد في الدقيقة 88، ورد كاراسكو بهدفه الثاني (والرابع للشباب) في الدقيقة 90، قبل أن يدرك جورج إلينيكهينا التعادل 4-4 في الدقيقة 90+4.",
+      "key_points": [
+       "كاراسكو هدفين (ركلة جزاء 29 و90)",
+       "بيرغفين 13 والنصيري 32 والشهري 88 وإلينيكهينا 90+4 للاتحاد",
+       "8 أهداف و6 إنذارات"
+      ],
+      "timeline": [
+       {
+        "minute": "4'",
+        "type": "goal",
+        "team": "الشباب",
+        "text": "جوش براونهيل — 0-1"
+       },
+       {
+        "minute": "13'",
+        "type": "goal",
+        "team": "الاتحاد",
+        "text": "ستيفن بيرغفين — 1-1"
+       },
+       {
+        "minute": "29'",
+        "type": "penalty",
+        "team": "الشباب",
+        "text": "يانيك كاراسكو من ركلة جزاء — 1-2"
+       },
+       {
+        "minute": "32'",
+        "type": "goal",
+        "team": "الاتحاد",
+        "text": "يوسف النصيري — 2-2"
+       },
+       {
+        "minute": "40'",
+        "type": "yellow",
+        "team": "الشباب",
+        "text": "جوش براونهيل"
+       },
+       {
+        "minute": "44'",
+        "type": "goal",
+        "team": "الشباب",
+        "text": "روجر مارتينيز — 2-3"
+       },
+       {
+        "minute": "61'",
+        "type": "yellow",
+        "team": "الاتحاد",
+        "text": "ستيفن بيرغفين"
+       },
+       {
+        "minute": "75'",
+        "type": "yellow",
+        "team": "الشباب",
+        "text": "عبدالله الهوساوي"
+       },
+       {
+        "minute": "88'",
+        "type": "goal",
+        "team": "الاتحاد",
+        "text": "صالح الشهري — 3-3"
+       },
+       {
+        "minute": "90'",
+        "type": "goal",
+        "team": "الشباب",
+        "text": "يانيك كاراسكو — 3-4"
+       },
+       {
+        "minute": "90+2'",
+        "type": "yellow",
+        "team": "الشباب",
+        "text": "ريكاردو ماتياس"
+       },
+       {
+        "minute": "90+4'",
+        "type": "goal",
+        "team": "الاتحاد",
+        "text": "جورج إلينيكهينا — 4-4"
+       }
+      ],
+      "author": "تحليل أخبار الرياضة — من وقائع الماتش",
+      "updated_at": "2026-12-24T19:20:00Z"
+     }
     },
     {
      "id": "401900900",
@@ -5986,7 +7622,68 @@
      "chances_video": "ملخص الفرص لسه مش متاح",
      "chances_video_fallback": null,
      "chances_video_embeddable": false,
-     "status": "finished"
+     "status": "finished",
+     "analysis": {
+      "headline": "رباعية الهلال… كانو ومارتينيلي وواتكينز وهيرنانديز",
+      "body": "الهلال كسب الرياض 4-0 خارج ملعبه، بأربعة أهداف من أربعة لاعبين مختلفين: محمد كنو في الدقيقة 26، غابرييل مارتينيلي في الدقيقة 43، أولي واتكينز في الدقيقة 45+1، وتيو هيرنانديز في الدقيقة 60.\n\nالهلال حسم الشوط الأول بثلاثية، وأضاف الرابع بعد ربع ساعة من الشوط الثاني، بينما لم ينجح الرياض في التسجيل.\n\nالإنذارات: عبدول كيتا للرياض في الدقيقة 37، وثلاثة إنذارات للهلال (مارتينيلي 67، كنو 82، العويس 86).",
+      "key_points": [
+       "4 أهداف لـ4 لاعبين مختلفين",
+       "ثلاثية في الشوط الأول (26، 43، 45+1)",
+       "الهلال يخرج بشباك نظيفة"
+      ],
+      "timeline": [
+       {
+        "minute": "26'",
+        "type": "goal",
+        "team": "الهلال",
+        "text": "محمد كنو — 0-1"
+       },
+       {
+        "minute": "37'",
+        "type": "yellow",
+        "team": "الرياض",
+        "text": "عبدول كيتا"
+       },
+       {
+        "minute": "43'",
+        "type": "goal",
+        "team": "الهلال",
+        "text": "غابرييل مارتينيلي — 0-2"
+       },
+       {
+        "minute": "45+1'",
+        "type": "goal",
+        "team": "الهلال",
+        "text": "أولي واتكينز — 0-3"
+       },
+       {
+        "minute": "60'",
+        "type": "goal",
+        "team": "الهلال",
+        "text": "تيو هيرنانديز — 0-4"
+       },
+       {
+        "minute": "67'",
+        "type": "yellow",
+        "team": "الهلال",
+        "text": "غابرييل مارتينيلي"
+       },
+       {
+        "minute": "82'",
+        "type": "yellow",
+        "team": "الهلال",
+        "text": "محمد كنو"
+       },
+       {
+        "minute": "86'",
+        "type": "yellow",
+        "team": "الهلال",
+        "text": "محمد العويس"
+       }
+      ],
+      "author": "تحليل أخبار الرياضة — من وقائع الماتش",
+      "updated_at": "2026-12-24T19:20:00Z"
+     }
     },
     {
      "id": "401900846",
@@ -6031,7 +7728,56 @@
      "chances_video": "ملخص الفرص لسه مش متاح",
      "chances_video_fallback": null,
      "chances_video_embeddable": false,
-     "status": "finished"
+     "status": "finished",
+     "analysis": {
+      "headline": "البهرواي بهدفين وعشرة لاعبين… التعاون يكسب الفيصلي",
+      "body": "التعاون كسب الفيصلي 2-0 بهدفين ليونس البهرواي في الدقيقتين 45 و49، في مباراة أنهى فيها التعاون بعشرة لاعبين بعد طرد محمد الحريجي في الدقيقة 52.\n\nالفيصلي لم يستغل النقص العددي، وسجل إنذارًا واحدًا (خايمي سيواني 12)، مقابل 3 إنذارات للتعاون (الغامدي 15، غياغون 51).\n\nالفوز يمنح التعاون ثلاث نقاط رغم لعبه آخر 38 دقيقة بعشرة لاعبين.",
+      "key_points": [
+       "البهرواي هدفين: 45 و49",
+       "طرد محمد الحريجي د.52",
+       "التعاون حافظ على نظافة شباكه بعشرة لاعبين"
+      ],
+      "timeline": [
+       {
+        "minute": "12'",
+        "type": "yellow",
+        "team": "الفيصلي",
+        "text": "خايمي سيواني"
+       },
+       {
+        "minute": "15'",
+        "type": "yellow",
+        "team": "التعاون",
+        "text": "فارس الغامدي"
+       },
+       {
+        "minute": "45'",
+        "type": "goal",
+        "team": "التعاون",
+        "text": "يونس البهرواي — 1-0"
+       },
+       {
+        "minute": "49'",
+        "type": "goal",
+        "team": "التعاون",
+        "text": "يونس البهرواي — 2-0"
+       },
+       {
+        "minute": "51'",
+        "type": "yellow",
+        "team": "التعاون",
+        "text": "بارفيه غياغون"
+       },
+       {
+        "minute": "52'",
+        "type": "red",
+        "team": "التعاون",
+        "text": "محمد الحريجي"
+       }
+      ],
+      "author": "تحليل أخبار الرياضة — من وقائع الماتش",
+      "updated_at": "2026-12-24T19:20:00Z"
+     }
     }
    ],
    "live": []
