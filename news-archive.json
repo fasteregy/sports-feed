@@ -1,7 +1,7 @@
 {
  "schema": 1,
- "updated_at": "2026-12-25T04:23:15Z",
- "count": 353,
+ "updated_at": "2026-12-25T04:28:34Z",
+ "count": 559,
  "items": [
   {
    "id": "egy-20261224-68441",
@@ -1768,6 +1768,348 @@
    "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
    "sources": [
     "https://www.espn.com/soccer/match/_/gameId/401900850"
+   ]
+  },
+  {
+   "id": "news-401915731",
+   "title": "Ajax Amsterdam 1-2 خيتافي في دوري المؤتمر الأوروبي",
+   "summary": "Ajax Amsterdam وخيتافي انتهت 1-2 في دوري المؤتمر الأوروبي يوم 2026-12-17.",
+   "body": [
+    "Ajax Amsterdam استقبل خيتافي في دوري المؤتمر الأوروبي يوم 2026-12-17، والماتش انتهى 1-2.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-12-17T20:00:00Z",
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cairo%20International%20Stadium%202019.jpg?width=960",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915731"
+   ]
+  },
+  {
+   "id": "news-401915627",
+   "title": "AS Monaco 6-0 Lincoln Red Imps في دوري المؤتمر الأوروبي",
+   "summary": "AS Monaco وLincoln Red Imps انتهت 6-0 في دوري المؤتمر الأوروبي يوم 2026-12-17.",
+   "body": [
+    "AS Monaco استقبل Lincoln Red Imps في دوري المؤتمر الأوروبي يوم 2026-12-17، والماتش انتهى 6-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-12-17T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Sergio_Aguero_statue_-_Etihad_Stadium.jpg/960px-Sergio_Aguero_statue_-_Etihad_Stadium.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915627"
+   ]
+  },
+  {
+   "id": "news-401915626",
+   "title": "أتالانتا 4-0 Mjällby AIF في دوري المؤتمر الأوروبي",
+   "summary": "أتالانتا وMjällby AIF انتهت 4-0 في دوري المؤتمر الأوروبي يوم 2026-12-17.",
+   "body": [
+    "أتالانتا استقبل Mjällby AIF في دوري المؤتمر الأوروبي يوم 2026-12-17، والماتش انتهى 4-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-12-17T20:00:00Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/1/12/Cristiano_Ronaldo%2C_Al-Nassr_19_Sep_2023_%28cropped%29.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915626"
+   ]
+  },
+  {
+   "id": "news-401915623",
+   "title": "Borac Banja Luka 0-6 Riga FC في دوري المؤتمر الأوروبي",
+   "summary": "Borac Banja Luka وRiga FC انتهت 0-6 في دوري المؤتمر الأوروبي يوم 2026-12-17.",
+   "body": [
+    "Borac Banja Luka استقبل Riga FC في دوري المؤتمر الأوروبي يوم 2026-12-17، والماتش انتهى 0-6.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-12-17T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Media_spettatori_Serie_A.png/960px-Media_spettatori_Serie_A.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915623"
+   ]
+  },
+  {
+   "id": "news-401915614",
+   "title": "Braga 4-2 Egnatia في دوري المؤتمر الأوروبي",
+   "summary": "Braga وEgnatia انتهت 4-2 في دوري المؤتمر الأوروبي يوم 2026-12-17.",
+   "body": [
+    "Braga استقبل Egnatia في دوري المؤتمر الأوروبي يوم 2026-12-17، والماتش انتهى 4-2.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-12-17T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Camp_Nou%2C_La_Liga_match_%28Ank_Kumar%29_08.jpg/960px-Camp_Nou%2C_La_Liga_match_%28Ank_Kumar%29_08.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915614"
+   ]
+  },
+  {
+   "id": "news-401915615",
+   "title": "CSKA Sofia 4-1 FC Thun في دوري المؤتمر الأوروبي",
+   "summary": "CSKA Sofia وFC Thun انتهت 4-1 في دوري المؤتمر الأوروبي يوم 2026-12-17.",
+   "body": [
+    "CSKA Sofia استقبل FC Thun في دوري المؤتمر الأوروبي يوم 2026-12-17، والماتش انتهى 4-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-12-17T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/2019-03-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Hertha_BSC_StP_3721_LR10_by_Stepro.jpg/960px-2019-03-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Hertha_BSC_StP_3721_LR10_by_Stepro.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915615"
+   ]
+  },
+  {
+   "id": "news-401915625",
+   "title": "FC Lugano 2-0 Sint-Truidense في دوري المؤتمر الأوروبي",
+   "summary": "FC Lugano وSint-Truidense انتهت 2-0 في دوري المؤتمر الأوروبي يوم 2026-12-17.",
+   "body": [
+    "FC Lugano استقبل Sint-Truidense في دوري المؤتمر الأوروبي يوم 2026-12-17، والماتش انتهى 2-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-12-17T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Saudi_Pro_League_Logo.svg/960px-Saudi_Pro_League_Logo.svg.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915625"
+   ]
+  },
+  {
+   "id": "news-401915730",
+   "title": "FC Midtjylland 0-0 Hajduk Split في دوري المؤتمر الأوروبي",
+   "summary": "FC Midtjylland وHajduk Split انتهت 0-0 في دوري المؤتمر الأوروبي يوم 2026-12-17.",
+   "body": [
+    "FC Midtjylland استقبل Hajduk Split في دوري المؤتمر الأوروبي يوم 2026-12-17، والماتش انتهى 0-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-12-17T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/London_Tottenham_Hotspur_Stadium.jpg/960px-London_Tottenham_Hotspur_Stadium.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915730"
+   ]
+  },
+  {
+   "id": "news-401915729",
+   "title": "FC Nordsjælland 5-1 KuPS Kuopio في دوري المؤتمر الأوروبي",
+   "summary": "FC Nordsjælland وKuPS Kuopio انتهت 5-1 في دوري المؤتمر الأوروبي يوم 2026-12-17.",
+   "body": [
+    "FC Nordsjælland استقبل KuPS Kuopio في دوري المؤتمر الأوروبي يوم 2026-12-17، والماتش انتهى 5-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-12-17T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Medical_Park_Arena_Trabzonspor_-_Galatasaray.jpg/960px-Medical_Park_Arena_Trabzonspor_-_Galatasaray.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915729"
+   ]
+  },
+  {
+   "id": "news-401915624",
+   "title": "FC Twente 1-0 Kairat Almaty في دوري المؤتمر الأوروبي",
+   "summary": "FC Twente وKairat Almaty انتهت 1-0 في دوري المؤتمر الأوروبي يوم 2026-12-17.",
+   "body": [
+    "FC Twente استقبل Kairat Almaty في دوري المؤتمر الأوروبي يوم 2026-12-17، والماتش انتهى 1-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-12-17T20:00:00Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Villa_Park_Birmingham_-_geograph.org.uk_-_1019819.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915624"
+   ]
+  },
+  {
+   "id": "news-401915619",
+   "title": "Inter D'Escaldes 0-0 AGF في دوري المؤتمر الأوروبي",
+   "summary": "Inter D'Escaldes وAGF انتهت 0-0 في دوري المؤتمر الأوروبي يوم 2026-12-17.",
+   "body": [
+    "Inter D'Escaldes استقبل AGF في دوري المؤتمر الأوروبي يوم 2026-12-17، والماتش انتهى 0-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-12-17T20:00:00Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Goodison_Park_-_geograph.org.uk_-_2921866.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915619"
+   ]
+  },
+  {
+   "id": "news-401915621",
+   "title": "Jablonec 1-0 Iberia 1999 في دوري المؤتمر الأوروبي",
+   "summary": "Jablonec وIberia 1999 انتهت 1-0 في دوري المؤتمر الأوروبي يوم 2026-12-17.",
+   "body": [
+    "Jablonec استقبل Iberia 1999 في دوري المؤتمر الأوروبي يوم 2026-12-17، والماتش انتهى 1-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-12-17T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Cairo_International_Stadium.jpg/960px-Cairo_International_Stadium.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915621"
+   ]
+  },
+  {
+   "id": "news-401915618",
+   "title": "KAA Gent 2-0 SK Brann في دوري المؤتمر الأوروبي",
+   "summary": "KAA Gent وSK Brann انتهت 2-0 في دوري المؤتمر الأوروبي يوم 2026-12-17.",
+   "body": [
+    "KAA Gent استقبل SK Brann في دوري المؤتمر الأوروبي يوم 2026-12-17، والماتش انتهى 2-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-12-17T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Zamalek_sc_won_CAF_Confederation_Cup_2024.jpg/960px-Zamalek_sc_won_CAF_Confederation_Cup_2024.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915618"
+   ]
+  },
+  {
+   "id": "news-401915620",
+   "title": "Kauno Zalgiris 0-3 فريبورج في دوري المؤتمر الأوروبي",
+   "summary": "Kauno Zalgiris وفريبورج انتهت 0-3 في دوري المؤتمر الأوروبي يوم 2026-12-17.",
+   "body": [
+    "Kauno Zalgiris استقبل فريبورج في دوري المؤتمر الأوروبي يوم 2026-12-17، والماتش انتهى 0-3.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-12-17T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Al_Ahly_vs_Zamalek_2020-02-20.svg/960px-Al_Ahly_vs_Zamalek_2020-02-20.svg.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915620"
+   ]
+  },
+  {
+   "id": "news-401915617",
+   "title": "Pafos 0-2 Heart of Midlothian في دوري المؤتمر الأوروبي",
+   "summary": "Pafos وHeart of Midlothian انتهت 0-2 في دوري المؤتمر الأوروبي يوم 2026-12-17.",
+   "body": [
+    "Pafos استقبل Heart of Midlothian في دوري المؤتمر الأوروبي يوم 2026-12-17، والماتش انتهى 0-2.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-12-17T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Alexandria_stadium_2022_2.jpg/960px-Alexandria_stadium_2022_2.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915617"
+   ]
+  },
+  {
+   "id": "news-401915616",
+   "title": "Panathinaikos 1-1 برايتون في دوري المؤتمر الأوروبي",
+   "summary": "Panathinaikos وبرايتون انتهت 1-1 في دوري المؤتمر الأوروبي يوم 2026-12-17.",
+   "body": [
+    "Panathinaikos استقبل برايتون في دوري المؤتمر الأوروبي يوم 2026-12-17، والماتش انتهى 1-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-12-17T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Alexandria_stadium_2022_3.jpg/960px-Alexandria_stadium_2022_3.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915616"
+   ]
+  },
+  {
+   "id": "news-401915622",
+   "title": "Red Star Belgrade 2-1 Trabzonspor في دوري المؤتمر الأوروبي",
+   "summary": "Red Star Belgrade وTrabzonspor انتهت 2-1 في دوري المؤتمر الأوروبي يوم 2026-12-17.",
+   "body": [
+    "Red Star Belgrade استقبل Trabzonspor في دوري المؤتمر الأوروبي يوم 2026-12-17، والماتش انتهى 2-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-12-17T20:00:00Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Osman_Ahmad_Osman_Stadium.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915622"
+   ]
+  },
+  {
+   "id": "news-401915613",
+   "title": "Universitatea Craiova 0-3 F.C. København في دوري المؤتمر الأوروبي",
+   "summary": "Universitatea Craiova وF.C. København انتهت 0-3 في دوري المؤتمر الأوروبي يوم 2026-12-17.",
+   "body": [
+    "Universitatea Craiova استقبل F.C. København في دوري المؤتمر الأوروبي يوم 2026-12-17، والماتش انتهى 0-3.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-12-17T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Egyptian_Premier_League_logo_2026.svg/960px-Egyptian_Premier_League_logo_2026.svg.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915613"
    ]
   },
   {
@@ -3633,6 +3975,690 @@
    ]
   },
   {
+   "id": "news-401915511",
+   "title": "Anderlecht 1-4 هوفنهايم في الدوري الأوروبي",
+   "summary": "Anderlecht وهوفنهايم انتهت 1-4 في الدوري الأوروبي يوم 2026-12-10.",
+   "body": [
+    "Anderlecht استقبل هوفنهايم في الدوري الأوروبي يوم 2026-12-10، والماتش انتهى 1-4.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "الدوري الأوروبي",
+   "country": "أوروبي",
+   "league": "الدوري الأوروبي",
+   "published_at": "2026-12-10T20:00:00Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Osman_Ahmad_Osman_Stadium.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915511"
+   ]
+  },
+  {
+   "id": "news-401915500",
+   "title": "Ararat-Armenia 2-3 NEC Nijmegen في الدوري الأوروبي",
+   "summary": "Ararat-Armenia وNEC Nijmegen انتهت 2-3 في الدوري الأوروبي يوم 2026-12-10.",
+   "body": [
+    "Ararat-Armenia استقبل NEC Nijmegen في الدوري الأوروبي يوم 2026-12-10، والماتش انتهى 2-3.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "الدوري الأوروبي",
+   "country": "أوروبي",
+   "league": "الدوري الأوروبي",
+   "published_at": "2026-12-10T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Egyptian_Premier_League_logo_2026.svg/960px-Egyptian_Premier_League_logo_2026.svg.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915500"
+   ]
+  },
+  {
+   "id": "news-401915494",
+   "title": "AZ Alkmaar 1-0 SK Sturm Graz في الدوري الأوروبي",
+   "summary": "AZ Alkmaar وSK Sturm Graz انتهت 1-0 في الدوري الأوروبي يوم 2026-12-10.",
+   "body": [
+    "AZ Alkmaar استقبل SK Sturm Graz في الدوري الأوروبي يوم 2026-12-10، والماتش انتهى 1-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "الدوري الأوروبي",
+   "country": "أوروبي",
+   "league": "الدوري الأوروبي",
+   "published_at": "2026-12-10T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/2025_04_26_Final_de_la_Copa_del_Rey.jpg/960px-2025_04_26_Final_de_la_Copa_del_Rey.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915494"
+   ]
+  },
+  {
+   "id": "news-401915499",
+   "title": "Hapoel Be'er 1-5 Juventus في الدوري الأوروبي",
+   "summary": "Hapoel Be'er وJuventus انتهت 1-5 في الدوري الأوروبي يوم 2026-12-10.",
+   "body": [
+    "Hapoel Be'er استقبل Juventus في الدوري الأوروبي يوم 2026-12-10، والماتش انتهى 1-5.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "الدوري الأوروبي",
+   "country": "أوروبي",
+   "league": "الدوري الأوروبي",
+   "published_at": "2026-12-10T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Suez_Canal_Stadium.png/960px-Suez_Canal_Stadium.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915499"
+   ]
+  },
+  {
+   "id": "news-401915496",
+   "title": "Jagiellonia Bialystok 2-2 Crystal Palace في الدوري الأوروبي",
+   "summary": "Jagiellonia Bialystok وCrystal Palace انتهت 2-2 في الدوري الأوروبي يوم 2026-12-10.",
+   "body": [
+    "Jagiellonia Bialystok استقبل Crystal Palace في الدوري الأوروبي يوم 2026-12-10، والماتش انتهى 2-2.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "الدوري الأوروبي",
+   "country": "أوروبي",
+   "league": "الدوري الأوروبي",
+   "published_at": "2026-12-10T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Adidas_soccer_ball_on_a_grass_pitch_%28Unsplash%29.jpg/960px-Adidas_soccer_ball_on_a_grass_pitch_%28Unsplash%29.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915496"
+   ]
+  },
+  {
+   "id": "news-401915495",
+   "title": "Marseille 1-1 Celta Vigo في الدوري الأوروبي",
+   "summary": "Marseille وCelta Vigo انتهت 1-1 في الدوري الأوروبي يوم 2026-12-10.",
+   "body": [
+    "Marseille استقبل Celta Vigo في الدوري الأوروبي يوم 2026-12-10، والماتش انتهى 1-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "الدوري الأوروبي",
+   "country": "أوروبي",
+   "league": "الدوري الأوروبي",
+   "published_at": "2026-12-10T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Al_ahly_fans_in_uae_2.JPG/960px-Al_ahly_fans_in_uae_2.JPG",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915495"
+   ]
+  },
+  {
+   "id": "news-401915487",
+   "title": "NK Celje 1-1 Olympiacos في الدوري الأوروبي",
+   "summary": "NK Celje وOlympiacos انتهت 1-1 في الدوري الأوروبي يوم 2026-12-10.",
+   "body": [
+    "NK Celje استقبل Olympiacos في الدوري الأوروبي يوم 2026-12-10، والماتش انتهى 1-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "الدوري الأوروبي",
+   "country": "أوروبي",
+   "league": "الدوري الأوروبي",
+   "published_at": "2026-12-10T20:00:00Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/5/58/Zamalek_SC_icon.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915487"
+   ]
+  },
+  {
+   "id": "news-401915498",
+   "title": "Omonia Nicosia 2-3 Celtic في الدوري الأوروبي",
+   "summary": "Omonia Nicosia وCeltic انتهت 2-3 في الدوري الأوروبي يوم 2026-12-10.",
+   "body": [
+    "Omonia Nicosia استقبل Celtic في الدوري الأوروبي يوم 2026-12-10، والماتش انتهى 2-3.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "الدوري الأوروبي",
+   "country": "أوروبي",
+   "league": "الدوري الأوروبي",
+   "published_at": "2026-12-10T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Ahly_Old_Logo.png/960px-Ahly_Old_Logo.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915498"
+   ]
+  },
+  {
+   "id": "news-401915497",
+   "title": "Stade Rennais 2-1 Dinamo Zagreb في الدوري الأوروبي",
+   "summary": "Stade Rennais وDinamo Zagreb انتهت 2-1 في الدوري الأوروبي يوم 2026-12-10.",
+   "body": [
+    "Stade Rennais استقبل Dinamo Zagreb في الدوري الأوروبي يوم 2026-12-10، والماتش انتهى 2-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "الدوري الأوروبي",
+   "country": "أوروبي",
+   "league": "الدوري الأوروبي",
+   "published_at": "2026-12-10T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/47/FC_Barcelona_%28crest%29.svg/960px-FC_Barcelona_%28crest%29.svg.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915497"
+   ]
+  },
+  {
+   "id": "news-401915493",
+   "title": "ميلان ضد سندرلاند: 3-0 في الدوري الأوروبي يوم 2026-12-10",
+   "summary": "ميلان وسندرلاند انتهت 3-0 في الدوري الأوروبي يوم 2026-12-10.",
+   "body": [
+    "ميلان استقبل سندرلاند في الدوري الأوروبي يوم 2026-12-10، والماتش انتهى 3-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "الدوري الأوروبي",
+   "country": "أوروبي",
+   "league": "الدوري الأوروبي",
+   "published_at": "2026-12-10T20:00:00Z",
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cairo%20stadium%20Egypt%20vs%20Senegal.jpg?width=960",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915493"
+   ]
+  },
+  {
+   "id": "news-401915488",
+   "title": "بورنموث 2-3 Viktoria Plzen في الدوري الأوروبي",
+   "summary": "بورنموث وViktoria Plzen انتهت 2-3 في الدوري الأوروبي يوم 2026-12-10.",
+   "body": [
+    "بورنموث استقبل Viktoria Plzen في الدوري الأوروبي يوم 2026-12-10، والماتش انتهى 2-3.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "الدوري الأوروبي",
+   "country": "أوروبي",
+   "league": "الدوري الأوروبي",
+   "published_at": "2026-12-10T20:00:00Z",
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cairo%20International%20Stadium%202019.jpg?width=960",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915488"
+   ]
+  },
+  {
+   "id": "news-401915492",
+   "title": "Bayer Leverkusen 4-0 Besiktas في الدوري الأوروبي",
+   "summary": "Bayer Leverkusen وBesiktas انتهت 4-0 في الدوري الأوروبي يوم 2026-12-10.",
+   "body": [
+    "Bayer Leverkusen استقبل Besiktas في الدوري الأوروبي يوم 2026-12-10، والماتش انتهى 4-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "الدوري الأوروبي",
+   "country": "أوروبي",
+   "league": "الدوري الأوروبي",
+   "published_at": "2026-12-10T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Sergio_Aguero_statue_-_Etihad_Stadium.jpg/960px-Sergio_Aguero_statue_-_Etihad_Stadium.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915492"
+   ]
+  },
+  {
+   "id": "news-401915491",
+   "title": "Benfica 6-1 OFI Crete في الدوري الأوروبي",
+   "summary": "Benfica وOFI Crete انتهت 6-1 في الدوري الأوروبي يوم 2026-12-10.",
+   "body": [
+    "Benfica استقبل OFI Crete في الدوري الأوروبي يوم 2026-12-10، والماتش انتهى 6-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "الدوري الأوروبي",
+   "country": "أوروبي",
+   "league": "الدوري الأوروبي",
+   "published_at": "2026-12-10T20:00:00Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/1/12/Cristiano_Ronaldo%2C_Al-Nassr_19_Sep_2023_%28cropped%29.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915491"
+   ]
+  },
+  {
+   "id": "news-401915486",
+   "title": "Lech Poznan 2-1 Ferencvaros في الدوري الأوروبي",
+   "summary": "Lech Poznan وFerencvaros انتهت 2-1 في الدوري الأوروبي يوم 2026-12-10.",
+   "body": [
+    "Lech Poznan استقبل Ferencvaros في الدوري الأوروبي يوم 2026-12-10، والماتش انتهى 2-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "الدوري الأوروبي",
+   "country": "أوروبي",
+   "league": "الدوري الأوروبي",
+   "published_at": "2026-12-10T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Media_spettatori_Serie_A.png/960px-Media_spettatori_Serie_A.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915486"
+   ]
+  },
+  {
+   "id": "news-401915510",
+   "title": "Levski Sofia 3-3 Lillestrom في الدوري الأوروبي",
+   "summary": "Levski Sofia وLillestrom انتهت 3-3 في الدوري الأوروبي يوم 2026-12-10.",
+   "body": [
+    "Levski Sofia استقبل Lillestrom في الدوري الأوروبي يوم 2026-12-10، والماتش انتهى 3-3.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "الدوري الأوروبي",
+   "country": "أوروبي",
+   "league": "الدوري الأوروبي",
+   "published_at": "2026-12-10T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Camp_Nou%2C_La_Liga_match_%28Ank_Kumar%29_08.jpg/960px-Camp_Nou%2C_La_Liga_match_%28Ank_Kumar%29_08.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915510"
+   ]
+  },
+  {
+   "id": "news-401915485",
+   "title": "Lyon 2-2 Union St.-Gilloise في الدوري الأوروبي",
+   "summary": "Lyon وUnion St.-Gilloise انتهت 2-2 في الدوري الأوروبي يوم 2026-12-10.",
+   "body": [
+    "Lyon استقبل Union St.-Gilloise في الدوري الأوروبي يوم 2026-12-10، والماتش انتهى 2-2.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "الدوري الأوروبي",
+   "country": "أوروبي",
+   "league": "الدوري الأوروبي",
+   "published_at": "2026-12-10T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/2019-03-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Hertha_BSC_StP_3721_LR10_by_Stepro.jpg/960px-2019-03-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Hertha_BSC_StP_3721_LR10_by_Stepro.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915485"
+   ]
+  },
+  {
+   "id": "news-401915489",
+   "title": "RB Salzburg 1-0 Sparta Prague في الدوري الأوروبي",
+   "summary": "RB Salzburg وSparta Prague انتهت 1-0 في الدوري الأوروبي يوم 2026-12-10.",
+   "body": [
+    "RB Salzburg استقبل Sparta Prague في الدوري الأوروبي يوم 2026-12-10، والماتش انتهى 1-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "الدوري الأوروبي",
+   "country": "أوروبي",
+   "league": "الدوري الأوروبي",
+   "published_at": "2026-12-10T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Saudi_Pro_League_Logo.svg/960px-Saudi_Pro_League_Logo.svg.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915489"
+   ]
+  },
+  {
+   "id": "news-401915490",
+   "title": "ريال سوسيداد 3-2 Torreense في الدوري الأوروبي",
+   "summary": "ريال سوسيداد وTorreense انتهت 3-2 في الدوري الأوروبي يوم 2026-12-10.",
+   "body": [
+    "ريال سوسيداد استقبل Torreense في الدوري الأوروبي يوم 2026-12-10، والماتش انتهى 3-2.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "الدوري الأوروبي",
+   "country": "أوروبي",
+   "league": "الدوري الأوروبي",
+   "published_at": "2026-12-10T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/London_Tottenham_Hotspur_Stadium.jpg/960px-London_Tottenham_Hotspur_Stadium.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915490"
+   ]
+  },
+  {
+   "id": "news-401915737",
+   "title": "Kairat Almaty 0-3 Universitatea Craiova في دوري المؤتمر الأوروبي",
+   "summary": "Kairat Almaty وUniversitatea Craiova انتهت 0-3 في دوري المؤتمر الأوروبي يوم 2026-12-10.",
+   "body": [
+    "Kairat Almaty استقبل Universitatea Craiova في دوري المؤتمر الأوروبي يوم 2026-12-10، والماتش انتهى 0-3.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-12-10T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/2025_04_26_Final_de_la_Copa_del_Rey.jpg/960px-2025_04_26_Final_de_la_Copa_del_Rey.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915737"
+   ]
+  },
+  {
+   "id": "news-401915800",
+   "title": "F.C. København 1-1 FC Lugano في دوري المؤتمر الأوروبي",
+   "summary": "F.C. København وFC Lugano انتهت 1-1 في دوري المؤتمر الأوروبي يوم 2026-12-10.",
+   "body": [
+    "F.C. København استقبل FC Lugano في دوري المؤتمر الأوروبي يوم 2026-12-10، والماتش انتهى 1-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-12-10T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Suez_Canal_Stadium.png/960px-Suez_Canal_Stadium.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915800"
+   ]
+  },
+  {
+   "id": "news-401915736",
+   "title": "خيتافي 4-1 Inter D'Escaldes في دوري المؤتمر الأوروبي",
+   "summary": "خيتافي وInter D'Escaldes انتهت 4-1 في دوري المؤتمر الأوروبي يوم 2026-12-10.",
+   "body": [
+    "خيتافي استقبل Inter D'Escaldes في دوري المؤتمر الأوروبي يوم 2026-12-10، والماتش انتهى 4-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-12-10T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Adidas_soccer_ball_on_a_grass_pitch_%28Unsplash%29.jpg/960px-Adidas_soccer_ball_on_a_grass_pitch_%28Unsplash%29.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915736"
+   ]
+  },
+  {
+   "id": "news-401915799",
+   "title": "Iberia 1999 0-1 Red Star Belgrade في دوري المؤتمر الأوروبي",
+   "summary": "Iberia 1999 وRed Star Belgrade انتهت 0-1 في دوري المؤتمر الأوروبي يوم 2026-12-10.",
+   "body": [
+    "Iberia 1999 استقبل Red Star Belgrade في دوري المؤتمر الأوروبي يوم 2026-12-10، والماتش انتهى 0-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-12-10T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Al_ahly_fans_in_uae_2.JPG/960px-Al_ahly_fans_in_uae_2.JPG",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915799"
+   ]
+  },
+  {
+   "id": "news-401915735",
+   "title": "KuPS Kuopio 0-1 CSKA Sofia في دوري المؤتمر الأوروبي",
+   "summary": "KuPS Kuopio وCSKA Sofia انتهت 0-1 في دوري المؤتمر الأوروبي يوم 2026-12-10.",
+   "body": [
+    "KuPS Kuopio استقبل CSKA Sofia في دوري المؤتمر الأوروبي يوم 2026-12-10، والماتش انتهى 0-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-12-10T20:00:00Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/5/58/Zamalek_SC_icon.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915735"
+   ]
+  },
+  {
+   "id": "news-401915798",
+   "title": "Lincoln Red Imps 0-4 FC Midtjylland في دوري المؤتمر الأوروبي",
+   "summary": "Lincoln Red Imps وFC Midtjylland انتهت 0-4 في دوري المؤتمر الأوروبي يوم 2026-12-10.",
+   "body": [
+    "Lincoln Red Imps استقبل FC Midtjylland في دوري المؤتمر الأوروبي يوم 2026-12-10، والماتش انتهى 0-4.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-12-10T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Ahly_Old_Logo.png/960px-Ahly_Old_Logo.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915798"
+   ]
+  },
+  {
+   "id": "news-401915734",
+   "title": "Riga FC 1-6 أتالانتا في دوري المؤتمر الأوروبي",
+   "summary": "Riga FC وأتالانتا انتهت 1-6 في دوري المؤتمر الأوروبي يوم 2026-12-10.",
+   "body": [
+    "Riga FC استقبل أتالانتا في دوري المؤتمر الأوروبي يوم 2026-12-10، والماتش انتهى 1-6.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-12-10T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/47/FC_Barcelona_%28crest%29.svg/960px-FC_Barcelona_%28crest%29.svg.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915734"
+   ]
+  },
+  {
+   "id": "news-401915733",
+   "title": "فريبورج 2-1 Panathinaikos في دوري المؤتمر الأوروبي",
+   "summary": "فريبورج وPanathinaikos انتهت 2-1 في دوري المؤتمر الأوروبي يوم 2026-12-10.",
+   "body": [
+    "فريبورج استقبل Panathinaikos في دوري المؤتمر الأوروبي يوم 2026-12-10، والماتش انتهى 2-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-12-10T20:00:00Z",
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cairo%20stadium%20Egypt%20vs%20Senegal.jpg?width=960",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915733"
+   ]
+  },
+  {
+   "id": "news-401915797",
+   "title": "SK Brann 1-0 Braga في دوري المؤتمر الأوروبي",
+   "summary": "SK Brann وBraga انتهت 1-0 في دوري المؤتمر الأوروبي يوم 2026-12-10.",
+   "body": [
+    "SK Brann استقبل Braga في دوري المؤتمر الأوروبي يوم 2026-12-10، والماتش انتهى 1-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-12-10T20:00:00Z",
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cairo%20International%20Stadium%202019.jpg?width=960",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915797"
+   ]
+  },
+  {
+   "id": "news-401915796",
+   "title": "Trabzonspor 2-0 Jablonec في دوري المؤتمر الأوروبي",
+   "summary": "Trabzonspor وJablonec انتهت 2-0 في دوري المؤتمر الأوروبي يوم 2026-12-10.",
+   "body": [
+    "Trabzonspor استقبل Jablonec في دوري المؤتمر الأوروبي يوم 2026-12-10، والماتش انتهى 2-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-12-10T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Sergio_Aguero_statue_-_Etihad_Stadium.jpg/960px-Sergio_Aguero_statue_-_Etihad_Stadium.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915796"
+   ]
+  },
+  {
+   "id": "news-401915795",
+   "title": "AGF 1-0 FC Twente في دوري المؤتمر الأوروبي",
+   "summary": "AGF وFC Twente انتهت 1-0 في دوري المؤتمر الأوروبي يوم 2026-12-10.",
+   "body": [
+    "AGF استقبل FC Twente في دوري المؤتمر الأوروبي يوم 2026-12-10، والماتش انتهى 1-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-12-10T20:00:00Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/1/12/Cristiano_Ronaldo%2C_Al-Nassr_19_Sep_2023_%28cropped%29.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915795"
+   ]
+  },
+  {
+   "id": "news-401915732",
+   "title": "برايتون 2-2 AS Monaco في دوري المؤتمر الأوروبي",
+   "summary": "برايتون وAS Monaco انتهت 2-2 في دوري المؤتمر الأوروبي يوم 2026-12-10.",
+   "body": [
+    "برايتون استقبل AS Monaco في دوري المؤتمر الأوروبي يوم 2026-12-10، والماتش انتهى 2-2.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-12-10T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Media_spettatori_Serie_A.png/960px-Media_spettatori_Serie_A.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915732"
+   ]
+  },
+  {
+   "id": "news-401915629",
+   "title": "Egnatia 3-1 Kauno Zalgiris في دوري المؤتمر الأوروبي",
+   "summary": "Egnatia وKauno Zalgiris انتهت 3-1 في دوري المؤتمر الأوروبي يوم 2026-12-10.",
+   "body": [
+    "Egnatia استقبل Kauno Zalgiris في دوري المؤتمر الأوروبي يوم 2026-12-10، والماتش انتهى 3-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-12-10T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Camp_Nou%2C_La_Liga_match_%28Ank_Kumar%29_08.jpg/960px-Camp_Nou%2C_La_Liga_match_%28Ank_Kumar%29_08.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915629"
+   ]
+  },
+  {
+   "id": "news-401915794",
+   "title": "FC Thun 2-3 KAA Gent في دوري المؤتمر الأوروبي",
+   "summary": "FC Thun وKAA Gent انتهت 2-3 في دوري المؤتمر الأوروبي يوم 2026-12-10.",
+   "body": [
+    "FC Thun استقبل KAA Gent في دوري المؤتمر الأوروبي يوم 2026-12-10، والماتش انتهى 2-3.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-12-10T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/2019-03-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Hertha_BSC_StP_3721_LR10_by_Stepro.jpg/960px-2019-03-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Hertha_BSC_StP_3721_LR10_by_Stepro.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915794"
+   ]
+  },
+  {
+   "id": "news-401915792",
+   "title": "Hajduk Split 0-4 FC Nordsjælland في دوري المؤتمر الأوروبي",
+   "summary": "Hajduk Split وFC Nordsjælland انتهت 0-4 في دوري المؤتمر الأوروبي يوم 2026-12-10.",
+   "body": [
+    "Hajduk Split استقبل FC Nordsjælland في دوري المؤتمر الأوروبي يوم 2026-12-10، والماتش انتهى 0-4.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-12-10T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Saudi_Pro_League_Logo.svg/960px-Saudi_Pro_League_Logo.svg.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915792"
+   ]
+  },
+  {
+   "id": "news-401915793",
+   "title": "Heart of Midlothian 1-0 Borac Banja Luka في دوري المؤتمر الأوروبي",
+   "summary": "Heart of Midlothian وBorac Banja Luka انتهت 1-0 في دوري المؤتمر الأوروبي يوم 2026-12-10.",
+   "body": [
+    "Heart of Midlothian استقبل Borac Banja Luka في دوري المؤتمر الأوروبي يوم 2026-12-10، والماتش انتهى 1-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-12-10T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/London_Tottenham_Hotspur_Stadium.jpg/960px-London_Tottenham_Hotspur_Stadium.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915793"
+   ]
+  },
+  {
+   "id": "news-401915628",
+   "title": "Mjällby AIF 0-1 Pafos في دوري المؤتمر الأوروبي",
+   "summary": "Mjällby AIF وPafos انتهت 0-1 في دوري المؤتمر الأوروبي يوم 2026-12-10.",
+   "body": [
+    "Mjällby AIF استقبل Pafos في دوري المؤتمر الأوروبي يوم 2026-12-10، والماتش انتهى 0-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-12-10T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Medical_Park_Arena_Trabzonspor_-_Galatasaray.jpg/960px-Medical_Park_Arena_Trabzonspor_-_Galatasaray.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915628"
+   ]
+  },
+  {
+   "id": "news-401915630",
+   "title": "Sint-Truidense 2-0 Ajax Amsterdam في دوري المؤتمر الأوروبي",
+   "summary": "Sint-Truidense وAjax Amsterdam انتهت 2-0 في دوري المؤتمر الأوروبي يوم 2026-12-10.",
+   "body": [
+    "Sint-Truidense استقبل Ajax Amsterdam في دوري المؤتمر الأوروبي يوم 2026-12-10، والماتش انتهى 2-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-12-10T20:00:00Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Villa_Park_Birmingham_-_geograph.org.uk_-_1019819.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915630"
+   ]
+  },
+  {
    "id": "news-401915283",
    "title": "ريال بيتيس 0-0 Como في دوري أبطال أوروبا",
    "summary": "ريال بيتيس وComo انتهت 0-0 في دوري أبطال أوروبا يوم 2026-12-09.",
@@ -3937,6 +4963,44 @@
    ]
   },
   {
+   "id": "news-401912567",
+   "title": "Al-Gharafa 1-3 Al Nassr في دوري أبطال آسيا",
+   "summary": "Al-Gharafa وAl Nassr انتهت 1-3 في دوري أبطال آسيا يوم 2026-12-08.",
+   "body": [
+    "Al-Gharafa استقبل Al Nassr في دوري أبطال آسيا يوم 2026-12-08، والماتش انتهى 1-3.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-12-08T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Media_spettatori_Serie_A.png/960px-Media_spettatori_Serie_A.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912567"
+   ]
+  },
+  {
+   "id": "news-401912566",
+   "title": "Al Ahli 4-0 Shabab Al Ahli في دوري أبطال آسيا",
+   "summary": "Al Ahli وShabab Al Ahli انتهت 4-0 في دوري أبطال آسيا يوم 2026-12-08.",
+   "body": [
+    "Al Ahli استقبل Shabab Al Ahli في دوري أبطال آسيا يوم 2026-12-08، والماتش انتهى 4-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-12-08T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Camp_Nou%2C_La_Liga_match_%28Ank_Kumar%29_08.jpg/960px-Camp_Nou%2C_La_Liga_match_%28Ank_Kumar%29_08.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912566"
+   ]
+  },
+  {
    "id": "news-401900898",
    "title": "Abha 1-1 Al Kholood في دوري روشن السعودي",
    "summary": "Abha وAl Kholood انتهت 1-1 في دوري روشن السعودي يوم 2026-12-07.",
@@ -4010,6 +5074,120 @@
    "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
    "sources": [
     "https://www.espn.com/soccer/match/_/gameId/401875107"
+   ]
+  },
+  {
+   "id": "news-401912580",
+   "title": "Pakhtakor 3-2 Tractor في دوري أبطال آسيا",
+   "summary": "Pakhtakor وTractor انتهت 3-2 في دوري أبطال آسيا يوم 2026-12-07.",
+   "body": [
+    "Pakhtakor استقبل Tractor في دوري أبطال آسيا يوم 2026-12-07، والماتش انتهى 3-2.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-12-07T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/2019-03-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Hertha_BSC_StP_3721_LR10_by_Stepro.jpg/960px-2019-03-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Hertha_BSC_StP_3721_LR10_by_Stepro.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912580"
+   ]
+  },
+  {
+   "id": "news-401912589",
+   "title": "Al Qadsiah 3-2 Al-Shamal في دوري أبطال آسيا",
+   "summary": "Al Qadsiah وAl-Shamal انتهت 3-2 في دوري أبطال آسيا يوم 2026-12-07.",
+   "body": [
+    "Al Qadsiah استقبل Al-Shamal في دوري أبطال آسيا يوم 2026-12-07، والماتش انتهى 3-2.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-12-07T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Saudi_Pro_League_Logo.svg/960px-Saudi_Pro_League_Logo.svg.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912589"
+   ]
+  },
+  {
+   "id": "news-401912579",
+   "title": "Al Wasl 4-2 Al Ittihad في دوري أبطال آسيا",
+   "summary": "Al Wasl وAl Ittihad انتهت 4-2 في دوري أبطال آسيا يوم 2026-12-07.",
+   "body": [
+    "Al Wasl استقبل Al Ittihad في دوري أبطال آسيا يوم 2026-12-07، والماتش انتهى 4-2.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-12-07T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/London_Tottenham_Hotspur_Stadium.jpg/960px-London_Tottenham_Hotspur_Stadium.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912579"
+   ]
+  },
+  {
+   "id": "news-401912578",
+   "title": "Al Hilal ضد Al Ain: 1-0 في دوري أبطال آسيا يوم 2026-12-07",
+   "summary": "Al Hilal وAl Ain انتهت 1-0 في دوري أبطال آسيا يوم 2026-12-07.",
+   "body": [
+    "Al Hilal استقبل Al Ain في دوري أبطال آسيا يوم 2026-12-07، والماتش انتهى 1-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-12-07T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Medical_Park_Arena_Trabzonspor_-_Galatasaray.jpg/960px-Medical_Park_Arena_Trabzonspor_-_Galatasaray.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912578"
+   ]
+  },
+  {
+   "id": "news-401912568",
+   "title": "Al Sadd 6-1 Al-Quwa Al-Jawiya في دوري أبطال آسيا",
+   "summary": "Al Sadd وAl-Quwa Al-Jawiya انتهت 6-1 في دوري أبطال آسيا يوم 2026-12-07.",
+   "body": [
+    "Al Sadd استقبل Al-Quwa Al-Jawiya في دوري أبطال آسيا يوم 2026-12-07، والماتش انتهى 6-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-12-07T20:00:00Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Villa_Park_Birmingham_-_geograph.org.uk_-_1019819.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912568"
+   ]
+  },
+  {
+   "id": "news-401912590",
+   "title": "Esteghlal FC 1-1 Neftchi Fergana في دوري أبطال آسيا",
+   "summary": "Esteghlal FC وNeftchi Fergana انتهت 1-1 في دوري أبطال آسيا يوم 2026-12-07.",
+   "body": [
+    "Esteghlal FC استقبل Neftchi Fergana في دوري أبطال آسيا يوم 2026-12-07، والماتش انتهى 1-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-12-07T20:00:00Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Goodison_Park_-_geograph.org.uk_-_2921866.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912590"
    ]
   },
   {
@@ -5077,6 +6255,44 @@
    ]
   },
   {
+   "id": "news-401912592",
+   "title": "Jeonbuk Hyundai Motors 1-0 Gamba Osaka في دوري أبطال آسيا",
+   "summary": "Jeonbuk Hyundai Motors وGamba Osaka انتهت 1-0 في دوري أبطال آسيا يوم 2026-12-02.",
+   "body": [
+    "Jeonbuk Hyundai Motors استقبل Gamba Osaka في دوري أبطال آسيا يوم 2026-12-02، والماتش انتهى 1-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-12-02T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Cairo_International_Stadium.jpg/960px-Cairo_International_Stadium.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912592"
+   ]
+  },
+  {
+   "id": "news-401912591",
+   "title": "Port FC 1-1 Kashima Antlers في دوري أبطال آسيا",
+   "summary": "Port FC وKashima Antlers انتهت 1-1 في دوري أبطال آسيا يوم 2026-12-02.",
+   "body": [
+    "Port FC استقبل Kashima Antlers في دوري أبطال آسيا يوم 2026-12-02، والماتش انتهى 1-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-12-02T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Zamalek_sc_won_CAF_Confederation_Cup_2024.jpg/960px-Zamalek_sc_won_CAF_Confederation_Cup_2024.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912591"
+   ]
+  },
+  {
    "id": "news-401879221",
    "title": "Coventry City 2-0 إبسويتش تاون في البريميرليج",
    "summary": "Coventry City وإبسويتش تاون انتهت 2-0 في البريميرليج يوم 2026-12-01.",
@@ -5096,6 +6312,120 @@
    ]
   },
   {
+   "id": "news-401912594",
+   "title": "Kashiwa Reysol 5-0 Cong An Ha Noi في دوري أبطال آسيا",
+   "summary": "Kashiwa Reysol وCong An Ha Noi انتهت 5-0 في دوري أبطال آسيا يوم 2026-12-01.",
+   "body": [
+    "Kashiwa Reysol استقبل Cong An Ha Noi في دوري أبطال آسيا يوم 2026-12-01، والماتش انتهى 5-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-12-01T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Al_Ahly_vs_Zamalek_2020-02-20.svg/960px-Al_Ahly_vs_Zamalek_2020-02-20.svg.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912594"
+   ]
+  },
+  {
+   "id": "news-401912583",
+   "title": "Pohang Steelers 2-1 Shanghai Port FC في دوري أبطال آسيا",
+   "summary": "Pohang Steelers وShanghai Port FC انتهت 2-1 في دوري أبطال آسيا يوم 2026-12-01.",
+   "body": [
+    "Pohang Steelers استقبل Shanghai Port FC في دوري أبطال آسيا يوم 2026-12-01، والماتش انتهى 2-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-12-01T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Alexandria_stadium_2022_2.jpg/960px-Alexandria_stadium_2022_2.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912583"
+   ]
+  },
+  {
+   "id": "news-401912595",
+   "title": "Vissel Kobe 1-0 Newcastle Jets في دوري أبطال آسيا",
+   "summary": "Vissel Kobe وNewcastle Jets انتهت 1-0 في دوري أبطال آسيا يوم 2026-12-01.",
+   "body": [
+    "Vissel Kobe استقبل Newcastle Jets في دوري أبطال آسيا يوم 2026-12-01، والماتش انتهى 1-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-12-01T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Alexandria_stadium_2022_3.jpg/960px-Alexandria_stadium_2022_3.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912595"
+   ]
+  },
+  {
+   "id": "news-401912593",
+   "title": "Beijing Guoan 0-1 Ratchaburi FC في دوري أبطال آسيا",
+   "summary": "Beijing Guoan وRatchaburi FC انتهت 0-1 في دوري أبطال آسيا يوم 2026-12-01.",
+   "body": [
+    "Beijing Guoan استقبل Ratchaburi FC في دوري أبطال آسيا يوم 2026-12-01، والماتش انتهى 0-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-12-01T20:00:00Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Osman_Ahmad_Osman_Stadium.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912593"
+   ]
+  },
+  {
+   "id": "news-401912581",
+   "title": "Buriram United 1-0 Kyoto Sanga في دوري أبطال آسيا",
+   "summary": "Buriram United وKyoto Sanga انتهت 1-0 في دوري أبطال آسيا يوم 2026-12-01.",
+   "body": [
+    "Buriram United استقبل Kyoto Sanga في دوري أبطال آسيا يوم 2026-12-01، والماتش انتهى 1-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-12-01T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Egyptian_Premier_League_logo_2026.svg/960px-Egyptian_Premier_League_logo_2026.svg.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912581"
+   ]
+  },
+  {
+   "id": "news-401912582",
+   "title": "Johor Darul Ta'zim 3-1 Daejeon Hana Citizen FC في دوري أبطال آسيا",
+   "summary": "Johor Darul Ta'zim وDaejeon Hana Citizen FC انتهت 3-1 في دوري أبطال آسيا يوم 2026-12-01.",
+   "body": [
+    "Johor Darul Ta'zim استقبل Daejeon Hana Citizen FC في دوري أبطال آسيا يوم 2026-12-01، والماتش انتهى 3-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-12-01T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/2025_04_26_Final_de_la_Copa_del_Rey.jpg/960px-2025_04_26_Final_de_la_Copa_del_Rey.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912582"
+   ]
+  },
+  {
    "id": "news-401882792",
    "title": "إسبانيول ضد خيتافي: 0-0 في الليجا يوم 2026-11-30",
    "summary": "إسبانيول وخيتافي انتهت 0-0 في الليجا يوم 2026-11-30.",
@@ -5108,7 +6438,7 @@
    "country": "إسباني",
    "league": "الليجا",
    "published_at": "2026-11-30T20:00:00Z",
-   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/2025_04_26_Final_de_la_Copa_del_Rey.jpg/960px-2025_04_26_Final_de_la_Copa_del_Rey.jpg",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Sergio_Aguero_statue_-_Etihad_Stadium.jpg/960px-Sergio_Aguero_statue_-_Etihad_Stadium.jpg",
    "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
    "sources": [
     "https://www.espn.com/soccer/match/_/gameId/401882792"
@@ -6008,6 +7338,880 @@
    ]
   },
   {
+   "id": "news-401915506",
+   "title": "Besiktas 2-1 Hapoel Be'er في الدوري الأوروبي",
+   "summary": "Besiktas وHapoel Be'er انتهت 2-1 في الدوري الأوروبي يوم 2026-11-26.",
+   "body": [
+    "Besiktas استقبل Hapoel Be'er في الدوري الأوروبي يوم 2026-11-26، والماتش انتهى 2-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "الدوري الأوروبي",
+   "country": "أوروبي",
+   "league": "الدوري الأوروبي",
+   "published_at": "2026-11-26T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Medical_Park_Arena_Trabzonspor_-_Galatasaray.jpg/960px-Medical_Park_Arena_Trabzonspor_-_Galatasaray.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915506"
+   ]
+  },
+  {
+   "id": "news-401915519",
+   "title": "Celta Vigo 1-2 بورنموث في الدوري الأوروبي",
+   "summary": "Celta Vigo وبورنموث انتهت 1-2 في الدوري الأوروبي يوم 2026-11-26.",
+   "body": [
+    "Celta Vigo استقبل بورنموث في الدوري الأوروبي يوم 2026-11-26، والماتش انتهى 1-2.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "الدوري الأوروبي",
+   "country": "أوروبي",
+   "league": "الدوري الأوروبي",
+   "published_at": "2026-11-26T20:00:00Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Villa_Park_Birmingham_-_geograph.org.uk_-_1019819.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915519"
+   ]
+  },
+  {
+   "id": "news-401915517",
+   "title": "Dinamo Zagreb 0-2 Bayer Leverkusen في الدوري الأوروبي",
+   "summary": "Dinamo Zagreb وBayer Leverkusen انتهت 0-2 في الدوري الأوروبي يوم 2026-11-26.",
+   "body": [
+    "Dinamo Zagreb استقبل Bayer Leverkusen في الدوري الأوروبي يوم 2026-11-26، والماتش انتهى 0-2.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "الدوري الأوروبي",
+   "country": "أوروبي",
+   "league": "الدوري الأوروبي",
+   "published_at": "2026-11-26T20:00:00Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Goodison_Park_-_geograph.org.uk_-_2921866.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915517"
+   ]
+  },
+  {
+   "id": "news-401915507",
+   "title": "Marseille 1-0 Levski Sofia في الدوري الأوروبي",
+   "summary": "Marseille وLevski Sofia انتهت 1-0 في الدوري الأوروبي يوم 2026-11-26.",
+   "body": [
+    "Marseille استقبل Levski Sofia في الدوري الأوروبي يوم 2026-11-26، والماتش انتهى 1-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "الدوري الأوروبي",
+   "country": "أوروبي",
+   "league": "الدوري الأوروبي",
+   "published_at": "2026-11-26T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Cairo_International_Stadium.jpg/960px-Cairo_International_Stadium.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915507"
+   ]
+  },
+  {
+   "id": "news-401915521",
+   "title": "Olympiacos ضد ميلان: 2-4 في الدوري الأوروبي يوم 2026-11-26",
+   "summary": "Olympiacos وميلان انتهت 2-4 في الدوري الأوروبي يوم 2026-11-26.",
+   "body": [
+    "Olympiacos استقبل ميلان في الدوري الأوروبي يوم 2026-11-26، والماتش انتهى 2-4.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "الدوري الأوروبي",
+   "country": "أوروبي",
+   "league": "الدوري الأوروبي",
+   "published_at": "2026-11-26T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Zamalek_sc_won_CAF_Confederation_Cup_2024.jpg/960px-Zamalek_sc_won_CAF_Confederation_Cup_2024.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915521"
+   ]
+  },
+  {
+   "id": "news-401915520",
+   "title": "RB Salzburg 2-0 Ararat-Armenia في الدوري الأوروبي",
+   "summary": "RB Salzburg وArarat-Armenia انتهت 2-0 في الدوري الأوروبي يوم 2026-11-26.",
+   "body": [
+    "RB Salzburg استقبل Ararat-Armenia في الدوري الأوروبي يوم 2026-11-26، والماتش انتهى 2-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "الدوري الأوروبي",
+   "country": "أوروبي",
+   "league": "الدوري الأوروبي",
+   "published_at": "2026-11-26T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Al_Ahly_vs_Zamalek_2020-02-20.svg/960px-Al_Ahly_vs_Zamalek_2020-02-20.svg.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915520"
+   ]
+  },
+  {
+   "id": "news-401915508",
+   "title": "Union St.-Gilloise 2-2 Lech Poznan في الدوري الأوروبي",
+   "summary": "Union St.-Gilloise وLech Poznan انتهت 2-2 في الدوري الأوروبي يوم 2026-11-26.",
+   "body": [
+    "Union St.-Gilloise استقبل Lech Poznan في الدوري الأوروبي يوم 2026-11-26، والماتش انتهى 2-2.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "الدوري الأوروبي",
+   "country": "أوروبي",
+   "league": "الدوري الأوروبي",
+   "published_at": "2026-11-26T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Alexandria_stadium_2022_2.jpg/960px-Alexandria_stadium_2022_2.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915508"
+   ]
+  },
+  {
+   "id": "news-401915518",
+   "title": "Viktoria Plzen 4-0 Benfica في الدوري الأوروبي",
+   "summary": "Viktoria Plzen وBenfica انتهت 4-0 في الدوري الأوروبي يوم 2026-11-26.",
+   "body": [
+    "Viktoria Plzen استقبل Benfica في الدوري الأوروبي يوم 2026-11-26، والماتش انتهى 4-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "الدوري الأوروبي",
+   "country": "أوروبي",
+   "league": "الدوري الأوروبي",
+   "published_at": "2026-11-26T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Alexandria_stadium_2022_3.jpg/960px-Alexandria_stadium_2022_3.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915518"
+   ]
+  },
+  {
+   "id": "news-401915504",
+   "title": "Crystal Palace 2-1 ريال سوسيداد في الدوري الأوروبي",
+   "summary": "Crystal Palace وريال سوسيداد انتهت 2-1 في الدوري الأوروبي يوم 2026-11-26.",
+   "body": [
+    "Crystal Palace استقبل ريال سوسيداد في الدوري الأوروبي يوم 2026-11-26، والماتش انتهى 2-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "الدوري الأوروبي",
+   "country": "أوروبي",
+   "league": "الدوري الأوروبي",
+   "published_at": "2026-11-26T20:00:00Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Osman_Ahmad_Osman_Stadium.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915504"
+   ]
+  },
+  {
+   "id": "news-401915516",
+   "title": "Ferencvaros 0-0 NK Celje في الدوري الأوروبي",
+   "summary": "Ferencvaros وNK Celje انتهت 0-0 في الدوري الأوروبي يوم 2026-11-26.",
+   "body": [
+    "Ferencvaros استقبل NK Celje في الدوري الأوروبي يوم 2026-11-26، والماتش انتهى 0-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "الدوري الأوروبي",
+   "country": "أوروبي",
+   "league": "الدوري الأوروبي",
+   "published_at": "2026-11-26T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Egyptian_Premier_League_logo_2026.svg/960px-Egyptian_Premier_League_logo_2026.svg.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915516"
+   ]
+  },
+  {
+   "id": "news-401915502",
+   "title": "Juventus 4-1 Omonia Nicosia في الدوري الأوروبي",
+   "summary": "Juventus وOmonia Nicosia انتهت 4-1 في الدوري الأوروبي يوم 2026-11-26.",
+   "body": [
+    "Juventus استقبل Omonia Nicosia في الدوري الأوروبي يوم 2026-11-26، والماتش انتهى 4-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "الدوري الأوروبي",
+   "country": "أوروبي",
+   "league": "الدوري الأوروبي",
+   "published_at": "2026-11-26T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/2025_04_26_Final_de_la_Copa_del_Rey.jpg/960px-2025_04_26_Final_de_la_Copa_del_Rey.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915502"
+   ]
+  },
+  {
+   "id": "news-401915501",
+   "title": "Lyon ضد Lillestrom: 0-0 في الدوري الأوروبي يوم 2026-11-26",
+   "summary": "Lyon وLillestrom انتهت 0-0 في الدوري الأوروبي يوم 2026-11-26.",
+   "body": [
+    "Lyon استقبل Lillestrom في الدوري الأوروبي يوم 2026-11-26، والماتش انتهى 0-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "الدوري الأوروبي",
+   "country": "أوروبي",
+   "league": "الدوري الأوروبي",
+   "published_at": "2026-11-26T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Suez_Canal_Stadium.png/960px-Suez_Canal_Stadium.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915501"
+   ]
+  },
+  {
+   "id": "news-401915505",
+   "title": "NEC Nijmegen 3-1 Stade Rennais في الدوري الأوروبي",
+   "summary": "NEC Nijmegen وStade Rennais انتهت 3-1 في الدوري الأوروبي يوم 2026-11-26.",
+   "body": [
+    "NEC Nijmegen استقبل Stade Rennais في الدوري الأوروبي يوم 2026-11-26، والماتش انتهى 3-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "الدوري الأوروبي",
+   "country": "أوروبي",
+   "league": "الدوري الأوروبي",
+   "published_at": "2026-11-26T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Adidas_soccer_ball_on_a_grass_pitch_%28Unsplash%29.jpg/960px-Adidas_soccer_ball_on_a_grass_pitch_%28Unsplash%29.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915505"
+   ]
+  },
+  {
+   "id": "news-401915503",
+   "title": "OFI Crete 1-3 Anderlecht في الدوري الأوروبي",
+   "summary": "OFI Crete وAnderlecht انتهت 1-3 في الدوري الأوروبي يوم 2026-11-26.",
+   "body": [
+    "OFI Crete استقبل Anderlecht في الدوري الأوروبي يوم 2026-11-26، والماتش انتهى 1-3.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "الدوري الأوروبي",
+   "country": "أوروبي",
+   "league": "الدوري الأوروبي",
+   "published_at": "2026-11-26T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Al_ahly_fans_in_uae_2.JPG/960px-Al_ahly_fans_in_uae_2.JPG",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915503"
+   ]
+  },
+  {
+   "id": "news-401915514",
+   "title": "Sparta Prague 2-4 AZ Alkmaar في الدوري الأوروبي",
+   "summary": "Sparta Prague وAZ Alkmaar انتهت 2-4 في الدوري الأوروبي يوم 2026-11-26.",
+   "body": [
+    "Sparta Prague استقبل AZ Alkmaar في الدوري الأوروبي يوم 2026-11-26، والماتش انتهى 2-4.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "الدوري الأوروبي",
+   "country": "أوروبي",
+   "league": "الدوري الأوروبي",
+   "published_at": "2026-11-26T20:00:00Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/5/58/Zamalek_SC_icon.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915514"
+   ]
+  },
+  {
+   "id": "news-401915513",
+   "title": "سندرلاند 1-1 Jagiellonia Bialystok في الدوري الأوروبي",
+   "summary": "سندرلاند وJagiellonia Bialystok انتهت 1-1 في الدوري الأوروبي يوم 2026-11-26.",
+   "body": [
+    "سندرلاند استقبل Jagiellonia Bialystok في الدوري الأوروبي يوم 2026-11-26، والماتش انتهى 1-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "الدوري الأوروبي",
+   "country": "أوروبي",
+   "league": "الدوري الأوروبي",
+   "published_at": "2026-11-26T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Ahly_Old_Logo.png/960px-Ahly_Old_Logo.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915513"
+   ]
+  },
+  {
+   "id": "news-401915512",
+   "title": "Torreense ضد Celtic: 1-2 في الدوري الأوروبي يوم 2026-11-26",
+   "summary": "Torreense وCeltic انتهت 1-2 في الدوري الأوروبي يوم 2026-11-26.",
+   "body": [
+    "Torreense استقبل Celtic في الدوري الأوروبي يوم 2026-11-26، والماتش انتهى 1-2.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "الدوري الأوروبي",
+   "country": "أوروبي",
+   "league": "الدوري الأوروبي",
+   "published_at": "2026-11-26T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/47/FC_Barcelona_%28crest%29.svg/960px-FC_Barcelona_%28crest%29.svg.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915512"
+   ]
+  },
+  {
+   "id": "news-401915515",
+   "title": "هوفنهايم 3-1 SK Sturm Graz في الدوري الأوروبي",
+   "summary": "هوفنهايم وSK Sturm Graz انتهت 3-1 في الدوري الأوروبي يوم 2026-11-26.",
+   "body": [
+    "هوفنهايم استقبل SK Sturm Graz في الدوري الأوروبي يوم 2026-11-26، والماتش انتهى 3-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "الدوري الأوروبي",
+   "country": "أوروبي",
+   "league": "الدوري الأوروبي",
+   "published_at": "2026-11-26T20:00:00Z",
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cairo%20stadium%20Egypt%20vs%20Senegal.jpg?width=960",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915515"
+   ]
+  },
+  {
+   "id": "news-401915816",
+   "title": "Kairat Almaty 1-0 Mjällby AIF في دوري المؤتمر الأوروبي",
+   "summary": "Kairat Almaty وMjällby AIF انتهت 1-0 في دوري المؤتمر الأوروبي يوم 2026-11-26.",
+   "body": [
+    "Kairat Almaty استقبل Mjällby AIF في دوري المؤتمر الأوروبي يوم 2026-11-26، والماتش انتهى 1-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-11-26T20:00:00Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Goodison_Park_-_geograph.org.uk_-_2921866.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915816"
+   ]
+  },
+  {
+   "id": "news-401915815",
+   "title": "Ajax Amsterdam 4-0 FC Thun في دوري المؤتمر الأوروبي",
+   "summary": "Ajax Amsterdam وFC Thun انتهت 4-0 في دوري المؤتمر الأوروبي يوم 2026-11-26.",
+   "body": [
+    "Ajax Amsterdam استقبل FC Thun في دوري المؤتمر الأوروبي يوم 2026-11-26، والماتش انتهى 4-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-11-26T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Cairo_International_Stadium.jpg/960px-Cairo_International_Stadium.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915815"
+   ]
+  },
+  {
+   "id": "news-401915814",
+   "title": "برايتون 4-0 Universitatea Craiova في دوري المؤتمر الأوروبي",
+   "summary": "برايتون وUniversitatea Craiova انتهت 4-0 في دوري المؤتمر الأوروبي يوم 2026-11-26.",
+   "body": [
+    "برايتون استقبل Universitatea Craiova في دوري المؤتمر الأوروبي يوم 2026-11-26، والماتش انتهى 4-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-11-26T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Zamalek_sc_won_CAF_Confederation_Cup_2024.jpg/960px-Zamalek_sc_won_CAF_Confederation_Cup_2024.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915814"
+   ]
+  },
+  {
+   "id": "news-401915810",
+   "title": "Egnatia 2-1 Lincoln Red Imps في دوري المؤتمر الأوروبي",
+   "summary": "Egnatia وLincoln Red Imps انتهت 2-1 في دوري المؤتمر الأوروبي يوم 2026-11-26.",
+   "body": [
+    "Egnatia استقبل Lincoln Red Imps في دوري المؤتمر الأوروبي يوم 2026-11-26، والماتش انتهى 2-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-11-26T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Al_Ahly_vs_Zamalek_2020-02-20.svg/960px-Al_Ahly_vs_Zamalek_2020-02-20.svg.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915810"
+   ]
+  },
+  {
+   "id": "news-401915811",
+   "title": "Heart of Midlothian 2-3 AS Monaco في دوري المؤتمر الأوروبي",
+   "summary": "Heart of Midlothian وAS Monaco انتهت 2-3 في دوري المؤتمر الأوروبي يوم 2026-11-26.",
+   "body": [
+    "Heart of Midlothian استقبل AS Monaco في دوري المؤتمر الأوروبي يوم 2026-11-26، والماتش انتهى 2-3.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-11-26T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Alexandria_stadium_2022_2.jpg/960px-Alexandria_stadium_2022_2.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915811"
+   ]
+  },
+  {
+   "id": "news-401915813",
+   "title": "Iberia 1999 1-0 خيتافي في دوري المؤتمر الأوروبي",
+   "summary": "Iberia 1999 وخيتافي انتهت 1-0 في دوري المؤتمر الأوروبي يوم 2026-11-26.",
+   "body": [
+    "Iberia 1999 استقبل خيتافي في دوري المؤتمر الأوروبي يوم 2026-11-26، والماتش انتهى 1-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-11-26T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Alexandria_stadium_2022_3.jpg/960px-Alexandria_stadium_2022_3.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915813"
+   ]
+  },
+  {
+   "id": "news-401915812",
+   "title": "Jablonec 2-0 FC Lugano في دوري المؤتمر الأوروبي",
+   "summary": "Jablonec وFC Lugano انتهت 2-0 في دوري المؤتمر الأوروبي يوم 2026-11-26.",
+   "body": [
+    "Jablonec استقبل FC Lugano في دوري المؤتمر الأوروبي يوم 2026-11-26، والماتش انتهى 2-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-11-26T20:00:00Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Osman_Ahmad_Osman_Stadium.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915812"
+   ]
+  },
+  {
+   "id": "news-401915739",
+   "title": "Kauno Zalgiris 2-0 Riga FC في دوري المؤتمر الأوروبي",
+   "summary": "Kauno Zalgiris وRiga FC انتهت 2-0 في دوري المؤتمر الأوروبي يوم 2026-11-26.",
+   "body": [
+    "Kauno Zalgiris استقبل Riga FC في دوري المؤتمر الأوروبي يوم 2026-11-26، والماتش انتهى 2-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-11-26T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Egyptian_Premier_League_logo_2026.svg/960px-Egyptian_Premier_League_logo_2026.svg.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915739"
+   ]
+  },
+  {
+   "id": "news-401915809",
+   "title": "Pafos 0-2 FC Midtjylland في دوري المؤتمر الأوروبي",
+   "summary": "Pafos وFC Midtjylland انتهت 0-2 في دوري المؤتمر الأوروبي يوم 2026-11-26.",
+   "body": [
+    "Pafos استقبل FC Midtjylland في دوري المؤتمر الأوروبي يوم 2026-11-26، والماتش انتهى 0-2.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-11-26T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/2025_04_26_Final_de_la_Copa_del_Rey.jpg/960px-2025_04_26_Final_de_la_Copa_del_Rey.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915809"
+   ]
+  },
+  {
+   "id": "news-401915808",
+   "title": "SK Brann 1-4 AGF في دوري المؤتمر الأوروبي",
+   "summary": "SK Brann وAGF انتهت 1-4 في دوري المؤتمر الأوروبي يوم 2026-11-26.",
+   "body": [
+    "SK Brann استقبل AGF في دوري المؤتمر الأوروبي يوم 2026-11-26، والماتش انتهى 1-4.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-11-26T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Suez_Canal_Stadium.png/960px-Suez_Canal_Stadium.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915808"
+   ]
+  },
+  {
+   "id": "news-401915806",
+   "title": "Borac Banja Luka 2-3 أتالانتا في دوري المؤتمر الأوروبي",
+   "summary": "Borac Banja Luka وأتالانتا انتهت 2-3 في دوري المؤتمر الأوروبي يوم 2026-11-26.",
+   "body": [
+    "Borac Banja Luka استقبل أتالانتا في دوري المؤتمر الأوروبي يوم 2026-11-26، والماتش انتهى 2-3.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-11-26T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Adidas_soccer_ball_on_a_grass_pitch_%28Unsplash%29.jpg/960px-Adidas_soccer_ball_on_a_grass_pitch_%28Unsplash%29.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915806"
+   ]
+  },
+  {
+   "id": "news-401915802",
+   "title": "Braga 4-0 KuPS Kuopio في دوري المؤتمر الأوروبي",
+   "summary": "Braga وKuPS Kuopio انتهت 4-0 في دوري المؤتمر الأوروبي يوم 2026-11-26.",
+   "body": [
+    "Braga استقبل KuPS Kuopio في دوري المؤتمر الأوروبي يوم 2026-11-26، والماتش انتهى 4-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-11-26T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Al_ahly_fans_in_uae_2.JPG/960px-Al_ahly_fans_in_uae_2.JPG",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915802"
+   ]
+  },
+  {
+   "id": "news-401915803",
+   "title": "CSKA Sofia 1-2 Trabzonspor في دوري المؤتمر الأوروبي",
+   "summary": "CSKA Sofia وTrabzonspor انتهت 1-2 في دوري المؤتمر الأوروبي يوم 2026-11-26.",
+   "body": [
+    "CSKA Sofia استقبل Trabzonspor في دوري المؤتمر الأوروبي يوم 2026-11-26، والماتش انتهى 1-2.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-11-26T20:00:00Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/5/58/Zamalek_SC_icon.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915803"
+   ]
+  },
+  {
+   "id": "news-401915807",
+   "title": "FC Nordsjælland 3-2 Panathinaikos في دوري المؤتمر الأوروبي",
+   "summary": "FC Nordsjælland وPanathinaikos انتهت 3-2 في دوري المؤتمر الأوروبي يوم 2026-11-26.",
+   "body": [
+    "FC Nordsjælland استقبل Panathinaikos في دوري المؤتمر الأوروبي يوم 2026-11-26، والماتش انتهى 3-2.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-11-26T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Ahly_Old_Logo.png/960px-Ahly_Old_Logo.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915807"
+   ]
+  },
+  {
+   "id": "news-401915805",
+   "title": "Hajduk Split 0-2 Sint-Truidense في دوري المؤتمر الأوروبي",
+   "summary": "Hajduk Split وSint-Truidense انتهت 0-2 في دوري المؤتمر الأوروبي يوم 2026-11-26.",
+   "body": [
+    "Hajduk Split استقبل Sint-Truidense في دوري المؤتمر الأوروبي يوم 2026-11-26، والماتش انتهى 0-2.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-11-26T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/47/FC_Barcelona_%28crest%29.svg/960px-FC_Barcelona_%28crest%29.svg.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915805"
+   ]
+  },
+  {
+   "id": "news-401915738",
+   "title": "Inter D'Escaldes 2-0 F.C. København في دوري المؤتمر الأوروبي",
+   "summary": "Inter D'Escaldes وF.C. København انتهت 2-0 في دوري المؤتمر الأوروبي يوم 2026-11-26.",
+   "body": [
+    "Inter D'Escaldes استقبل F.C. København في دوري المؤتمر الأوروبي يوم 2026-11-26، والماتش انتهى 2-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-11-26T20:00:00Z",
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cairo%20stadium%20Egypt%20vs%20Senegal.jpg?width=960",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915738"
+   ]
+  },
+  {
+   "id": "news-401915804",
+   "title": "KAA Gent 1-1 Red Star Belgrade في دوري المؤتمر الأوروبي",
+   "summary": "KAA Gent وRed Star Belgrade انتهت 1-1 في دوري المؤتمر الأوروبي يوم 2026-11-26.",
+   "body": [
+    "KAA Gent استقبل Red Star Belgrade في دوري المؤتمر الأوروبي يوم 2026-11-26، والماتش انتهى 1-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-11-26T20:00:00Z",
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cairo%20International%20Stadium%202019.jpg?width=960",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915804"
+   ]
+  },
+  {
+   "id": "news-401915801",
+   "title": "فريبورج 2-1 FC Twente في دوري المؤتمر الأوروبي",
+   "summary": "فريبورج وFC Twente انتهت 2-1 في دوري المؤتمر الأوروبي يوم 2026-11-26.",
+   "body": [
+    "فريبورج استقبل FC Twente في دوري المؤتمر الأوروبي يوم 2026-11-26، والماتش انتهى 2-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري المؤتمر الأوروبي",
+   "country": "أوروبي",
+   "league": "دوري المؤتمر الأوروبي",
+   "published_at": "2026-11-26T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Sergio_Aguero_statue_-_Etihad_Stadium.jpg/960px-Sergio_Aguero_statue_-_Etihad_Stadium.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401915801"
+   ]
+  },
+  {
+   "id": "news-401912596",
+   "title": "Gamba Osaka 2-0 Port FC في دوري أبطال آسيا",
+   "summary": "Gamba Osaka وPort FC انتهت 2-0 في دوري أبطال آسيا يوم 2026-11-25.",
+   "body": [
+    "Gamba Osaka استقبل Port FC في دوري أبطال آسيا يوم 2026-11-25، والماتش انتهى 2-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-11-25T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Suez_Canal_Stadium.png/960px-Suez_Canal_Stadium.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912596"
+   ]
+  },
+  {
+   "id": "news-401912597",
+   "title": "Kashima Antlers 3-0 Jeonbuk Hyundai Motors في دوري أبطال آسيا",
+   "summary": "Kashima Antlers وJeonbuk Hyundai Motors انتهت 3-0 في دوري أبطال آسيا يوم 2026-11-25.",
+   "body": [
+    "Kashima Antlers استقبل Jeonbuk Hyundai Motors في دوري أبطال آسيا يوم 2026-11-25، والماتش انتهى 3-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-11-25T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Adidas_soccer_ball_on_a_grass_pitch_%28Unsplash%29.jpg/960px-Adidas_soccer_ball_on_a_grass_pitch_%28Unsplash%29.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912597"
+   ]
+  },
+  {
+   "id": "news-401912609",
+   "title": "Newcastle Jets 1-2 Kashiwa Reysol في دوري أبطال آسيا",
+   "summary": "Newcastle Jets وKashiwa Reysol انتهت 1-2 في دوري أبطال آسيا يوم 2026-11-24.",
+   "body": [
+    "Newcastle Jets استقبل Kashiwa Reysol في دوري أبطال آسيا يوم 2026-11-24، والماتش انتهى 1-2.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-11-24T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Al_ahly_fans_in_uae_2.JPG/960px-Al_ahly_fans_in_uae_2.JPG",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912609"
+   ]
+  },
+  {
+   "id": "news-401912588",
+   "title": "Daejeon Hana Citizen FC 3-2 Beijing Guoan في دوري أبطال آسيا",
+   "summary": "Daejeon Hana Citizen FC وBeijing Guoan انتهت 3-2 في دوري أبطال آسيا يوم 2026-11-24.",
+   "body": [
+    "Daejeon Hana Citizen FC استقبل Beijing Guoan في دوري أبطال آسيا يوم 2026-11-24، والماتش انتهى 3-2.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-11-24T20:00:00Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/5/58/Zamalek_SC_icon.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912588"
+   ]
+  },
+  {
+   "id": "news-401912587",
+   "title": "Kyoto Sanga 1-0 Pohang Steelers في دوري أبطال آسيا",
+   "summary": "Kyoto Sanga وPohang Steelers انتهت 1-0 في دوري أبطال آسيا يوم 2026-11-24.",
+   "body": [
+    "Kyoto Sanga استقبل Pohang Steelers في دوري أبطال آسيا يوم 2026-11-24، والماتش انتهى 1-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-11-24T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Ahly_Old_Logo.png/960px-Ahly_Old_Logo.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912587"
+   ]
+  },
+  {
+   "id": "news-401912599",
+   "title": "Cong An Ha Noi 3-1 Vissel Kobe في دوري أبطال آسيا",
+   "summary": "Cong An Ha Noi وVissel Kobe انتهت 3-1 في دوري أبطال آسيا يوم 2026-11-24.",
+   "body": [
+    "Cong An Ha Noi استقبل Vissel Kobe في دوري أبطال آسيا يوم 2026-11-24، والماتش انتهى 3-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-11-24T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/47/FC_Barcelona_%28crest%29.svg/960px-FC_Barcelona_%28crest%29.svg.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912599"
+   ]
+  },
+  {
+   "id": "news-401912585",
+   "title": "Ratchaburi FC 1-1 Johor Darul Ta'zim في دوري أبطال آسيا",
+   "summary": "Ratchaburi FC وJohor Darul Ta'zim انتهت 1-1 في دوري أبطال آسيا يوم 2026-11-24.",
+   "body": [
+    "Ratchaburi FC استقبل Johor Darul Ta'zim في دوري أبطال آسيا يوم 2026-11-24، والماتش انتهى 1-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-11-24T20:00:00Z",
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cairo%20stadium%20Egypt%20vs%20Senegal.jpg?width=960",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912585"
+   ]
+  },
+  {
+   "id": "news-401912586",
+   "title": "Shanghai Port FC 3-1 Buriram United في دوري أبطال آسيا",
+   "summary": "Shanghai Port FC وBuriram United انتهت 3-1 في دوري أبطال آسيا يوم 2026-11-24.",
+   "body": [
+    "Shanghai Port FC استقبل Buriram United في دوري أبطال آسيا يوم 2026-11-24، والماتش انتهى 3-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-11-24T20:00:00Z",
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cairo%20International%20Stadium%202019.jpg?width=960",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912586"
+   ]
+  },
+  {
+   "id": "news-401912598",
+   "title": "Shabab Al Ahli 1-5 Al Qadsiah في دوري أبطال آسيا",
+   "summary": "Shabab Al Ahli وAl Qadsiah انتهت 1-5 في دوري أبطال آسيا يوم 2026-11-24.",
+   "body": [
+    "Shabab Al Ahli استقبل Al Qadsiah في دوري أبطال آسيا يوم 2026-11-24، والماتش انتهى 1-5.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-11-24T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Sergio_Aguero_statue_-_Etihad_Stadium.jpg/960px-Sergio_Aguero_statue_-_Etihad_Stadium.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912598"
+   ]
+  },
+  {
+   "id": "news-401912584",
+   "title": "Al Nassr ضد Al Sadd: 2-1 في دوري أبطال آسيا يوم 2026-11-24",
+   "summary": "Al Nassr وAl Sadd انتهت 2-1 في دوري أبطال آسيا يوم 2026-11-24.",
+   "body": [
+    "Al Nassr استقبل Al Sadd في دوري أبطال آسيا يوم 2026-11-24، والماتش انتهى 2-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-11-24T20:00:00Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/1/12/Cristiano_Ronaldo%2C_Al-Nassr_19_Sep_2023_%28cropped%29.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912584"
+   ]
+  },
+  {
    "id": "news-401879237",
    "title": "برينتفورد ضد إيفرتون: 4-0 في البريميرليج يوم 2026-11-23",
    "summary": "برينتفورد وإيفرتون انتهت 4-0 في البريميرليج يوم 2026-11-23.",
@@ -6062,6 +8266,120 @@
    "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
    "sources": [
     "https://www.espn.com/soccer/match/_/gameId/401875009"
+   ]
+  },
+  {
+   "id": "news-401912612",
+   "title": "Neftchi Fergana 2-2 Al Hilal في دوري أبطال آسيا",
+   "summary": "Neftchi Fergana وAl Hilal انتهت 2-2 في دوري أبطال آسيا يوم 2026-11-23.",
+   "body": [
+    "Neftchi Fergana استقبل Al Hilal في دوري أبطال آسيا يوم 2026-11-23، والماتش انتهى 2-2.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-11-23T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Media_spettatori_Serie_A.png/960px-Media_spettatori_Serie_A.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912612"
+   ]
+  },
+  {
+   "id": "news-401912602",
+   "title": "Al Ain 1-1 Esteghlal FC في دوري أبطال آسيا",
+   "summary": "Al Ain وEsteghlal FC انتهت 1-1 في دوري أبطال آسيا يوم 2026-11-23.",
+   "body": [
+    "Al Ain استقبل Esteghlal FC في دوري أبطال آسيا يوم 2026-11-23، والماتش انتهى 1-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-11-23T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Camp_Nou%2C_La_Liga_match_%28Ank_Kumar%29_08.jpg/960px-Camp_Nou%2C_La_Liga_match_%28Ank_Kumar%29_08.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912602"
+   ]
+  },
+  {
+   "id": "news-401912610",
+   "title": "Al-Shamal 3-2 Al Ahli في دوري أبطال آسيا",
+   "summary": "Al-Shamal وAl Ahli انتهت 3-2 في دوري أبطال آسيا يوم 2026-11-23.",
+   "body": [
+    "Al-Shamal استقبل Al Ahli في دوري أبطال آسيا يوم 2026-11-23، والماتش انتهى 3-2.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-11-23T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/2019-03-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Hertha_BSC_StP_3721_LR10_by_Stepro.jpg/960px-2019-03-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Hertha_BSC_StP_3721_LR10_by_Stepro.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912610"
+   ]
+  },
+  {
+   "id": "news-401912611",
+   "title": "Tractor ضد Al Wasl: 1-5 في دوري أبطال آسيا يوم 2026-11-23",
+   "summary": "Tractor وAl Wasl انتهت 1-5 في دوري أبطال آسيا يوم 2026-11-23.",
+   "body": [
+    "Tractor استقبل Al Wasl في دوري أبطال آسيا يوم 2026-11-23، والماتش انتهى 1-5.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-11-23T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Saudi_Pro_League_Logo.svg/960px-Saudi_Pro_League_Logo.svg.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912611"
+   ]
+  },
+  {
+   "id": "news-401912601",
+   "title": "Al Ittihad 2-0 Pakhtakor في دوري أبطال آسيا",
+   "summary": "Al Ittihad وPakhtakor انتهت 2-0 في دوري أبطال آسيا يوم 2026-11-23.",
+   "body": [
+    "Al Ittihad استقبل Pakhtakor في دوري أبطال آسيا يوم 2026-11-23، والماتش انتهى 2-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-11-23T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/London_Tottenham_Hotspur_Stadium.jpg/960px-London_Tottenham_Hotspur_Stadium.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912601"
+   ]
+  },
+  {
+   "id": "news-401912600",
+   "title": "Al-Quwa Al-Jawiya 2-1 Al-Gharafa في دوري أبطال آسيا",
+   "summary": "Al-Quwa Al-Jawiya وAl-Gharafa انتهت 2-1 في دوري أبطال آسيا يوم 2026-11-23.",
+   "body": [
+    "Al-Quwa Al-Jawiya استقبل Al-Gharafa في دوري أبطال آسيا يوم 2026-11-23، والماتش انتهى 2-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-11-23T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Medical_Park_Arena_Trabzonspor_-_Galatasaray.jpg/960px-Medical_Park_Arena_Trabzonspor_-_Galatasaray.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912600"
    ]
   },
   {
@@ -6708,6 +9026,1602 @@
    "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
    "sources": [
     "https://www.espn.com/soccer/match/_/gameId/401875067"
+   ]
+  },
+  {
+   "id": "news-401900905",
+   "title": "Al Ahli 3-1 Al Nassr في دوري روشن السعودي",
+   "summary": "Al Ahli وAl Nassr انتهت 3-1 في دوري روشن السعودي يوم 2026-11-20.",
+   "body": [
+    "Al Ahli استقبل Al Nassr في دوري روشن السعودي يوم 2026-11-20، والماتش انتهى 3-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري روشن السعودي",
+   "country": "سعودي",
+   "league": "دوري روشن السعودي",
+   "published_at": "2026-11-20T20:00:00Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/1/12/Cristiano_Ronaldo%2C_Al-Nassr_19_Sep_2023_%28cropped%29.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب الفريقين، والنقاط دي بتتحسب آخر الموسم.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401900905"
+   ]
+  },
+  {
+   "id": "news-401861196",
+   "title": "Bosnia-Herzegovina 2-1 Romania في منتخبات وكأس العالم",
+   "summary": "Bosnia-Herzegovina وRomania انتهت 2-1 في منتخبات وكأس العالم يوم 2026-11-17.",
+   "body": [
+    "Bosnia-Herzegovina استقبل Romania في منتخبات وكأس العالم يوم 2026-11-17، والماتش انتهى 2-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-17T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Media_spettatori_Serie_A.png/960px-Media_spettatori_Serie_A.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861196"
+   ]
+  },
+  {
+   "id": "news-401861194",
+   "title": "Denmark 2-3 Norway في منتخبات وكأس العالم",
+   "summary": "Denmark وNorway انتهت 2-3 في منتخبات وكأس العالم يوم 2026-11-17.",
+   "body": [
+    "Denmark استقبل Norway في منتخبات وكأس العالم يوم 2026-11-17، والماتش انتهى 2-3.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-17T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Camp_Nou%2C_La_Liga_match_%28Ank_Kumar%29_08.jpg/960px-Camp_Nou%2C_La_Liga_match_%28Ank_Kumar%29_08.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861194"
+   ]
+  },
+  {
+   "id": "news-401861191",
+   "title": "Hungary 1-1 Northern Ireland في منتخبات وكأس العالم",
+   "summary": "Hungary وNorthern Ireland انتهت 1-1 في منتخبات وكأس العالم يوم 2026-11-17.",
+   "body": [
+    "Hungary استقبل Northern Ireland في منتخبات وكأس العالم يوم 2026-11-17، والماتش انتهى 1-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-17T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/2019-03-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Hertha_BSC_StP_3721_LR10_by_Stepro.jpg/960px-2019-03-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Hertha_BSC_StP_3721_LR10_by_Stepro.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861191"
+   ]
+  },
+  {
+   "id": "news-401861193",
+   "title": "Israel 1-1 Austria في منتخبات وكأس العالم",
+   "summary": "Israel وAustria انتهت 1-1 في منتخبات وكأس العالم يوم 2026-11-17.",
+   "body": [
+    "Israel استقبل Austria في منتخبات وكأس العالم يوم 2026-11-17، والماتش انتهى 1-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-17T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Saudi_Pro_League_Logo.svg/960px-Saudi_Pro_League_Logo.svg.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861193"
+   ]
+  },
+  {
+   "id": "news-401861195",
+   "title": "Poland 1-1 Sweden في منتخبات وكأس العالم",
+   "summary": "Poland وSweden انتهت 1-1 في منتخبات وكأس العالم يوم 2026-11-17.",
+   "body": [
+    "Poland استقبل Sweden في منتخبات وكأس العالم يوم 2026-11-17، والماتش انتهى 1-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-17T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/London_Tottenham_Hotspur_Stadium.jpg/960px-London_Tottenham_Hotspur_Stadium.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861195"
+   ]
+  },
+  {
+   "id": "news-401861192",
+   "title": "Republic of Ireland 3-0 Kosovo في منتخبات وكأس العالم",
+   "summary": "Republic of Ireland وKosovo انتهت 3-0 في منتخبات وكأس العالم يوم 2026-11-17.",
+   "body": [
+    "Republic of Ireland استقبل Kosovo في منتخبات وكأس العالم يوم 2026-11-17، والماتش انتهى 3-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-17T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Medical_Park_Arena_Trabzonspor_-_Galatasaray.jpg/960px-Medical_Park_Arena_Trabzonspor_-_Galatasaray.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861192"
+   ]
+  },
+  {
+   "id": "news-401861190",
+   "title": "Ukraine 1-0 Georgia في منتخبات وكأس العالم",
+   "summary": "Ukraine وGeorgia انتهت 1-0 في منتخبات وكأس العالم يوم 2026-11-17.",
+   "body": [
+    "Ukraine استقبل Georgia في منتخبات وكأس العالم يوم 2026-11-17، والماتش انتهى 1-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-17T20:00:00Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Villa_Park_Birmingham_-_geograph.org.uk_-_1019819.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861190"
+   ]
+  },
+  {
+   "id": "news-401861189",
+   "title": "Wales 2-3 Portugal في منتخبات وكأس العالم",
+   "summary": "Wales وPortugal انتهت 2-3 في منتخبات وكأس العالم يوم 2026-11-17.",
+   "body": [
+    "Wales استقبل Portugal في منتخبات وكأس العالم يوم 2026-11-17، والماتش انتهى 2-3.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-17T20:00:00Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Goodison_Park_-_geograph.org.uk_-_2921866.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861189"
+   ]
+  },
+  {
+   "id": "news-401861180",
+   "title": "Faroe Islands 1-0 Moldova في منتخبات وكأس العالم",
+   "summary": "Faroe Islands وMoldova انتهت 1-0 في منتخبات وكأس العالم يوم 2026-11-16.",
+   "body": [
+    "Faroe Islands استقبل Moldova في منتخبات وكأس العالم يوم 2026-11-16، والماتش انتهى 1-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-16T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Cairo_International_Stadium.jpg/960px-Cairo_International_Stadium.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861180"
+   ]
+  },
+  {
+   "id": "news-401861181",
+   "title": "Kazakhstan 2-2 Slovakia في منتخبات وكأس العالم",
+   "summary": "Kazakhstan وSlovakia انتهت 2-2 في منتخبات وكأس العالم يوم 2026-11-16.",
+   "body": [
+    "Kazakhstan استقبل Slovakia في منتخبات وكأس العالم يوم 2026-11-16، والماتش انتهى 2-2.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-16T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Zamalek_sc_won_CAF_Confederation_Cup_2024.jpg/960px-Zamalek_sc_won_CAF_Confederation_Cup_2024.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861181"
+   ]
+  },
+  {
+   "id": "news-401861183",
+   "title": "Estonia 2-1 Bulgaria في منتخبات وكأس العالم",
+   "summary": "Estonia وBulgaria انتهت 2-1 في منتخبات وكأس العالم يوم 2026-11-16.",
+   "body": [
+    "Estonia استقبل Bulgaria في منتخبات وكأس العالم يوم 2026-11-16، والماتش انتهى 2-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-16T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Al_Ahly_vs_Zamalek_2020-02-20.svg/960px-Al_Ahly_vs_Zamalek_2020-02-20.svg.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861183"
+   ]
+  },
+  {
+   "id": "news-401861182",
+   "title": "Iceland 3-0 Luxembourg في منتخبات وكأس العالم",
+   "summary": "Iceland وLuxembourg انتهت 3-0 في منتخبات وكأس العالم يوم 2026-11-16.",
+   "body": [
+    "Iceland استقبل Luxembourg في منتخبات وكأس العالم يوم 2026-11-16، والماتش انتهى 3-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-16T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Alexandria_stadium_2022_2.jpg/960px-Alexandria_stadium_2022_2.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861182"
+   ]
+  },
+  {
+   "id": "news-401861184",
+   "title": "Lithuania 2-1 Liechtenstein في منتخبات وكأس العالم",
+   "summary": "Lithuania وLiechtenstein انتهت 2-1 في منتخبات وكأس العالم يوم 2026-11-16.",
+   "body": [
+    "Lithuania استقبل Liechtenstein في منتخبات وكأس العالم يوم 2026-11-16، والماتش انتهى 2-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-16T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Alexandria_stadium_2022_3.jpg/960px-Alexandria_stadium_2022_3.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861184"
+   ]
+  },
+  {
+   "id": "news-401861185",
+   "title": "Germany 5-0 Netherlands في منتخبات وكأس العالم",
+   "summary": "Germany وNetherlands انتهت 5-0 في منتخبات وكأس العالم يوم 2026-11-16.",
+   "body": [
+    "Germany استقبل Netherlands في منتخبات وكأس العالم يوم 2026-11-16، والماتش انتهى 5-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-16T20:00:00Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Osman_Ahmad_Osman_Stadium.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861185"
+   ]
+  },
+  {
+   "id": "news-401861179",
+   "title": "Gibraltar 1-1 Malta في منتخبات وكأس العالم",
+   "summary": "Gibraltar وMalta انتهت 1-1 في منتخبات وكأس العالم يوم 2026-11-16.",
+   "body": [
+    "Gibraltar استقبل Malta في منتخبات وكأس العالم يوم 2026-11-16، والماتش انتهى 1-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-16T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Egyptian_Premier_League_logo_2026.svg/960px-Egyptian_Premier_League_logo_2026.svg.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861179"
+   ]
+  },
+  {
+   "id": "news-401861188",
+   "title": "Greece 1-0 Serbia في منتخبات وكأس العالم",
+   "summary": "Greece وSerbia انتهت 1-0 في منتخبات وكأس العالم يوم 2026-11-16.",
+   "body": [
+    "Greece استقبل Serbia في منتخبات وكأس العالم يوم 2026-11-16، والماتش انتهى 1-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-16T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/2025_04_26_Final_de_la_Copa_del_Rey.jpg/960px-2025_04_26_Final_de_la_Copa_del_Rey.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861188"
+   ]
+  },
+  {
+   "id": "news-401861187",
+   "title": "North Macedonia 0-3 Slovenia في منتخبات وكأس العالم",
+   "summary": "North Macedonia وSlovenia انتهت 0-3 في منتخبات وكأس العالم يوم 2026-11-16.",
+   "body": [
+    "North Macedonia استقبل Slovenia في منتخبات وكأس العالم يوم 2026-11-16، والماتش انتهى 0-3.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-16T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Suez_Canal_Stadium.png/960px-Suez_Canal_Stadium.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861187"
+   ]
+  },
+  {
+   "id": "news-401861186",
+   "title": "Switzerland 4-0 Scotland في منتخبات وكأس العالم",
+   "summary": "Switzerland وScotland انتهت 4-0 في منتخبات وكأس العالم يوم 2026-11-16.",
+   "body": [
+    "Switzerland استقبل Scotland في منتخبات وكأس العالم يوم 2026-11-16، والماتش انتهى 4-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-16T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Adidas_soccer_ball_on_a_grass_pitch_%28Unsplash%29.jpg/960px-Adidas_soccer_ball_on_a_grass_pitch_%28Unsplash%29.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861186"
+   ]
+  },
+  {
+   "id": "news-401861172",
+   "title": "Cyprus 1-4 Montenegro في منتخبات وكأس العالم",
+   "summary": "Cyprus وMontenegro انتهت 1-4 في منتخبات وكأس العالم يوم 2026-11-15.",
+   "body": [
+    "Cyprus استقبل Montenegro في منتخبات وكأس العالم يوم 2026-11-15، والماتش انتهى 1-4.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-15T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Al_ahly_fans_in_uae_2.JPG/960px-Al_ahly_fans_in_uae_2.JPG",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861172"
+   ]
+  },
+  {
+   "id": "news-401861171",
+   "title": "Latvia 0-0 Armenia في منتخبات وكأس العالم",
+   "summary": "Latvia وArmenia انتهت 0-0 في منتخبات وكأس العالم يوم 2026-11-15.",
+   "body": [
+    "Latvia استقبل Armenia في منتخبات وكأس العالم يوم 2026-11-15، والماتش انتهى 0-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-15T20:00:00Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/5/58/Zamalek_SC_icon.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861171"
+   ]
+  },
+  {
+   "id": "news-401861173",
+   "title": "Belarus 0-2 Albania في منتخبات وكأس العالم",
+   "summary": "Belarus وAlbania انتهت 0-2 في منتخبات وكأس العالم يوم 2026-11-15.",
+   "body": [
+    "Belarus استقبل Albania في منتخبات وكأس العالم يوم 2026-11-15، والماتش انتهى 0-2.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-15T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Ahly_Old_Logo.png/960px-Ahly_Old_Logo.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861173"
+   ]
+  },
+  {
+   "id": "news-401861174",
+   "title": "Finland 7-2 San Marino في منتخبات وكأس العالم",
+   "summary": "Finland وSan Marino انتهت 7-2 في منتخبات وكأس العالم يوم 2026-11-15.",
+   "body": [
+    "Finland استقبل San Marino في منتخبات وكأس العالم يوم 2026-11-15، والماتش انتهى 7-2.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-15T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/47/FC_Barcelona_%28crest%29.svg/960px-FC_Barcelona_%28crest%29.svg.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861174"
+   ]
+  },
+  {
+   "id": "news-401861176",
+   "title": "Belgium 4-1 Italy في منتخبات وكأس العالم",
+   "summary": "Belgium وItaly انتهت 4-1 في منتخبات وكأس العالم يوم 2026-11-15.",
+   "body": [
+    "Belgium استقبل Italy في منتخبات وكأس العالم يوم 2026-11-15، والماتش انتهى 4-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-15T20:00:00Z",
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cairo%20stadium%20Egypt%20vs%20Senegal.jpg?width=960",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861176"
+   ]
+  },
+  {
+   "id": "news-401861178",
+   "title": "Croatia 2-1 Czechia في منتخبات وكأس العالم",
+   "summary": "Croatia وCzechia انتهت 2-1 في منتخبات وكأس العالم يوم 2026-11-15.",
+   "body": [
+    "Croatia استقبل Czechia في منتخبات وكأس العالم يوم 2026-11-15، والماتش انتهى 2-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-15T20:00:00Z",
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cairo%20International%20Stadium%202019.jpg?width=960",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861178"
+   ]
+  },
+  {
+   "id": "news-401861177",
+   "title": "France 2-1 Türkiye في منتخبات وكأس العالم",
+   "summary": "France وTürkiye انتهت 2-1 في منتخبات وكأس العالم يوم 2026-11-15.",
+   "body": [
+    "France استقبل Türkiye في منتخبات وكأس العالم يوم 2026-11-15، والماتش انتهى 2-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-15T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Sergio_Aguero_statue_-_Etihad_Stadium.jpg/960px-Sergio_Aguero_statue_-_Etihad_Stadium.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861177"
+   ]
+  },
+  {
+   "id": "news-401861175",
+   "title": "Spain 2-3 England في منتخبات وكأس العالم",
+   "summary": "Spain وEngland انتهت 2-3 في منتخبات وكأس العالم يوم 2026-11-15.",
+   "body": [
+    "Spain استقبل England في منتخبات وكأس العالم يوم 2026-11-15، والماتش انتهى 2-3.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-15T20:00:00Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/1/12/Cristiano_Ronaldo%2C_Al-Nassr_19_Sep_2023_%28cropped%29.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861175"
+   ]
+  },
+  {
+   "id": "news-401861163",
+   "title": "Kosovo 0-0 Israel في منتخبات وكأس العالم",
+   "summary": "Kosovo وIsrael انتهت 0-0 في منتخبات وكأس العالم يوم 2026-11-14.",
+   "body": [
+    "Kosovo استقبل Israel في منتخبات وكأس العالم يوم 2026-11-14، والماتش انتهى 0-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-14T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Media_spettatori_Serie_A.png/960px-Media_spettatori_Serie_A.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861163"
+   ]
+  },
+  {
+   "id": "news-401861164",
+   "title": "Georgia 0-2 Hungary في منتخبات وكأس العالم",
+   "summary": "Georgia وHungary انتهت 0-2 في منتخبات وكأس العالم يوم 2026-11-14.",
+   "body": [
+    "Georgia استقبل Hungary في منتخبات وكأس العالم يوم 2026-11-14، والماتش انتهى 0-2.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-14T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Camp_Nou%2C_La_Liga_match_%28Ank_Kumar%29_08.jpg/960px-Camp_Nou%2C_La_Liga_match_%28Ank_Kumar%29_08.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861164"
+   ]
+  },
+  {
+   "id": "news-401861165",
+   "title": "Norway ضد Wales: 3-1 في منتخبات وكأس العالم يوم 2026-11-14",
+   "summary": "Norway وWales انتهت 3-1 في منتخبات وكأس العالم يوم 2026-11-14.",
+   "body": [
+    "Norway استقبل Wales في منتخبات وكأس العالم يوم 2026-11-14، والماتش انتهى 3-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-14T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/2019-03-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Hertha_BSC_StP_3721_LR10_by_Stepro.jpg/960px-2019-03-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Hertha_BSC_StP_3721_LR10_by_Stepro.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861165"
+   ]
+  },
+  {
+   "id": "news-401861170",
+   "title": "Austria 1-0 Republic of Ireland في منتخبات وكأس العالم",
+   "summary": "Austria وRepublic of Ireland انتهت 1-0 في منتخبات وكأس العالم يوم 2026-11-14.",
+   "body": [
+    "Austria استقبل Republic of Ireland في منتخبات وكأس العالم يوم 2026-11-14، والماتش انتهى 1-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-14T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Saudi_Pro_League_Logo.svg/960px-Saudi_Pro_League_Logo.svg.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861170"
+   ]
+  },
+  {
+   "id": "news-401861169",
+   "title": "Northern Ireland 1-0 Ukraine في منتخبات وكأس العالم",
+   "summary": "Northern Ireland وUkraine انتهت 1-0 في منتخبات وكأس العالم يوم 2026-11-14.",
+   "body": [
+    "Northern Ireland استقبل Ukraine في منتخبات وكأس العالم يوم 2026-11-14، والماتش انتهى 1-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-14T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/London_Tottenham_Hotspur_Stadium.jpg/960px-London_Tottenham_Hotspur_Stadium.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861169"
+   ]
+  },
+  {
+   "id": "news-401861167",
+   "title": "Portugal 1-4 Denmark في منتخبات وكأس العالم",
+   "summary": "Portugal وDenmark انتهت 1-4 في منتخبات وكأس العالم يوم 2026-11-14.",
+   "body": [
+    "Portugal استقبل Denmark في منتخبات وكأس العالم يوم 2026-11-14، والماتش انتهى 1-4.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-14T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Medical_Park_Arena_Trabzonspor_-_Galatasaray.jpg/960px-Medical_Park_Arena_Trabzonspor_-_Galatasaray.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861167"
+   ]
+  },
+  {
+   "id": "news-401861168",
+   "title": "Romania 2-1 Poland في منتخبات وكأس العالم",
+   "summary": "Romania وPoland انتهت 2-1 في منتخبات وكأس العالم يوم 2026-11-14.",
+   "body": [
+    "Romania استقبل Poland في منتخبات وكأس العالم يوم 2026-11-14، والماتش انتهى 2-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-14T20:00:00Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Villa_Park_Birmingham_-_geograph.org.uk_-_1019819.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861168"
+   ]
+  },
+  {
+   "id": "news-401861166",
+   "title": "Sweden 3-2 Bosnia-Herzegovina في منتخبات وكأس العالم",
+   "summary": "Sweden وBosnia-Herzegovina انتهت 3-2 في منتخبات وكأس العالم يوم 2026-11-14.",
+   "body": [
+    "Sweden استقبل Bosnia-Herzegovina في منتخبات وكأس العالم يوم 2026-11-14، والماتش انتهى 3-2.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-14T20:00:00Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Goodison_Park_-_geograph.org.uk_-_2921866.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861166"
+   ]
+  },
+  {
+   "id": "news-401861162",
+   "title": "Moldova 2-1 Kazakhstan في منتخبات وكأس العالم",
+   "summary": "Moldova وKazakhstan انتهت 2-1 في منتخبات وكأس العالم يوم 2026-11-13.",
+   "body": [
+    "Moldova استقبل Kazakhstan في منتخبات وكأس العالم يوم 2026-11-13، والماتش انتهى 2-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-13T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Cairo_International_Stadium.jpg/960px-Cairo_International_Stadium.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861162"
+   ]
+  },
+  {
+   "id": "news-401861155",
+   "title": "Andorra 2-0 Gibraltar في منتخبات وكأس العالم",
+   "summary": "Andorra وGibraltar انتهت 2-0 في منتخبات وكأس العالم يوم 2026-11-13.",
+   "body": [
+    "Andorra استقبل Gibraltar في منتخبات وكأس العالم يوم 2026-11-13، والماتش انتهى 2-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-13T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Zamalek_sc_won_CAF_Confederation_Cup_2024.jpg/960px-Zamalek_sc_won_CAF_Confederation_Cup_2024.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861155"
+   ]
+  },
+  {
+   "id": "news-401861157",
+   "title": "Bulgaria 0-5 Iceland في منتخبات وكأس العالم",
+   "summary": "Bulgaria وIceland انتهت 0-5 في منتخبات وكأس العالم يوم 2026-11-13.",
+   "body": [
+    "Bulgaria استقبل Iceland في منتخبات وكأس العالم يوم 2026-11-13، والماتش انتهى 0-5.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-13T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Al_Ahly_vs_Zamalek_2020-02-20.svg/960px-Al_Ahly_vs_Zamalek_2020-02-20.svg.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861157"
+   ]
+  },
+  {
+   "id": "news-401861153",
+   "title": "Liechtenstein 0-1 Azerbaijan في منتخبات وكأس العالم",
+   "summary": "Liechtenstein وAzerbaijan انتهت 0-1 في منتخبات وكأس العالم يوم 2026-11-13.",
+   "body": [
+    "Liechtenstein استقبل Azerbaijan في منتخبات وكأس العالم يوم 2026-11-13، والماتش انتهى 0-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-13T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Alexandria_stadium_2022_2.jpg/960px-Alexandria_stadium_2022_2.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861153"
+   ]
+  },
+  {
+   "id": "news-401861154",
+   "title": "Luxembourg 0-1 Estonia في منتخبات وكأس العالم",
+   "summary": "Luxembourg وEstonia انتهت 0-1 في منتخبات وكأس العالم يوم 2026-11-13.",
+   "body": [
+    "Luxembourg استقبل Estonia في منتخبات وكأس العالم يوم 2026-11-13، والماتش انتهى 0-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-13T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Alexandria_stadium_2022_3.jpg/960px-Alexandria_stadium_2022_3.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861154"
+   ]
+  },
+  {
+   "id": "news-401861159",
+   "title": "Netherlands 7-0 Greece في منتخبات وكأس العالم",
+   "summary": "Netherlands وGreece انتهت 7-0 في منتخبات وكأس العالم يوم 2026-11-13.",
+   "body": [
+    "Netherlands استقبل Greece في منتخبات وكأس العالم يوم 2026-11-13، والماتش انتهى 7-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-13T20:00:00Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Osman_Ahmad_Osman_Stadium.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861159"
+   ]
+  },
+  {
+   "id": "news-401861161",
+   "title": "Scotland 2-1 North Macedonia في منتخبات وكأس العالم",
+   "summary": "Scotland وNorth Macedonia انتهت 2-1 في منتخبات وكأس العالم يوم 2026-11-13.",
+   "body": [
+    "Scotland استقبل North Macedonia في منتخبات وكأس العالم يوم 2026-11-13، والماتش انتهى 2-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-13T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Egyptian_Premier_League_logo_2026.svg/960px-Egyptian_Premier_League_logo_2026.svg.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861161"
+   ]
+  },
+  {
+   "id": "news-401861158",
+   "title": "Serbia 1-3 Germany في منتخبات وكأس العالم",
+   "summary": "Serbia وGermany انتهت 1-3 في منتخبات وكأس العالم يوم 2026-11-13.",
+   "body": [
+    "Serbia استقبل Germany في منتخبات وكأس العالم يوم 2026-11-13، والماتش انتهى 1-3.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-13T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/2025_04_26_Final_de_la_Copa_del_Rey.jpg/960px-2025_04_26_Final_de_la_Copa_del_Rey.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861158"
+   ]
+  },
+  {
+   "id": "news-401861160",
+   "title": "Slovakia 2-2 Faroe Islands في منتخبات وكأس العالم",
+   "summary": "Slovakia وFaroe Islands انتهت 2-2 في منتخبات وكأس العالم يوم 2026-11-13.",
+   "body": [
+    "Slovakia استقبل Faroe Islands في منتخبات وكأس العالم يوم 2026-11-13، والماتش انتهى 2-2.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-13T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Suez_Canal_Stadium.png/960px-Suez_Canal_Stadium.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861160"
+   ]
+  },
+  {
+   "id": "news-401861156",
+   "title": "Slovenia 0-0 Switzerland في منتخبات وكأس العالم",
+   "summary": "Slovenia وSwitzerland انتهت 0-0 في منتخبات وكأس العالم يوم 2026-11-13.",
+   "body": [
+    "Slovenia استقبل Switzerland في منتخبات وكأس العالم يوم 2026-11-13، والماتش انتهى 0-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-13T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Adidas_soccer_ball_on_a_grass_pitch_%28Unsplash%29.jpg/960px-Adidas_soccer_ball_on_a_grass_pitch_%28Unsplash%29.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861156"
+   ]
+  },
+  {
+   "id": "news-401861146",
+   "title": "Armenia 1-1 Cyprus في منتخبات وكأس العالم",
+   "summary": "Armenia وCyprus انتهت 1-1 في منتخبات وكأس العالم يوم 2026-11-12.",
+   "body": [
+    "Armenia استقبل Cyprus في منتخبات وكأس العالم يوم 2026-11-12، والماتش انتهى 1-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-12T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Al_ahly_fans_in_uae_2.JPG/960px-Al_ahly_fans_in_uae_2.JPG",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861146"
+   ]
+  },
+  {
+   "id": "news-401861145",
+   "title": "Türkiye 1-2 Belgium في منتخبات وكأس العالم",
+   "summary": "Türkiye وBelgium انتهت 1-2 في منتخبات وكأس العالم يوم 2026-11-12.",
+   "body": [
+    "Türkiye استقبل Belgium في منتخبات وكأس العالم يوم 2026-11-12، والماتش انتهى 1-2.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-12T20:00:00Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/5/58/Zamalek_SC_icon.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861145"
+   ]
+  },
+  {
+   "id": "news-401861147",
+   "title": "Albania 2-0 Finland في منتخبات وكأس العالم",
+   "summary": "Albania وFinland انتهت 2-0 في منتخبات وكأس العالم يوم 2026-11-12.",
+   "body": [
+    "Albania استقبل Finland في منتخبات وكأس العالم يوم 2026-11-12، والماتش انتهى 2-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-12T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Ahly_Old_Logo.png/960px-Ahly_Old_Logo.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861147"
+   ]
+  },
+  {
+   "id": "news-401861148",
+   "title": "Czechia 0-2 Spain في منتخبات وكأس العالم",
+   "summary": "Czechia وSpain انتهت 0-2 في منتخبات وكأس العالم يوم 2026-11-12.",
+   "body": [
+    "Czechia استقبل Spain في منتخبات وكأس العالم يوم 2026-11-12، والماتش انتهى 0-2.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-12T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/47/FC_Barcelona_%28crest%29.svg/960px-FC_Barcelona_%28crest%29.svg.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861148"
+   ]
+  },
+  {
+   "id": "news-401861150",
+   "title": "England 2-1 Croatia في منتخبات وكأس العالم",
+   "summary": "England وCroatia انتهت 2-1 في منتخبات وكأس العالم يوم 2026-11-12.",
+   "body": [
+    "England استقبل Croatia في منتخبات وكأس العالم يوم 2026-11-12، والماتش انتهى 2-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-12T20:00:00Z",
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cairo%20stadium%20Egypt%20vs%20Senegal.jpg?width=960",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861150"
+   ]
+  },
+  {
+   "id": "news-401861151",
+   "title": "Italy ضد France: 3-1 في منتخبات وكأس العالم يوم 2026-11-12",
+   "summary": "Italy وFrance انتهت 3-1 في منتخبات وكأس العالم يوم 2026-11-12.",
+   "body": [
+    "Italy استقبل France في منتخبات وكأس العالم يوم 2026-11-12، والماتش انتهى 3-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-12T20:00:00Z",
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cairo%20International%20Stadium%202019.jpg?width=960",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861151"
+   ]
+  },
+  {
+   "id": "news-401861152",
+   "title": "Montenegro 2-1 Latvia في منتخبات وكأس العالم",
+   "summary": "Montenegro وLatvia انتهت 2-1 في منتخبات وكأس العالم يوم 2026-11-12.",
+   "body": [
+    "Montenegro استقبل Latvia في منتخبات وكأس العالم يوم 2026-11-12، والماتش انتهى 2-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-12T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Sergio_Aguero_statue_-_Etihad_Stadium.jpg/960px-Sergio_Aguero_statue_-_Etihad_Stadium.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861152"
+   ]
+  },
+  {
+   "id": "news-401861149",
+   "title": "San Marino 0-2 Belarus في منتخبات وكأس العالم",
+   "summary": "San Marino وBelarus انتهت 0-2 في منتخبات وكأس العالم يوم 2026-11-12.",
+   "body": [
+    "San Marino استقبل Belarus في منتخبات وكأس العالم يوم 2026-11-12، والماتش انتهى 0-2.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "منتخبات وكأس العالم",
+   "country": "عالمي",
+   "league": "منتخبات وكأس العالم",
+   "published_at": "2026-11-12T20:00:00Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/1/12/Cristiano_Ronaldo%2C_Al-Nassr_19_Sep_2023_%28cropped%29.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401861149"
+   ]
+  },
+  {
+   "id": "news-401912614",
+   "title": "Pohang Steelers 3-3 Gamba Osaka في دوري أبطال آسيا",
+   "summary": "Pohang Steelers وGamba Osaka انتهت 3-3 في دوري أبطال آسيا يوم 2026-11-04.",
+   "body": [
+    "Pohang Steelers استقبل Gamba Osaka في دوري أبطال آسيا يوم 2026-11-04، والماتش انتهى 3-3.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-11-04T20:00:00Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Villa_Park_Birmingham_-_geograph.org.uk_-_1019819.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912614"
+   ]
+  },
+  {
+   "id": "news-401912613",
+   "title": "Buriram United 0-0 Kashima Antlers في دوري أبطال آسيا",
+   "summary": "Buriram United وKashima Antlers انتهت 0-0 في دوري أبطال آسيا يوم 2026-11-04.",
+   "body": [
+    "Buriram United استقبل Kashima Antlers في دوري أبطال آسيا يوم 2026-11-04، والماتش انتهى 0-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-11-04T20:00:00Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Goodison_Park_-_geograph.org.uk_-_2921866.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912613"
+   ]
+  },
+  {
+   "id": "news-401912606",
+   "title": "Newcastle Jets 2-4 Shanghai Port FC في دوري أبطال آسيا",
+   "summary": "Newcastle Jets وShanghai Port FC انتهت 2-4 في دوري أبطال آسيا يوم 2026-11-03.",
+   "body": [
+    "Newcastle Jets استقبل Shanghai Port FC في دوري أبطال آسيا يوم 2026-11-03، والماتش انتهى 2-4.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-11-03T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Cairo_International_Stadium.jpg/960px-Cairo_International_Stadium.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912606"
+   ]
+  },
+  {
+   "id": "news-401912617",
+   "title": "Jeonbuk Hyundai Motors 2-0 Johor Darul Ta'zim في دوري أبطال آسيا",
+   "summary": "Jeonbuk Hyundai Motors وJohor Darul Ta'zim انتهت 2-0 في دوري أبطال آسيا يوم 2026-11-03.",
+   "body": [
+    "Jeonbuk Hyundai Motors استقبل Johor Darul Ta'zim في دوري أبطال آسيا يوم 2026-11-03، والماتش انتهى 2-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-11-03T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Zamalek_sc_won_CAF_Confederation_Cup_2024.jpg/960px-Zamalek_sc_won_CAF_Confederation_Cup_2024.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912617"
+   ]
+  },
+  {
+   "id": "news-401912604",
+   "title": "Kashiwa Reysol 2-0 Daejeon Hana Citizen FC في دوري أبطال آسيا",
+   "summary": "Kashiwa Reysol وDaejeon Hana Citizen FC انتهت 2-0 في دوري أبطال آسيا يوم 2026-11-03.",
+   "body": [
+    "Kashiwa Reysol استقبل Daejeon Hana Citizen FC في دوري أبطال آسيا يوم 2026-11-03، والماتش انتهى 2-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-11-03T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Al_Ahly_vs_Zamalek_2020-02-20.svg/960px-Al_Ahly_vs_Zamalek_2020-02-20.svg.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912604"
+   ]
+  },
+  {
+   "id": "news-401912605",
+   "title": "Vissel Kobe 3-2 Ratchaburi FC في دوري أبطال آسيا",
+   "summary": "Vissel Kobe وRatchaburi FC انتهت 3-2 في دوري أبطال آسيا يوم 2026-11-03.",
+   "body": [
+    "Vissel Kobe استقبل Ratchaburi FC في دوري أبطال آسيا يوم 2026-11-03، والماتش انتهى 3-2.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-11-03T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Alexandria_stadium_2022_2.jpg/960px-Alexandria_stadium_2022_2.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912605"
+   ]
+  },
+  {
+   "id": "news-401912615",
+   "title": "Cong An Ha Noi 0-0 Kyoto Sanga في دوري أبطال آسيا",
+   "summary": "Cong An Ha Noi وKyoto Sanga انتهت 0-0 في دوري أبطال آسيا يوم 2026-11-03.",
+   "body": [
+    "Cong An Ha Noi استقبل Kyoto Sanga في دوري أبطال آسيا يوم 2026-11-03، والماتش انتهى 0-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-11-03T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Alexandria_stadium_2022_3.jpg/960px-Alexandria_stadium_2022_3.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912615"
+   ]
+  },
+  {
+   "id": "news-401912616",
+   "title": "Port FC 7-4 Beijing Guoan في دوري أبطال آسيا",
+   "summary": "Port FC وBeijing Guoan انتهت 7-4 في دوري أبطال آسيا يوم 2026-11-03.",
+   "body": [
+    "Port FC استقبل Beijing Guoan في دوري أبطال آسيا يوم 2026-11-03، والماتش انتهى 7-4.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-11-03T20:00:00Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Osman_Ahmad_Osman_Stadium.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912616"
+   ]
+  },
+  {
+   "id": "news-401912607",
+   "title": "Esteghlal FC 1-0 Al-Shamal في دوري أبطال آسيا",
+   "summary": "Esteghlal FC وAl-Shamal انتهت 1-0 في دوري أبطال آسيا يوم 2026-11-03.",
+   "body": [
+    "Esteghlal FC استقبل Al-Shamal في دوري أبطال آسيا يوم 2026-11-03، والماتش انتهى 1-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-11-03T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Egyptian_Premier_League_logo_2026.svg/960px-Egyptian_Premier_League_logo_2026.svg.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912607"
+   ]
+  },
+  {
+   "id": "news-401912603",
+   "title": "Al Hilal 2-0 Shabab Al Ahli في دوري أبطال آسيا",
+   "summary": "Al Hilal وShabab Al Ahli انتهت 2-0 في دوري أبطال آسيا يوم 2026-11-03.",
+   "body": [
+    "Al Hilal استقبل Shabab Al Ahli في دوري أبطال آسيا يوم 2026-11-03، والماتش انتهى 2-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-11-03T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/2025_04_26_Final_de_la_Copa_del_Rey.jpg/960px-2025_04_26_Final_de_la_Copa_del_Rey.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912603"
+   ]
+  },
+  {
+   "id": "news-401912631",
+   "title": "Pakhtakor 2-6 Al Nassr في دوري أبطال آسيا",
+   "summary": "Pakhtakor وAl Nassr انتهت 2-6 في دوري أبطال آسيا يوم 2026-11-02.",
+   "body": [
+    "Pakhtakor استقبل Al Nassr في دوري أبطال آسيا يوم 2026-11-02، والماتش انتهى 2-6.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-11-02T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Suez_Canal_Stadium.png/960px-Suez_Canal_Stadium.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912631"
+   ]
+  },
+  {
+   "id": "news-401912630",
+   "title": "Al Sadd ضد Al Ahli: 0-0 في دوري أبطال آسيا يوم 2026-11-02",
+   "summary": "Al Sadd وAl Ahli انتهت 0-0 في دوري أبطال آسيا يوم 2026-11-02.",
+   "body": [
+    "Al Sadd استقبل Al Ahli في دوري أبطال آسيا يوم 2026-11-02، والماتش انتهى 0-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-11-02T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Adidas_soccer_ball_on_a_grass_pitch_%28Unsplash%29.jpg/960px-Adidas_soccer_ball_on_a_grass_pitch_%28Unsplash%29.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912630"
+   ]
+  },
+  {
+   "id": "news-401912618",
+   "title": "Al Wasl 4-3 Al-Quwa Al-Jawiya في دوري أبطال آسيا",
+   "summary": "Al Wasl وAl-Quwa Al-Jawiya انتهت 4-3 في دوري أبطال آسيا يوم 2026-11-02.",
+   "body": [
+    "Al Wasl استقبل Al-Quwa Al-Jawiya في دوري أبطال آسيا يوم 2026-11-02، والماتش انتهى 4-3.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-11-02T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Al_ahly_fans_in_uae_2.JPG/960px-Al_ahly_fans_in_uae_2.JPG",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912618"
+   ]
+  },
+  {
+   "id": "news-401912619",
+   "title": "Tractor 2-2 Neftchi Fergana في دوري أبطال آسيا",
+   "summary": "Tractor وNeftchi Fergana انتهت 2-2 في دوري أبطال آسيا يوم 2026-11-02.",
+   "body": [
+    "Tractor استقبل Neftchi Fergana في دوري أبطال آسيا يوم 2026-11-02، والماتش انتهى 2-2.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-11-02T20:00:00Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/5/58/Zamalek_SC_icon.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912619"
+   ]
+  },
+  {
+   "id": "news-401912629",
+   "title": "Al Ittihad 1-4 Al Ain في دوري أبطال آسيا",
+   "summary": "Al Ittihad وAl Ain انتهت 1-4 في دوري أبطال آسيا يوم 2026-11-02.",
+   "body": [
+    "Al Ittihad استقبل Al Ain في دوري أبطال آسيا يوم 2026-11-02، والماتش انتهى 1-4.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-11-02T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Ahly_Old_Logo.png/960px-Ahly_Old_Logo.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912629"
+   ]
+  },
+  {
+   "id": "news-401912608",
+   "title": "Al-Gharafa 0-5 Al Qadsiah في دوري أبطال آسيا",
+   "summary": "Al-Gharafa وAl Qadsiah انتهت 0-5 في دوري أبطال آسيا يوم 2026-11-02.",
+   "body": [
+    "Al-Gharafa استقبل Al Qadsiah في دوري أبطال آسيا يوم 2026-11-02، والماتش انتهى 0-5.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-11-02T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/4/47/FC_Barcelona_%28crest%29.svg/960px-FC_Barcelona_%28crest%29.svg.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912608"
+   ]
+  },
+  {
+   "id": "news-401912632",
+   "title": "Gamba Osaka 1-1 Buriram United في دوري أبطال آسيا",
+   "summary": "Gamba Osaka وBuriram United انتهت 1-1 في دوري أبطال آسيا يوم 2026-10-28.",
+   "body": [
+    "Gamba Osaka استقبل Buriram United في دوري أبطال آسيا يوم 2026-10-28، والماتش انتهى 1-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-10-28T20:00:00Z",
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cairo%20stadium%20Egypt%20vs%20Senegal.jpg?width=960",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912632"
+   ]
+  },
+  {
+   "id": "news-401912633",
+   "title": "Kashima Antlers 3-0 Pohang Steelers في دوري أبطال آسيا",
+   "summary": "Kashima Antlers وPohang Steelers انتهت 3-0 في دوري أبطال آسيا يوم 2026-10-28.",
+   "body": [
+    "Kashima Antlers استقبل Pohang Steelers في دوري أبطال آسيا يوم 2026-10-28، والماتش انتهى 3-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-10-28T20:00:00Z",
+   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cairo%20International%20Stadium%202019.jpg?width=960",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912633"
+   ]
+  },
+  {
+   "id": "news-401912636",
+   "title": "Daejeon Hana Citizen FC 0-1 Vissel Kobe في دوري أبطال آسيا",
+   "summary": "Daejeon Hana Citizen FC وVissel Kobe انتهت 0-1 في دوري أبطال آسيا يوم 2026-10-27.",
+   "body": [
+    "Daejeon Hana Citizen FC استقبل Vissel Kobe في دوري أبطال آسيا يوم 2026-10-27، والماتش انتهى 0-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-10-27T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Sergio_Aguero_statue_-_Etihad_Stadium.jpg/960px-Sergio_Aguero_statue_-_Etihad_Stadium.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912636"
+   ]
+  },
+  {
+   "id": "news-401912638",
+   "title": "Johor Darul Ta'zim 3-0 Port FC في دوري أبطال آسيا",
+   "summary": "Johor Darul Ta'zim وPort FC انتهت 3-0 في دوري أبطال آسيا يوم 2026-10-27.",
+   "body": [
+    "Johor Darul Ta'zim استقبل Port FC في دوري أبطال آسيا يوم 2026-10-27، والماتش انتهى 3-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-10-27T20:00:00Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/1/12/Cristiano_Ronaldo%2C_Al-Nassr_19_Sep_2023_%28cropped%29.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912638"
+   ]
+  },
+  {
+   "id": "news-401912637",
+   "title": "Kyoto Sanga 5-2 Newcastle Jets في دوري أبطال آسيا",
+   "summary": "Kyoto Sanga وNewcastle Jets انتهت 5-2 في دوري أبطال آسيا يوم 2026-10-27.",
+   "body": [
+    "Kyoto Sanga استقبل Newcastle Jets في دوري أبطال آسيا يوم 2026-10-27، والماتش انتهى 5-2.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-10-27T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Media_spettatori_Serie_A.png/960px-Media_spettatori_Serie_A.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912637"
+   ]
+  },
+  {
+   "id": "news-401912639",
+   "title": "Shanghai Port FC 2-3 Cong An Ha Noi في دوري أبطال آسيا",
+   "summary": "Shanghai Port FC وCong An Ha Noi انتهت 2-3 في دوري أبطال آسيا يوم 2026-10-27.",
+   "body": [
+    "Shanghai Port FC استقبل Cong An Ha Noi في دوري أبطال آسيا يوم 2026-10-27، والماتش انتهى 2-3.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-10-27T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Camp_Nou%2C_La_Liga_match_%28Ank_Kumar%29_08.jpg/960px-Camp_Nou%2C_La_Liga_match_%28Ank_Kumar%29_08.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912639"
+   ]
+  },
+  {
+   "id": "news-401912621",
+   "title": "Beijing Guoan 2-2 Jeonbuk Hyundai Motors في دوري أبطال آسيا",
+   "summary": "Beijing Guoan وJeonbuk Hyundai Motors انتهت 2-2 في دوري أبطال آسيا يوم 2026-10-27.",
+   "body": [
+    "Beijing Guoan استقبل Jeonbuk Hyundai Motors في دوري أبطال آسيا يوم 2026-10-27، والماتش انتهى 2-2.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-10-27T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/2019-03-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Hertha_BSC_StP_3721_LR10_by_Stepro.jpg/960px-2019-03-30_Fu%C3%9Fball%2C_M%C3%A4nner%2C_1._Bundesliga%2C_RB_Leipzig_-_Hertha_BSC_StP_3721_LR10_by_Stepro.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912621"
+   ]
+  },
+  {
+   "id": "news-401912635",
+   "title": "Ratchaburi FC 0-0 Kashiwa Reysol في دوري أبطال آسيا",
+   "summary": "Ratchaburi FC وKashiwa Reysol انتهت 0-0 في دوري أبطال آسيا يوم 2026-10-27.",
+   "body": [
+    "Ratchaburi FC استقبل Kashiwa Reysol في دوري أبطال آسيا يوم 2026-10-27، والماتش انتهى 0-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-10-27T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Saudi_Pro_League_Logo.svg/960px-Saudi_Pro_League_Logo.svg.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912635"
+   ]
+  },
+  {
+   "id": "news-401912634",
+   "title": "Shabab Al Ahli 2-0 Esteghlal FC في دوري أبطال آسيا",
+   "summary": "Shabab Al Ahli وEsteghlal FC انتهت 2-0 في دوري أبطال آسيا يوم 2026-10-27.",
+   "body": [
+    "Shabab Al Ahli استقبل Esteghlal FC في دوري أبطال آسيا يوم 2026-10-27، والماتش انتهى 2-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-10-27T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/London_Tottenham_Hotspur_Stadium.jpg/960px-London_Tottenham_Hotspur_Stadium.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912634"
+   ]
+  },
+  {
+   "id": "news-401912620",
+   "title": "Al-Shamal 3-1 Al Hilal في دوري أبطال آسيا",
+   "summary": "Al-Shamal وAl Hilal انتهت 3-1 في دوري أبطال آسيا يوم 2026-10-27.",
+   "body": [
+    "Al-Shamal استقبل Al Hilal في دوري أبطال آسيا يوم 2026-10-27، والماتش انتهى 3-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-10-27T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Medical_Park_Arena_Trabzonspor_-_Galatasaray.jpg/960px-Medical_Park_Arena_Trabzonspor_-_Galatasaray.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912620"
+   ]
+  },
+  {
+   "id": "news-401912644",
+   "title": "Neftchi Fergana 1-2 Al Ittihad في دوري أبطال آسيا",
+   "summary": "Neftchi Fergana وAl Ittihad انتهت 1-2 في دوري أبطال آسيا يوم 2026-10-26.",
+   "body": [
+    "Neftchi Fergana استقبل Al Ittihad في دوري أبطال آسيا يوم 2026-10-26، والماتش انتهى 1-2.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-10-26T20:00:00Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Villa_Park_Birmingham_-_geograph.org.uk_-_1019819.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912644"
+   ]
+  },
+  {
+   "id": "news-401912643",
+   "title": "Al Ahli 2-1 Al-Gharafa في دوري أبطال آسيا",
+   "summary": "Al Ahli وAl-Gharafa انتهت 2-1 في دوري أبطال آسيا يوم 2026-10-26.",
+   "body": [
+    "Al Ahli استقبل Al-Gharafa في دوري أبطال آسيا يوم 2026-10-26، والماتش انتهى 2-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-10-26T20:00:00Z",
+   "image": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Goodison_Park_-_geograph.org.uk_-_2921866.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912643"
+   ]
+  },
+  {
+   "id": "news-401912642",
+   "title": "Al Ain ضد Tractor: 2-1 في دوري أبطال آسيا يوم 2026-10-26",
+   "summary": "Al Ain وTractor انتهت 2-1 في دوري أبطال آسيا يوم 2026-10-26.",
+   "body": [
+    "Al Ain استقبل Tractor في دوري أبطال آسيا يوم 2026-10-26، والماتش انتهى 2-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-10-26T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Cairo_International_Stadium.jpg/960px-Cairo_International_Stadium.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912642"
+   ]
+  },
+  {
+   "id": "news-401912640",
+   "title": "Al Qadsiah 1-1 Al Sadd في دوري أبطال آسيا",
+   "summary": "Al Qadsiah وAl Sadd انتهت 1-1 في دوري أبطال آسيا يوم 2026-10-26.",
+   "body": [
+    "Al Qadsiah استقبل Al Sadd في دوري أبطال آسيا يوم 2026-10-26، والماتش انتهى 1-1.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-10-26T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Zamalek_sc_won_CAF_Confederation_Cup_2024.jpg/960px-Zamalek_sc_won_CAF_Confederation_Cup_2024.jpg",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912640"
+   ]
+  },
+  {
+   "id": "news-401912641",
+   "title": "Al-Quwa Al-Jawiya 1-0 Pakhtakor في دوري أبطال آسيا",
+   "summary": "Al-Quwa Al-Jawiya وPakhtakor انتهت 1-0 في دوري أبطال آسيا يوم 2026-10-26.",
+   "body": [
+    "Al-Quwa Al-Jawiya استقبل Pakhtakor في دوري أبطال آسيا يوم 2026-10-26، والماتش انتهى 1-0.",
+    "النتيجة بتتحسب في جدول البطولة، وأي نقطة فيها بتفرق في الترتيب.",
+    "تفاصيل الأهداف والدقايق متاحة في أرشيف الفيد."
+   ],
+   "category": "دوري أبطال آسيا",
+   "country": "عالمي",
+   "league": "دوري أبطال آسيا",
+   "published_at": "2026-10-26T20:00:00Z",
+   "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Al_Ahly_vs_Zamalek_2020-02-20.svg/960px-Al_Ahly_vs_Zamalek_2020-02-20.svg.png",
+   "analysis": "ماتش بالنتيجة دي بيأثر في ترتيب المجموعة، والنقاط دي بتتحسب آخر المشوار.",
+   "sources": [
+    "https://www.espn.com/soccer/match/_/gameId/401912641"
    ]
   }
  ]
