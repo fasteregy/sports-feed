@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated_at": "2026-12-24T20:47:57Z",
+ "generated_at": "2026-12-25T05:08:55Z",
  "matches": [
   {
    "id": "560699",
@@ -3206,6 +3206,19 @@
      "date_cairo": "2026-12-26",
      "time_cairo": "19:30",
      "venue": "The MKM Stadium",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "upcoming"
+    },
+    {
+     "id": "401878732",
+     "home": "نيوكاسل يونايتد",
+     "away": "مانشستر سيتي",
+     "date_cairo": "2026-12-26",
+     "time_cairo": "22:00",
+     "venue": "St. James' Park",
      "chances": [],
      "chances_video": "ملخص الفرص لسه مش متاح",
      "chances_video_fallback": null,
@@ -8980,6 +8993,16 @@
    "status": "finished",
    "league": "PL",
    "league_name": "الدوري الإنجليزي"
+  },
+  {
+   "id": "401878732",
+   "home": "نيوكاسل يونايتد",
+   "away": "مانشستر سيتي",
+   "kickoff_utc": "2026-12-26T20:00ZZ",
+   "date_cairo": "2026-12-26",
+   "time_cairo": "22:00",
+   "venue": "St. James' Park",
+   "status": "upcoming"
   }
  ]
 }
