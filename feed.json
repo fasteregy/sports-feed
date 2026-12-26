@@ -1,7 +1,77 @@
 {
  "schema": 2,
- "generated_at": "2026-12-26T21:06:12Z",
+ "generated_at": "2026-12-26T22:06:04Z",
  "matches": [
+  {
+   "id": "401878732",
+   "league": "PL",
+   "league_name": "الدوري الإنجليزي",
+   "home": "نيوكاسل يونايتد",
+   "away": "مانشستر سيتي",
+   "kickoff_utc": "2026-12-26T20:00Z",
+   "status": "finished",
+   "score": {
+    "home": 1,
+    "away": 2
+   },
+   "analysis": {
+    "headline": "نيوكاسل يونايتد 1-2 مانشستر سيتي",
+    "body": "نيوكاسل يونايتد خسر مانشستر سيتي 1-2. أول هدف جه في الدقيقة 17' عن طريق Erling Haaland لـمانشستر سيتي بتمريرة Josko Gvardiol. وباقي الأهداف: Jacob Murphy في الدقيقة 41' لصالح نيوكاسل يونايتد، Jérémy Doku في الدقيقة 44' (أسيست Erling Haaland) لصالح مانشستر سيتي. النتيجة النهائية 1-2.",
+    "key_points": [
+     "17' — Erling Haaland",
+     "41' — Jacob Murphy",
+     "44' — Jérémy Doku"
+    ],
+    "timeline": [
+     {
+      "minute": "17'",
+      "text": "هدف Erling Haaland لصالح مانشستر سيتي (أسيست Josko Gvardiol)"
+     },
+     {
+      "minute": "41'",
+      "text": "هدف Jacob Murphy لصالح نيوكاسل يونايتد"
+     },
+     {
+      "minute": "44'",
+      "text": "هدف Jérémy Doku لصالح مانشستر سيتي (أسيست Erling Haaland)"
+     }
+    ],
+    "author": "Instinct",
+    "updated_at": "2026-12-26T22:06:04Z"
+   },
+   "goals": [
+    {
+     "minute": "17'",
+     "team": "مانشستر سيتي",
+     "player": "Erling Haaland",
+     "assist": "Josko Gvardiol",
+     "type": "goal"
+    },
+    {
+     "minute": "41'",
+     "team": "نيوكاسل يونايتد",
+     "player": "Jacob Murphy",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "44'",
+     "team": "مانشستر سيتي",
+     "player": "Jérémy Doku",
+     "assist": "Erling Haaland",
+     "type": "goal"
+    }
+   ],
+   "highlights": null,
+   "goals_video": null,
+   "goals_video_fallback": "https://www.youtube.com/results?search_query=%D9%86%D9%8A%D9%88%D9%83%D8%A7%D8%B3%D9%84%20%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF%20%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1%20%D8%B3%D9%8A%D8%AA%D9%8A%20%D9%85%D9%84%D8%AE%D8%B5",
+   "goals_thumbnail": null,
+   "goals_video_embeddable": false,
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false
+  },
   {
    "id": "401878733",
    "league": "PL",
@@ -4079,28 +4149,79 @@
    "code": "PL",
    "name": "الدوري الإنجليزي",
    "country": "إنجلترا",
-   "fixtures": [
+   "fixtures": [],
+   "results": [
     {
      "id": "401878732",
      "home": "نيوكاسل يونايتد",
      "away": "مانشستر سيتي",
+     "kickoff_utc": "2026-12-26T20:00Z",
      "date_cairo": "2026-12-26",
      "time_cairo": "22:00",
      "venue": "St. James' Park",
-     "chances": [],
-     "chances_video": "ملخص الفرص لسه مش متاح",
-     "chances_video_fallback": null,
-     "chances_video_embeddable": false,
-     "status": "live",
-     "kickoff_utc": "2026-12-26T20:00Z",
      "score": {
       "home": 1,
       "away": 2
      },
-     "minute": "46'"
-    }
-   ],
-   "results": [
+     "goals": [
+      {
+       "minute": "17'",
+       "team": "مانشستر سيتي",
+       "player": "Erling Haaland",
+       "assist": "Josko Gvardiol",
+       "type": "goal"
+      },
+      {
+       "minute": "41'",
+       "team": "نيوكاسل يونايتد",
+       "player": "Jacob Murphy",
+       "assist": "",
+       "type": "goal"
+      },
+      {
+       "minute": "44'",
+       "team": "مانشستر سيتي",
+       "player": "Jérémy Doku",
+       "assist": "Erling Haaland",
+       "type": "goal"
+      }
+     ],
+     "goals_video": null,
+     "goals_video_fallback": "https://www.youtube.com/results?search_query=%D9%86%D9%8A%D9%88%D9%83%D8%A7%D8%B3%D9%84%20%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF%20%D9%85%D8%A7%D9%86%D8%B4%D8%B3%D8%AA%D8%B1%20%D8%B3%D9%8A%D8%AA%D9%8A%20%D9%85%D9%84%D8%AE%D8%B5",
+     "goals_thumbnail": null,
+     "goals_video_embeddable": false,
+     "highlights": null,
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "finished",
+     "analysis": {
+      "headline": "نيوكاسل يونايتد 1-2 مانشستر سيتي",
+      "body": "نيوكاسل يونايتد خسر مانشستر سيتي 1-2. أول هدف جه في الدقيقة 17' عن طريق Erling Haaland لـمانشستر سيتي بتمريرة Josko Gvardiol. وباقي الأهداف: Jacob Murphy في الدقيقة 41' لصالح نيوكاسل يونايتد، Jérémy Doku في الدقيقة 44' (أسيست Erling Haaland) لصالح مانشستر سيتي. النتيجة النهائية 1-2.",
+      "key_points": [
+       "17' — Erling Haaland",
+       "41' — Jacob Murphy",
+       "44' — Jérémy Doku"
+      ],
+      "timeline": [
+       {
+        "minute": "17'",
+        "text": "هدف Erling Haaland لصالح مانشستر سيتي (أسيست Josko Gvardiol)"
+       },
+       {
+        "minute": "41'",
+        "text": "هدف Jacob Murphy لصالح نيوكاسل يونايتد"
+       },
+       {
+        "minute": "44'",
+        "text": "هدف Jérémy Doku لصالح مانشستر سيتي (أسيست Erling Haaland)"
+       }
+      ],
+      "author": "Instinct",
+      "updated_at": "2026-12-26T22:06:04Z"
+     }
+    },
     {
      "id": "401878733",
      "home": "هال سيتي",
@@ -5014,27 +5135,7 @@
      }
     }
    ],
-   "live": [
-    {
-     "id": "401878732",
-     "home": "نيوكاسل يونايتد",
-     "away": "مانشستر سيتي",
-     "date_cairo": "2026-12-26",
-     "time_cairo": "22:00",
-     "venue": "St. James' Park",
-     "chances": [],
-     "chances_video": "ملخص الفرص لسه مش متاح",
-     "chances_video_fallback": null,
-     "chances_video_embeddable": false,
-     "status": "live",
-     "kickoff_utc": "2026-12-26T20:00Z",
-     "score": {
-      "home": 1,
-      "away": 2
-     },
-     "minute": "46'"
-    }
-   ]
+   "live": []
   },
   {
    "code": "PD",
