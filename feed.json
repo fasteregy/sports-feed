@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated_at": "2026-12-26T15:06:39Z",
+ "generated_at": "2026-12-26T16:06:14Z",
  "matches": [
   {
    "id": "401878737",
@@ -3820,9 +3820,9 @@
      "status": "live",
      "score": {
       "home": 0,
-      "away": 0
+      "away": 1
      },
-     "minute": "7'"
+     "minute": "47'"
     },
     {
      "id": "401878734",
@@ -3841,7 +3841,7 @@
       "home": 0,
       "away": 1
      },
-     "minute": "7'"
+     "minute": "47'"
     },
     {
      "id": "401879196",
@@ -3860,7 +3860,7 @@
       "home": 0,
       "away": 0
      },
-     "minute": "7'"
+     "minute": "48'"
     },
     {
      "id": "401878731",
@@ -3876,10 +3876,10 @@
      "chances_video_embeddable": false,
      "status": "live",
      "score": {
-      "home": 0,
+      "home": 1,
       "away": 0
      },
-     "minute": "6'"
+     "minute": "49'"
     },
     {
      "id": "401878733",
@@ -4560,9 +4560,9 @@
      "status": "live",
      "score": {
       "home": 0,
-      "away": 0
+      "away": 1
      },
-     "minute": "7'"
+     "minute": "47'"
     },
     {
      "id": "401878734",
@@ -4581,7 +4581,7 @@
       "home": 0,
       "away": 1
      },
-     "minute": "7'"
+     "minute": "47'"
     },
     {
      "id": "401879196",
@@ -4600,7 +4600,7 @@
       "home": 0,
       "away": 0
      },
-     "minute": "7'"
+     "minute": "48'"
     },
     {
      "id": "401878731",
@@ -4616,10 +4616,10 @@
      "chances_video_embeddable": false,
      "status": "live",
      "score": {
-      "home": 0,
+      "home": 1,
       "away": 0
      },
-     "minute": "6'"
+     "minute": "49'"
     }
    ]
   },
