@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated_at": "2026-12-26T18:06:10Z",
+ "generated_at": "2026-12-26T19:06:15Z",
  "matches": [
   {
    "id": "401878731",
@@ -4036,10 +4036,10 @@
      "chances_video_embeddable": false,
      "status": "live",
      "score": {
-      "home": 0,
-      "away": 0
+      "home": 1,
+      "away": 1
      },
-     "minute": "36'"
+     "minute": "78'"
     },
     {
      "id": "401878732",
@@ -4926,10 +4926,10 @@
      "chances_video_embeddable": false,
      "status": "live",
      "score": {
-      "home": 0,
-      "away": 0
+      "home": 1,
+      "away": 1
      },
-     "minute": "36'"
+     "minute": "78'"
     }
    ]
   },
