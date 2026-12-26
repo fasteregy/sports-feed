@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated_at": "2026-12-26T04:14:37Z",
+ "generated_at": "2026-12-26T13:06:31Z",
  "matches": [
   {
    "id": "560699",
@@ -3759,7 +3759,13 @@
      "chances_video": "ملخص الفرص لسه مش متاح",
      "chances_video_fallback": null,
      "chances_video_embeddable": false,
-     "status": "upcoming"
+     "status": "live",
+     "score": {
+      "home": 2,
+      "away": 0
+     },
+     "minute": "36'",
+     "status_detail": "36'"
     },
     {
      "id": "401879197",
@@ -3842,7 +3848,8 @@
      "chances_video": "ملخص الفرص لسه مش متاح",
      "chances_video_fallback": null,
      "chances_video_embeddable": false,
-     "status": "upcoming"
+     "status": "upcoming",
+     "kickoff_utc": "2026-12-26T20:00Z"
     }
    ],
    "results": [
@@ -4439,7 +4446,28 @@
      }
     }
    ],
-   "live": []
+   "live": [
+    {
+     "id": "401878737",
+     "home": "أستون فيلا",
+     "away": "ليدز يونايتد",
+     "kickoff_utc": "2026-12-26T12:30Z",
+     "date_cairo": "2026-12-26",
+     "time_cairo": "14:30",
+     "venue": "Villa Park",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "live",
+     "score": {
+      "home": 2,
+      "away": 0
+     },
+     "minute": "36'",
+     "status_detail": "36'"
+    }
+   ]
   },
   {
    "code": "PD",
