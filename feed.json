@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated_at": "2026-12-26T20:06:12Z",
+ "generated_at": "2026-12-26T21:06:12Z",
  "matches": [
   {
    "id": "401878733",
@@ -4094,10 +4094,10 @@
      "status": "live",
      "kickoff_utc": "2026-12-26T20:00Z",
      "score": {
-      "home": 0,
-      "away": 0
+      "home": 1,
+      "away": 2
      },
-     "minute": "6'"
+     "minute": "46'"
     }
    ],
    "results": [
@@ -5029,10 +5029,10 @@
      "status": "live",
      "kickoff_utc": "2026-12-26T20:00Z",
      "score": {
-      "home": 0,
-      "away": 0
+      "home": 1,
+      "away": 2
      },
-     "minute": "6'"
+     "minute": "46'"
     }
    ]
   },
