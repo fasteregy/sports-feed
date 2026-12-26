@@ -1,7 +1,65 @@
 {
  "schema": 2,
- "generated_at": "2026-12-26T19:06:15Z",
+ "generated_at": "2026-12-26T20:06:12Z",
  "matches": [
+  {
+   "id": "401878733",
+   "league": "PL",
+   "league_name": "الدوري الإنجليزي",
+   "home": "هال سيتي",
+   "away": "ليفربول",
+   "kickoff_utc": "2026-12-26T17:30Z",
+   "status": "finished",
+   "score": {
+    "home": 1,
+    "away": 1
+   },
+   "analysis": {
+    "headline": "هال سيتي 1-1 ليفربول",
+    "body": "هال سيتي تعادل مع ليفربول 1-1. أول هدف جه في الدقيقة 45'+1' عن طريق Alexis Mac Allister لـليفربول بتمريرة Dominik Szoboszlai. وباقي الأهداف: John Egan في الدقيقة 60' (أسيست Sorba Thomas) لصالح هال سيتي. النتيجة النهائية 1-1.",
+    "key_points": [
+     "45'+1' — Alexis Mac Allister",
+     "60' — John Egan"
+    ],
+    "timeline": [
+     {
+      "minute": "45'+1'",
+      "text": "هدف Alexis Mac Allister لصالح ليفربول (أسيست Dominik Szoboszlai)"
+     },
+     {
+      "minute": "60'",
+      "text": "هدف John Egan لصالح هال سيتي (أسيست Sorba Thomas)"
+     }
+    ],
+    "author": "Instinct",
+    "updated_at": "2026-12-26T20:06:12Z"
+   },
+   "goals": [
+    {
+     "minute": "45'+1'",
+     "team": "ليفربول",
+     "player": "Alexis Mac Allister",
+     "assist": "Dominik Szoboszlai",
+     "type": "goal"
+    },
+    {
+     "minute": "60'",
+     "team": "هال سيتي",
+     "player": "John Egan",
+     "assist": "Sorba Thomas",
+     "type": "goal"
+    }
+   ],
+   "highlights": null,
+   "goals_video": null,
+   "goals_video_fallback": "https://www.youtube.com/results?search_query=%D9%87%D8%A7%D9%84%20%D8%B3%D9%8A%D8%AA%D9%8A%20%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84%20%D9%85%D9%84%D8%AE%D8%B5",
+   "goals_thumbnail": null,
+   "goals_video_embeddable": false,
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false
+  },
   {
    "id": "401878731",
    "league": "PL",
@@ -4023,25 +4081,6 @@
    "country": "إنجلترا",
    "fixtures": [
     {
-     "id": "401878733",
-     "home": "هال سيتي",
-     "away": "ليفربول",
-     "kickoff_utc": "2026-12-26T17:30Z",
-     "date_cairo": "2026-12-26",
-     "time_cairo": "19:30",
-     "venue": "The MKM Stadium",
-     "chances": [],
-     "chances_video": "ملخص الفرص لسه مش متاح",
-     "chances_video_fallback": null,
-     "chances_video_embeddable": false,
-     "status": "live",
-     "score": {
-      "home": 1,
-      "away": 1
-     },
-     "minute": "78'"
-    },
-    {
      "id": "401878732",
      "home": "نيوكاسل يونايتد",
      "away": "مانشستر سيتي",
@@ -4052,11 +4091,75 @@
      "chances_video": "ملخص الفرص لسه مش متاح",
      "chances_video_fallback": null,
      "chances_video_embeddable": false,
-     "status": "upcoming",
-     "kickoff_utc": "2026-12-26T20:00Z"
+     "status": "live",
+     "kickoff_utc": "2026-12-26T20:00Z",
+     "score": {
+      "home": 0,
+      "away": 0
+     },
+     "minute": "6'"
     }
    ],
    "results": [
+    {
+     "id": "401878733",
+     "home": "هال سيتي",
+     "away": "ليفربول",
+     "kickoff_utc": "2026-12-26T17:30Z",
+     "date_cairo": "2026-12-26",
+     "time_cairo": "19:30",
+     "venue": "The MKM Stadium",
+     "score": {
+      "home": 1,
+      "away": 1
+     },
+     "goals": [
+      {
+       "minute": "45'+1'",
+       "team": "ليفربول",
+       "player": "Alexis Mac Allister",
+       "assist": "Dominik Szoboszlai",
+       "type": "goal"
+      },
+      {
+       "minute": "60'",
+       "team": "هال سيتي",
+       "player": "John Egan",
+       "assist": "Sorba Thomas",
+       "type": "goal"
+      }
+     ],
+     "goals_video": null,
+     "goals_video_fallback": "https://www.youtube.com/results?search_query=%D9%87%D8%A7%D9%84%20%D8%B3%D9%8A%D8%AA%D9%8A%20%D9%84%D9%8A%D9%81%D8%B1%D8%A8%D9%88%D9%84%20%D9%85%D9%84%D8%AE%D8%B5",
+     "goals_thumbnail": null,
+     "goals_video_embeddable": false,
+     "highlights": null,
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "finished",
+     "analysis": {
+      "headline": "هال سيتي 1-1 ليفربول",
+      "body": "هال سيتي تعادل مع ليفربول 1-1. أول هدف جه في الدقيقة 45'+1' عن طريق Alexis Mac Allister لـليفربول بتمريرة Dominik Szoboszlai. وباقي الأهداف: John Egan في الدقيقة 60' (أسيست Sorba Thomas) لصالح هال سيتي. النتيجة النهائية 1-1.",
+      "key_points": [
+       "45'+1' — Alexis Mac Allister",
+       "60' — John Egan"
+      ],
+      "timeline": [
+       {
+        "minute": "45'+1'",
+        "text": "هدف Alexis Mac Allister لصالح ليفربول (أسيست Dominik Szoboszlai)"
+       },
+       {
+        "minute": "60'",
+        "text": "هدف John Egan لصالح هال سيتي (أسيست Sorba Thomas)"
+       }
+      ],
+      "author": "Instinct",
+      "updated_at": "2026-12-26T20:06:12Z"
+     }
+    },
     {
      "id": "401878731",
      "home": "توتنهام",
@@ -4913,23 +5016,23 @@
    ],
    "live": [
     {
-     "id": "401878733",
-     "home": "هال سيتي",
-     "away": "ليفربول",
-     "kickoff_utc": "2026-12-26T17:30Z",
+     "id": "401878732",
+     "home": "نيوكاسل يونايتد",
+     "away": "مانشستر سيتي",
      "date_cairo": "2026-12-26",
-     "time_cairo": "19:30",
-     "venue": "The MKM Stadium",
+     "time_cairo": "22:00",
+     "venue": "St. James' Park",
      "chances": [],
      "chances_video": "ملخص الفرص لسه مش متاح",
      "chances_video_fallback": null,
      "chances_video_embeddable": false,
      "status": "live",
+     "kickoff_utc": "2026-12-26T20:00Z",
      "score": {
-      "home": 1,
-      "away": 1
+      "home": 0,
+      "away": 0
      },
-     "minute": "78'"
+     "minute": "6'"
     }
    ]
   },
