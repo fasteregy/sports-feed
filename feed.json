@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated_at": "2026-12-26T13:06:31Z",
+ "generated_at": "2026-12-26T14:06:19Z",
  "matches": [
   {
    "id": "560699",
@@ -3764,8 +3764,8 @@
       "home": 2,
       "away": 0
      },
-     "minute": "36'",
-     "status_detail": "36'"
+     "minute": "78'",
+     "status_detail": "78'"
     },
     {
      "id": "401879197",
@@ -4464,8 +4464,8 @@
       "home": 2,
       "away": 0
      },
-     "minute": "36'",
-     "status_detail": "36'"
+     "minute": "78'",
+     "status_detail": "78'"
     }
    ]
   },
