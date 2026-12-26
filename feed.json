@@ -1,6 +1,6 @@
 {
  "schema": 2,
- "generated_at": "2026-12-26T17:06:30Z",
+ "generated_at": "2026-12-26T18:06:10Z",
  "matches": [
   {
    "id": "401878731",
@@ -4034,7 +4034,12 @@
      "chances_video": "ملخص الفرص لسه مش متاح",
      "chances_video_fallback": null,
      "chances_video_embeddable": false,
-     "status": "upcoming"
+     "status": "live",
+     "score": {
+      "home": 0,
+      "away": 0
+     },
+     "minute": "36'"
     },
     {
      "id": "401878732",
@@ -4906,7 +4911,27 @@
      }
     }
    ],
-   "live": []
+   "live": [
+    {
+     "id": "401878733",
+     "home": "هال سيتي",
+     "away": "ليفربول",
+     "kickoff_utc": "2026-12-26T17:30Z",
+     "date_cairo": "2026-12-26",
+     "time_cairo": "19:30",
+     "venue": "The MKM Stadium",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "live",
+     "score": {
+      "home": 0,
+      "away": 0
+     },
+     "minute": "36'"
+    }
+   ]
   },
   {
    "code": "PD",
