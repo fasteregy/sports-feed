@@ -1,7 +1,65 @@
 {
  "schema": 2,
- "generated_at": "2026-12-26T14:06:19Z",
+ "generated_at": "2026-12-26T15:06:39Z",
  "matches": [
+  {
+   "id": "401878737",
+   "league": "PL",
+   "league_name": "الدوري الإنجليزي",
+   "home": "أستون فيلا",
+   "away": "ليدز يونايتد",
+   "kickoff_utc": "2026-12-26T12:30Z",
+   "status": "finished",
+   "score": {
+    "home": 2,
+    "away": 0
+   },
+   "analysis": {
+    "headline": "أستون فيلا ٢-٠ ليدز يونايتد — جاكسون وهدف في مرماه",
+    "body": "أستون فيلا كسب ليدز يونايتد ٢-٠ في الجولة ١٨ من البريميرليج. نيكولاس جاكسون افتتح التسجيل في الدقيقة ١٦ بتمريرة يوهان مانزامبي، وقبل نهاية الشوط الأول بدقيقتين تعرّض إيليا جرويف لاعب ليدز لهدف في مرماه ليصبح الفارق ٢-٠. الشوط الثاني ما شافش أهداف: ليدز عمل تبديلين في الدقيقة ٦٢ وواحد في ٧٤ لكن من غير ما يقلص الفارق، وفيلا بدّل جاكسون في ٧٧. أبرز إنذارات الماتش: بارد (ليدز) ٢٣، كاش (فيلا) ٣١، كامارا (فيلا) ٥٩، باركلي (فيلا) ٧٥، أوكافور (ليدز) ٧٨.",
+    "key_points": [
+     "16' — Nicolas Jackson (Aston Villa)",
+     "28' — Ilia Gruev (Aston Villa)"
+    ],
+    "timeline": [
+     {
+      "minute": "16'",
+      "text": "هدف Nicolas Jackson لصالح أستون فيلا"
+     },
+     {
+      "minute": "28'",
+      "text": "هدف في مرماه من Ilia Gruev لصالح أستون فيلا"
+     }
+    ],
+    "author": "Instinct",
+    "updated_at": "2026-12-26T15:06:39Z"
+   },
+   "goals": [
+    {
+     "minute": "16'",
+     "team": "أستون فيلا",
+     "player": "Nicolas Jackson",
+     "assist": "Johan Manzambi",
+     "type": "goal"
+    },
+    {
+     "minute": "28'",
+     "team": "أستون فيلا",
+     "player": "Ilia Gruev",
+     "assist": "",
+     "type": "own_goal"
+    }
+   ],
+   "highlights": null,
+   "goals_video": null,
+   "goals_video_fallback": "https://www.youtube.com/results?search_query=%D8%A3%D8%B3%D8%AA%D9%88%D9%86%20%D9%81%D9%8A%D9%84%D8%A7%20%D9%84%D9%8A%D8%AF%D8%B2%20%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF%20%D9%85%D9%84%D8%AE%D8%B5",
+   "goals_thumbnail": null,
+   "goals_video_embeddable": false,
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false
+  },
   {
    "id": "560699",
    "league": "PL",
@@ -3748,26 +3806,6 @@
    "country": "إنجلترا",
    "fixtures": [
     {
-     "id": "401878737",
-     "home": "أستون فيلا",
-     "away": "ليدز يونايتد",
-     "kickoff_utc": "2026-12-26T12:30Z",
-     "date_cairo": "2026-12-26",
-     "time_cairo": "14:30",
-     "venue": "Villa Park",
-     "chances": [],
-     "chances_video": "ملخص الفرص لسه مش متاح",
-     "chances_video_fallback": null,
-     "chances_video_embeddable": false,
-     "status": "live",
-     "score": {
-      "home": 2,
-      "away": 0
-     },
-     "minute": "78'",
-     "status_detail": "78'"
-    },
-    {
      "id": "401879197",
      "home": "إيفرتون",
      "away": "سندرلاند",
@@ -3779,7 +3817,12 @@
      "chances_video": "ملخص الفرص لسه مش متاح",
      "chances_video_fallback": null,
      "chances_video_embeddable": false,
-     "status": "upcoming"
+     "status": "live",
+     "score": {
+      "home": 0,
+      "away": 0
+     },
+     "minute": "7'"
     },
     {
      "id": "401878734",
@@ -3793,7 +3836,12 @@
      "chances_video": "ملخص الفرص لسه مش متاح",
      "chances_video_fallback": null,
      "chances_video_embeddable": false,
-     "status": "upcoming"
+     "status": "live",
+     "score": {
+      "home": 0,
+      "away": 1
+     },
+     "minute": "7'"
     },
     {
      "id": "401879196",
@@ -3807,7 +3855,12 @@
      "chances_video": "ملخص الفرص لسه مش متاح",
      "chances_video_fallback": null,
      "chances_video_embeddable": false,
-     "status": "upcoming"
+     "status": "live",
+     "score": {
+      "home": 0,
+      "away": 0
+     },
+     "minute": "7'"
     },
     {
      "id": "401878731",
@@ -3821,7 +3874,12 @@
      "chances_video": "ملخص الفرص لسه مش متاح",
      "chances_video_fallback": null,
      "chances_video_embeddable": false,
-     "status": "upcoming"
+     "status": "live",
+     "score": {
+      "home": 0,
+      "away": 0
+     },
+     "minute": "6'"
     },
     {
      "id": "401878733",
@@ -3853,6 +3911,46 @@
     }
    ],
    "results": [
+    {
+     "id": "401878737",
+     "home": "أستون فيلا",
+     "away": "ليدز يونايتد",
+     "kickoff_utc": "2026-12-26T12:30Z",
+     "date_cairo": "2026-12-26",
+     "time_cairo": "14:30",
+     "venue": "Villa Park",
+     "score": {
+      "home": 2,
+      "away": 0
+     },
+     "goals": [
+      {
+       "minute": "16'",
+       "team": "أستون فيلا",
+       "player": "Nicolas Jackson",
+       "assist": "Johan Manzambi",
+       "type": "goal"
+      },
+      {
+       "minute": "28'",
+       "team": "أستون فيلا",
+       "player": "Ilia Gruev",
+       "assist": "",
+       "type": "own_goal"
+      }
+     ],
+     "goals_video": null,
+     "goals_video_fallback": "https://www.youtube.com/results?search_query=%D8%A3%D8%B3%D8%AA%D9%88%D9%86%20%D9%81%D9%8A%D9%84%D8%A7%20%D9%84%D9%8A%D8%AF%D8%B2%20%D9%8A%D9%88%D9%86%D8%A7%D9%8A%D8%AA%D8%AF%20%D9%85%D9%84%D8%AE%D8%B5",
+     "goals_thumbnail": null,
+     "goals_video_embeddable": false,
+     "highlights": null,
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "finished",
+     "analysis": null
+    },
     {
      "id": "401879202",
      "home": "تشيلسي",
@@ -4448,24 +4546,80 @@
    ],
    "live": [
     {
-     "id": "401878737",
-     "home": "أستون فيلا",
-     "away": "ليدز يونايتد",
-     "kickoff_utc": "2026-12-26T12:30Z",
+     "id": "401879197",
+     "home": "إيفرتون",
+     "away": "سندرلاند",
+     "kickoff_utc": "2026-12-26T15:00Z",
      "date_cairo": "2026-12-26",
-     "time_cairo": "14:30",
-     "venue": "Villa Park",
+     "time_cairo": "17:00",
+     "venue": "Hill Dickinson Stadium",
      "chances": [],
      "chances_video": "ملخص الفرص لسه مش متاح",
      "chances_video_fallback": null,
      "chances_video_embeddable": false,
      "status": "live",
      "score": {
-      "home": 2,
+      "home": 0,
       "away": 0
      },
-     "minute": "78'",
-     "status_detail": "78'"
+     "minute": "7'"
+    },
+    {
+     "id": "401878734",
+     "home": "فولهام",
+     "away": "برايتون",
+     "kickoff_utc": "2026-12-26T15:00Z",
+     "date_cairo": "2026-12-26",
+     "time_cairo": "17:00",
+     "venue": "Craven Cottage",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "live",
+     "score": {
+      "home": 0,
+      "away": 1
+     },
+     "minute": "7'"
+    },
+    {
+     "id": "401879196",
+     "home": "إبسويتش تاون",
+     "away": "برينتفورد",
+     "kickoff_utc": "2026-12-26T15:00Z",
+     "date_cairo": "2026-12-26",
+     "time_cairo": "17:00",
+     "venue": "Portman Road",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "live",
+     "score": {
+      "home": 0,
+      "away": 0
+     },
+     "minute": "7'"
+    },
+    {
+     "id": "401878731",
+     "home": "توتنهام",
+     "away": "بورنموث",
+     "kickoff_utc": "2026-12-26T15:00Z",
+     "date_cairo": "2026-12-26",
+     "time_cairo": "17:00",
+     "venue": "Tottenham Hotspur Stadium",
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "live",
+     "score": {
+      "home": 0,
+      "away": 0
+     },
+     "minute": "6'"
     }
    ]
   },
