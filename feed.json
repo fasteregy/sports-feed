@@ -1,7 +1,224 @@
 {
  "schema": 2,
- "generated_at": "2026-12-26T16:06:14Z",
+ "generated_at": "2026-12-26T17:06:30Z",
  "matches": [
+  {
+   "id": "401878731",
+   "league": "PL",
+   "league_name": "الدوري الإنجليزي",
+   "home": "توتنهام",
+   "away": "بورنموث",
+   "kickoff_utc": "2026-12-26T15:00Z",
+   "status": "finished",
+   "score": {
+    "home": 1,
+    "away": 0
+   },
+   "analysis": {
+    "headline": "توتنهام 1-0 بورنموث",
+    "body": "توتنهام فاز بورنموث 1-0. أول هدف جه في الدقيقة 12' عن طريق James Maddison لـتوتنهام. النتيجة النهائية 1-0.",
+    "key_points": [
+     "12' — James Maddison"
+    ],
+    "timeline": [
+     {
+      "minute": "12'",
+      "text": "هدف James Maddison لصالح توتنهام"
+     }
+    ],
+    "author": "Instinct",
+    "updated_at": "2026-12-26T17:06:30Z"
+   },
+   "goals": [
+    {
+     "minute": "12'",
+     "team": "توتنهام",
+     "player": "James Maddison",
+     "assist": "",
+     "type": "goal"
+    }
+   ],
+   "highlights": null,
+   "goals_video": null,
+   "goals_video_fallback": "https://www.youtube.com/results?search_query=%D8%AA%D9%88%D8%AA%D9%86%D9%87%D8%A7%D9%85%20%D8%A8%D9%88%D8%B1%D9%86%D9%85%D9%88%D8%AB%20%D9%85%D9%84%D8%AE%D8%B5",
+   "goals_thumbnail": null,
+   "goals_video_embeddable": false,
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false
+  },
+  {
+   "id": "401879196",
+   "league": "PL",
+   "league_name": "الدوري الإنجليزي",
+   "home": "إبسويتش تاون",
+   "away": "برينتفورد",
+   "kickoff_utc": "2026-12-26T15:00Z",
+   "status": "finished",
+   "score": {
+    "home": 0,
+    "away": 0
+   },
+   "analysis": {
+    "headline": "إبسويتش تاون 0-0 برينتفورد",
+    "body": "الماتش خلص 0-0 من غير أهداف.",
+    "key_points": [],
+    "timeline": [],
+    "author": "Instinct",
+    "updated_at": "2026-12-26T17:06:30Z"
+   },
+   "goals": [],
+   "highlights": null,
+   "goals_video": null,
+   "goals_video_fallback": "https://www.youtube.com/results?search_query=%D8%A5%D8%A8%D8%B3%D9%88%D9%8A%D8%AA%D8%B4%20%D8%AA%D8%A7%D9%88%D9%86%20%D8%A8%D8%B1%D9%8A%D9%86%D8%AA%D9%81%D9%88%D8%B1%D8%AF%20%D9%85%D9%84%D8%AE%D8%B5",
+   "goals_thumbnail": null,
+   "goals_video_embeddable": false,
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false
+  },
+  {
+   "id": "401878734",
+   "league": "PL",
+   "league_name": "الدوري الإنجليزي",
+   "home": "فولهام",
+   "away": "برايتون",
+   "kickoff_utc": "2026-12-26T15:00Z",
+   "status": "finished",
+   "score": {
+    "home": 0,
+    "away": 4
+   },
+   "analysis": {
+    "headline": "فولهام 0-4 برايتون",
+    "body": "فولهام خسر برايتون 0-4. أول هدف جه في الدقيقة 6' عن طريق Jack Hinshelwood لـبرايتون. وباقي الأهداف: Jack Hinshelwood في الدقيقة 50' (أسيست Maxim De Cuyper) لصالح برايتون، Charalambos Kostoulas في الدقيقة 57' (أسيست Olivier Boscagli) لصالح برايتون، Yasin Ayari في الدقيقة 90' لصالح برايتون. النتيجة النهائية 0-4.",
+    "key_points": [
+     "6' — Jack Hinshelwood",
+     "50' — Jack Hinshelwood",
+     "57' — Charalambos Kostoulas",
+     "90' — Yasin Ayari"
+    ],
+    "timeline": [
+     {
+      "minute": "6'",
+      "text": "هدف Jack Hinshelwood لصالح برايتون"
+     },
+     {
+      "minute": "50'",
+      "text": "هدف Jack Hinshelwood لصالح برايتون (أسيست Maxim De Cuyper)"
+     },
+     {
+      "minute": "57'",
+      "text": "هدف Charalambos Kostoulas لصالح برايتون (أسيست Olivier Boscagli)"
+     },
+     {
+      "minute": "90'",
+      "text": "هدف Yasin Ayari لصالح برايتون"
+     }
+    ],
+    "author": "Instinct",
+    "updated_at": "2026-12-26T17:06:30Z"
+   },
+   "goals": [
+    {
+     "minute": "6'",
+     "team": "برايتون",
+     "player": "Jack Hinshelwood",
+     "assist": "",
+     "type": "goal"
+    },
+    {
+     "minute": "50'",
+     "team": "برايتون",
+     "player": "Jack Hinshelwood",
+     "assist": "Maxim De Cuyper",
+     "type": "goal"
+    },
+    {
+     "minute": "57'",
+     "team": "برايتون",
+     "player": "Charalambos Kostoulas",
+     "assist": "Olivier Boscagli",
+     "type": "goal"
+    },
+    {
+     "minute": "90'",
+     "team": "برايتون",
+     "player": "Yasin Ayari",
+     "assist": "",
+     "type": "goal"
+    }
+   ],
+   "highlights": null,
+   "goals_video": null,
+   "goals_video_fallback": "https://www.youtube.com/results?search_query=%D9%81%D9%88%D9%84%D9%87%D8%A7%D9%85%20%D8%A8%D8%B1%D8%A7%D9%8A%D8%AA%D9%88%D9%86%20%D9%85%D9%84%D8%AE%D8%B5",
+   "goals_thumbnail": null,
+   "goals_video_embeddable": false,
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false
+  },
+  {
+   "id": "401879197",
+   "league": "PL",
+   "league_name": "الدوري الإنجليزي",
+   "home": "إيفرتون",
+   "away": "سندرلاند",
+   "kickoff_utc": "2026-12-26T15:00Z",
+   "status": "finished",
+   "score": {
+    "home": 0,
+    "away": 2
+   },
+   "analysis": {
+    "headline": "إيفرتون 0-2 سندرلاند",
+    "body": "إيفرتون خسر سندرلاند 0-2. أول هدف جه في الدقيقة 41' عن طريق Nilson Angulo لـسندرلاند بتمريرة Luke O'Nien. وباقي الأهداف: Noah Sadiki في الدقيقة 70' (أسيست Tymur Tutierov) لصالح سندرلاند. النتيجة النهائية 0-2.",
+    "key_points": [
+     "41' — Nilson Angulo",
+     "70' — Noah Sadiki"
+    ],
+    "timeline": [
+     {
+      "minute": "41'",
+      "text": "هدف Nilson Angulo لصالح سندرلاند (أسيست Luke O'Nien)"
+     },
+     {
+      "minute": "70'",
+      "text": "هدف Noah Sadiki لصالح سندرلاند (أسيست Tymur Tutierov)"
+     }
+    ],
+    "author": "Instinct",
+    "updated_at": "2026-12-26T17:06:30Z"
+   },
+   "goals": [
+    {
+     "minute": "41'",
+     "team": "سندرلاند",
+     "player": "Nilson Angulo",
+     "assist": "Luke O'Nien",
+     "type": "goal"
+    },
+    {
+     "minute": "70'",
+     "team": "سندرلاند",
+     "player": "Noah Sadiki",
+     "assist": "Tymur Tutierov",
+     "type": "goal"
+    }
+   ],
+   "highlights": null,
+   "goals_video": null,
+   "goals_video_fallback": "https://www.youtube.com/results?search_query=%D8%A5%D9%8A%D9%81%D8%B1%D8%AA%D9%88%D9%86%20%D8%B3%D9%86%D8%AF%D8%B1%D9%84%D8%A7%D9%86%D8%AF%20%D9%85%D9%84%D8%AE%D8%B5",
+   "goals_thumbnail": null,
+   "goals_video_embeddable": false,
+   "chances": [],
+   "chances_video": "ملخص الفرص لسه مش متاح",
+   "chances_video_fallback": null,
+   "chances_video_embeddable": false
+  },
   {
    "id": "401878737",
    "league": "PL",
@@ -3806,82 +4023,6 @@
    "country": "إنجلترا",
    "fixtures": [
     {
-     "id": "401879197",
-     "home": "إيفرتون",
-     "away": "سندرلاند",
-     "kickoff_utc": "2026-12-26T15:00Z",
-     "date_cairo": "2026-12-26",
-     "time_cairo": "17:00",
-     "venue": "Hill Dickinson Stadium",
-     "chances": [],
-     "chances_video": "ملخص الفرص لسه مش متاح",
-     "chances_video_fallback": null,
-     "chances_video_embeddable": false,
-     "status": "live",
-     "score": {
-      "home": 0,
-      "away": 1
-     },
-     "minute": "47'"
-    },
-    {
-     "id": "401878734",
-     "home": "فولهام",
-     "away": "برايتون",
-     "kickoff_utc": "2026-12-26T15:00Z",
-     "date_cairo": "2026-12-26",
-     "time_cairo": "17:00",
-     "venue": "Craven Cottage",
-     "chances": [],
-     "chances_video": "ملخص الفرص لسه مش متاح",
-     "chances_video_fallback": null,
-     "chances_video_embeddable": false,
-     "status": "live",
-     "score": {
-      "home": 0,
-      "away": 1
-     },
-     "minute": "47'"
-    },
-    {
-     "id": "401879196",
-     "home": "إبسويتش تاون",
-     "away": "برينتفورد",
-     "kickoff_utc": "2026-12-26T15:00Z",
-     "date_cairo": "2026-12-26",
-     "time_cairo": "17:00",
-     "venue": "Portman Road",
-     "chances": [],
-     "chances_video": "ملخص الفرص لسه مش متاح",
-     "chances_video_fallback": null,
-     "chances_video_embeddable": false,
-     "status": "live",
-     "score": {
-      "home": 0,
-      "away": 0
-     },
-     "minute": "48'"
-    },
-    {
-     "id": "401878731",
-     "home": "توتنهام",
-     "away": "بورنموث",
-     "kickoff_utc": "2026-12-26T15:00Z",
-     "date_cairo": "2026-12-26",
-     "time_cairo": "17:00",
-     "venue": "Tottenham Hotspur Stadium",
-     "chances": [],
-     "chances_video": "ملخص الفرص لسه مش متاح",
-     "chances_video_fallback": null,
-     "chances_video_embeddable": false,
-     "status": "live",
-     "score": {
-      "home": 1,
-      "away": 0
-     },
-     "minute": "49'"
-    },
-    {
      "id": "401878733",
      "home": "هال سيتي",
      "away": "ليفربول",
@@ -3911,6 +4052,227 @@
     }
    ],
    "results": [
+    {
+     "id": "401878731",
+     "home": "توتنهام",
+     "away": "بورنموث",
+     "kickoff_utc": "2026-12-26T15:00Z",
+     "date_cairo": "2026-12-26",
+     "time_cairo": "17:00",
+     "venue": "Tottenham Hotspur Stadium",
+     "score": {
+      "home": 1,
+      "away": 0
+     },
+     "goals": [
+      {
+       "minute": "12'",
+       "team": "توتنهام",
+       "player": "James Maddison",
+       "assist": "",
+       "type": "goal"
+      }
+     ],
+     "goals_video": null,
+     "goals_video_fallback": "https://www.youtube.com/results?search_query=%D8%AA%D9%88%D8%AA%D9%86%D9%87%D8%A7%D9%85%20%D8%A8%D9%88%D8%B1%D9%86%D9%85%D9%88%D8%AB%20%D9%85%D9%84%D8%AE%D8%B5",
+     "goals_thumbnail": null,
+     "goals_video_embeddable": false,
+     "highlights": null,
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "finished",
+     "analysis": {
+      "headline": "توتنهام 1-0 بورنموث",
+      "body": "توتنهام فاز بورنموث 1-0. أول هدف جه في الدقيقة 12' عن طريق James Maddison لـتوتنهام. النتيجة النهائية 1-0.",
+      "key_points": [
+       "12' — James Maddison"
+      ],
+      "timeline": [
+       {
+        "minute": "12'",
+        "text": "هدف James Maddison لصالح توتنهام"
+       }
+      ],
+      "author": "Instinct",
+      "updated_at": "2026-12-26T17:06:30Z"
+     }
+    },
+    {
+     "id": "401879196",
+     "home": "إبسويتش تاون",
+     "away": "برينتفورد",
+     "kickoff_utc": "2026-12-26T15:00Z",
+     "date_cairo": "2026-12-26",
+     "time_cairo": "17:00",
+     "venue": "Portman Road",
+     "score": {
+      "home": 0,
+      "away": 0
+     },
+     "goals": [],
+     "goals_video": null,
+     "goals_video_fallback": "https://www.youtube.com/results?search_query=%D8%A5%D8%A8%D8%B3%D9%88%D9%8A%D8%AA%D8%B4%20%D8%AA%D8%A7%D9%88%D9%86%20%D8%A8%D8%B1%D9%8A%D9%86%D8%AA%D9%81%D9%88%D8%B1%D8%AF%20%D9%85%D9%84%D8%AE%D8%B5",
+     "goals_thumbnail": null,
+     "goals_video_embeddable": false,
+     "highlights": null,
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "finished",
+     "analysis": {
+      "headline": "إبسويتش تاون 0-0 برينتفورد",
+      "body": "الماتش خلص 0-0 من غير أهداف.",
+      "key_points": [],
+      "timeline": [],
+      "author": "Instinct",
+      "updated_at": "2026-12-26T17:06:30Z"
+     }
+    },
+    {
+     "id": "401878734",
+     "home": "فولهام",
+     "away": "برايتون",
+     "kickoff_utc": "2026-12-26T15:00Z",
+     "date_cairo": "2026-12-26",
+     "time_cairo": "17:00",
+     "venue": "Craven Cottage",
+     "score": {
+      "home": 0,
+      "away": 4
+     },
+     "goals": [
+      {
+       "minute": "6'",
+       "team": "برايتون",
+       "player": "Jack Hinshelwood",
+       "assist": "",
+       "type": "goal"
+      },
+      {
+       "minute": "50'",
+       "team": "برايتون",
+       "player": "Jack Hinshelwood",
+       "assist": "Maxim De Cuyper",
+       "type": "goal"
+      },
+      {
+       "minute": "57'",
+       "team": "برايتون",
+       "player": "Charalambos Kostoulas",
+       "assist": "Olivier Boscagli",
+       "type": "goal"
+      },
+      {
+       "minute": "90'",
+       "team": "برايتون",
+       "player": "Yasin Ayari",
+       "assist": "",
+       "type": "goal"
+      }
+     ],
+     "goals_video": null,
+     "goals_video_fallback": "https://www.youtube.com/results?search_query=%D9%81%D9%88%D9%84%D9%87%D8%A7%D9%85%20%D8%A8%D8%B1%D8%A7%D9%8A%D8%AA%D9%88%D9%86%20%D9%85%D9%84%D8%AE%D8%B5",
+     "goals_thumbnail": null,
+     "goals_video_embeddable": false,
+     "highlights": null,
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "finished",
+     "analysis": {
+      "headline": "فولهام 0-4 برايتون",
+      "body": "فولهام خسر برايتون 0-4. أول هدف جه في الدقيقة 6' عن طريق Jack Hinshelwood لـبرايتون. وباقي الأهداف: Jack Hinshelwood في الدقيقة 50' (أسيست Maxim De Cuyper) لصالح برايتون، Charalambos Kostoulas في الدقيقة 57' (أسيست Olivier Boscagli) لصالح برايتون، Yasin Ayari في الدقيقة 90' لصالح برايتون. النتيجة النهائية 0-4.",
+      "key_points": [
+       "6' — Jack Hinshelwood",
+       "50' — Jack Hinshelwood",
+       "57' — Charalambos Kostoulas",
+       "90' — Yasin Ayari"
+      ],
+      "timeline": [
+       {
+        "minute": "6'",
+        "text": "هدف Jack Hinshelwood لصالح برايتون"
+       },
+       {
+        "minute": "50'",
+        "text": "هدف Jack Hinshelwood لصالح برايتون (أسيست Maxim De Cuyper)"
+       },
+       {
+        "minute": "57'",
+        "text": "هدف Charalambos Kostoulas لصالح برايتون (أسيست Olivier Boscagli)"
+       },
+       {
+        "minute": "90'",
+        "text": "هدف Yasin Ayari لصالح برايتون"
+       }
+      ],
+      "author": "Instinct",
+      "updated_at": "2026-12-26T17:06:30Z"
+     }
+    },
+    {
+     "id": "401879197",
+     "home": "إيفرتون",
+     "away": "سندرلاند",
+     "kickoff_utc": "2026-12-26T15:00Z",
+     "date_cairo": "2026-12-26",
+     "time_cairo": "17:00",
+     "venue": "Hill Dickinson Stadium",
+     "score": {
+      "home": 0,
+      "away": 2
+     },
+     "goals": [
+      {
+       "minute": "41'",
+       "team": "سندرلاند",
+       "player": "Nilson Angulo",
+       "assist": "Luke O'Nien",
+       "type": "goal"
+      },
+      {
+       "minute": "70'",
+       "team": "سندرلاند",
+       "player": "Noah Sadiki",
+       "assist": "Tymur Tutierov",
+       "type": "goal"
+      }
+     ],
+     "goals_video": null,
+     "goals_video_fallback": "https://www.youtube.com/results?search_query=%D8%A5%D9%8A%D9%81%D8%B1%D8%AA%D9%88%D9%86%20%D8%B3%D9%86%D8%AF%D8%B1%D9%84%D8%A7%D9%86%D8%AF%20%D9%85%D9%84%D8%AE%D8%B5",
+     "goals_thumbnail": null,
+     "goals_video_embeddable": false,
+     "highlights": null,
+     "chances": [],
+     "chances_video": "ملخص الفرص لسه مش متاح",
+     "chances_video_fallback": null,
+     "chances_video_embeddable": false,
+     "status": "finished",
+     "analysis": {
+      "headline": "إيفرتون 0-2 سندرلاند",
+      "body": "إيفرتون خسر سندرلاند 0-2. أول هدف جه في الدقيقة 41' عن طريق Nilson Angulo لـسندرلاند بتمريرة Luke O'Nien. وباقي الأهداف: Noah Sadiki في الدقيقة 70' (أسيست Tymur Tutierov) لصالح سندرلاند. النتيجة النهائية 0-2.",
+      "key_points": [
+       "41' — Nilson Angulo",
+       "70' — Noah Sadiki"
+      ],
+      "timeline": [
+       {
+        "minute": "41'",
+        "text": "هدف Nilson Angulo لصالح سندرلاند (أسيست Luke O'Nien)"
+       },
+       {
+        "minute": "70'",
+        "text": "هدف Noah Sadiki لصالح سندرلاند (أسيست Tymur Tutierov)"
+       }
+      ],
+      "author": "Instinct",
+      "updated_at": "2026-12-26T17:06:30Z"
+     }
+    },
     {
      "id": "401878737",
      "home": "أستون فيلا",
@@ -4544,84 +4906,7 @@
      }
     }
    ],
-   "live": [
-    {
-     "id": "401879197",
-     "home": "إيفرتون",
-     "away": "سندرلاند",
-     "kickoff_utc": "2026-12-26T15:00Z",
-     "date_cairo": "2026-12-26",
-     "time_cairo": "17:00",
-     "venue": "Hill Dickinson Stadium",
-     "chances": [],
-     "chances_video": "ملخص الفرص لسه مش متاح",
-     "chances_video_fallback": null,
-     "chances_video_embeddable": false,
-     "status": "live",
-     "score": {
-      "home": 0,
-      "away": 1
-     },
-     "minute": "47'"
-    },
-    {
-     "id": "401878734",
-     "home": "فولهام",
-     "away": "برايتون",
-     "kickoff_utc": "2026-12-26T15:00Z",
-     "date_cairo": "2026-12-26",
-     "time_cairo": "17:00",
-     "venue": "Craven Cottage",
-     "chances": [],
-     "chances_video": "ملخص الفرص لسه مش متاح",
-     "chances_video_fallback": null,
-     "chances_video_embeddable": false,
-     "status": "live",
-     "score": {
-      "home": 0,
-      "away": 1
-     },
-     "minute": "47'"
-    },
-    {
-     "id": "401879196",
-     "home": "إبسويتش تاون",
-     "away": "برينتفورد",
-     "kickoff_utc": "2026-12-26T15:00Z",
-     "date_cairo": "2026-12-26",
-     "time_cairo": "17:00",
-     "venue": "Portman Road",
-     "chances": [],
-     "chances_video": "ملخص الفرص لسه مش متاح",
-     "chances_video_fallback": null,
-     "chances_video_embeddable": false,
-     "status": "live",
-     "score": {
-      "home": 0,
-      "away": 0
-     },
-     "minute": "48'"
-    },
-    {
-     "id": "401878731",
-     "home": "توتنهام",
-     "away": "بورنموث",
-     "kickoff_utc": "2026-12-26T15:00Z",
-     "date_cairo": "2026-12-26",
-     "time_cairo": "17:00",
-     "venue": "Tottenham Hotspur Stadium",
-     "chances": [],
-     "chances_video": "ملخص الفرص لسه مش متاح",
-     "chances_video_fallback": null,
-     "chances_video_embeddable": false,
-     "status": "live",
-     "score": {
-      "home": 1,
-      "away": 0
-     },
-     "minute": "49'"
-    }
-   ]
+   "live": []
   },
   {
    "code": "PD",
