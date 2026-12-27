@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated_at": "2026-12-27T05:11:47Z",
+ "updated_at": "2026-12-27T05:18:40Z",
  "count": 677,
  "window_hours": 168,
  "items": [
@@ -18,7 +18,7 @@
    "published_at": "2026-12-27T06:30:00Z",
    "date_source": "source",
    "scraped_at": "2026-12-27T05:11:37Z",
-   "image": null,
+   "image": "https://img.youm7.com/xlarge/202612250958205820_400.jpg",
    "analysis": "",
    "sources": [
     "https://www.youm7.com/story/2026/12/27/5-معلومات-عن-مباراة-الزمالك-وبيراميدز-اليوم-الأحد-بالدوري-المصري/7668942"
@@ -38,7 +38,7 @@
    "published_at": "2026-12-27T06:00:00Z",
    "date_source": "source",
    "scraped_at": "2026-12-27T05:11:37Z",
-   "image": null,
+   "image": "https://img.youm7.com/xlarge/202501310914381438.jpg",
    "analysis": "",
    "sources": [
     "https://www.youm7.com/story/2026/12/27/من-قمة-الزمالك-وبيراميدز-إلى-لقاء-الأهلي-والاتحاد-خريطة-مباريات/7668153"
@@ -58,7 +58,7 @@
    "published_at": "2026-12-27T06:00:00Z",
    "date_source": "source",
    "scraped_at": "2026-12-27T05:11:37Z",
-   "image": null,
+   "image": "https://img.youm7.com/xlarge/20250317100447447.jpg",
    "analysis": "",
    "sources": [
     "https://www.youm7.com/story/2026/12/27/النصر-يبحث-التأهل-لدور-الـ-16-أمام-الوصل-بدوري-أبطال/7669455"
@@ -78,7 +78,7 @@
    "published_at": "2026-12-27T05:30:00Z",
    "date_source": "source",
    "scraped_at": "2026-12-27T05:11:37Z",
-   "image": null,
+   "image": "https://img.youm7.com/xlarge/202611290650415041_395.jpg",
    "analysis": "",
    "sources": [
     "https://www.youm7.com/story/2026/12/27/بن-شرقي-وجراديشار-يشعلان-سباق-هدافي-الدوري-المصري-اعرف-التفاصيل/7668160"
@@ -98,7 +98,7 @@
    "published_at": "2026-12-27T05:00:00Z",
    "date_source": "source",
    "scraped_at": "2026-12-27T05:11:37Z",
-   "image": null,
+   "image": "https://img.youm7.com/xlarge/202612121117531753_381.jpg",
    "analysis": "",
    "sources": [
     "https://www.youm7.com/story/2026/12/27/حصاد-2026-برشلونة-بطل-الشتاء-ورقم-تاريخي-يقربه-من-لقب/7668178"
@@ -118,7 +118,7 @@
    "published_at": "2026-12-27T05:00:00Z",
    "date_source": "source",
    "scraped_at": "2026-12-27T05:11:37Z",
-   "image": null,
+   "image": "https://img.youm7.com/xlarge/202612230657535753_88.jpg",
    "analysis": "",
    "sources": [
     "https://www.youm7.com/story/2026/12/27/7-أخطاء-شائعة-في-الشتاء-ترفع-فرص-الإصابة-بنزلات-البرد/7667577"
@@ -138,7 +138,7 @@
    "published_at": "2026-12-27T05:00:00Z",
    "date_source": "source",
    "scraped_at": "2026-12-27T05:11:37Z",
-   "image": null,
+   "image": "https://img.youm7.com/xlarge/202612200830383038_101.jpg",
    "analysis": "",
    "sources": [
     "https://www.youm7.com/story/2026/12/27/موعد-مباراة-الأهلي-والاتحاد-السكندري-في-الدوري-المصري-والقناة-الناقلة/7668144"
@@ -178,7 +178,7 @@
    "published_at": "2026-12-27T00:15:00Z",
    "date_source": "source",
    "scraped_at": "2026-12-27T05:11:37Z",
-   "image": null,
+   "image": "https://img.youm7.com/xlarge/20260808060050050_394.jpg",
    "analysis": "",
    "sources": [
     "https://www.youm7.com/story/2026/12/27/شباب-الأهلي-يطرقون-أبواب-الفريق-الأول-من-يستحق-فرصة-أكبر/7669579"
@@ -198,7 +198,7 @@
    "published_at": "2026-12-26T23:57:00Z",
    "date_source": "source",
    "scraped_at": "2026-12-27T05:11:37Z",
-   "image": null,
+   "image": "https://img.youm7.com/xlarge/202610281259445944_394.jpg",
    "analysis": "",
    "sources": [
     "https://www.youm7.com/story/2026/12/26/وادى-دجلة-يؤجل-حسم-ملف-الراحلين-لحين-تقييم-اللاعبين-خلال/7669608"
@@ -218,7 +218,7 @@
    "published_at": "2026-12-26T23:49:00Z",
    "date_source": "source",
    "scraped_at": "2026-12-27T05:11:37Z",
-   "image": null,
+   "image": "https://img.youm7.com/xlarge/202609190749314931_391.jpg",
    "analysis": "",
    "sources": [
     "https://www.youm7.com/story/2026/12/26/أحمد-عيد-يقترب-من-الاستمرار-في-الأهلي-بعد-السماح-برحيل/7669652"
@@ -278,7 +278,7 @@
    "published_at": "2026-12-26T22:55:00Z",
    "date_source": "source",
    "scraped_at": "2026-12-27T05:11:37Z",
-   "image": null,
+   "image": "https://img.youm7.com/xlarge/202511030328532853.jpg",
    "analysis": "",
    "sources": [
     "https://www.youm7.com/story/2026/12/26/اتحاد-الكرة-لا-نية-لإلغاء-السوبر-بعد-اعتذار-الأهلى-عن/7669837"
@@ -338,7 +338,7 @@
    "published_at": "2026-12-26T21:30:00Z",
    "date_source": "source",
    "scraped_at": "2026-12-27T05:11:37Z",
-   "image": null,
+   "image": "https://img.youm7.com/xlarge/202610290653235323_487.jpg",
    "analysis": "",
    "sources": [
     "https://www.youm7.com/story/2026/12/26/الأهلى-يفقد-ياسر-إبراهيم-وعمر-الساعى-أمام-الاتحاد-السكندرى-للإيقاف/7669581"
@@ -1338,7 +1338,7 @@
    "published_at": "2026-12-26T15:51:00Z",
    "date_source": "source",
    "scraped_at": "2026-12-26T15:09:51Z",
-   "image": null,
+   "image": "https://img.youm7.com/xlarge/20261025092905295_369.jpg",
    "analysis": "",
    "sources": [
     "https://www.youm7.com/story/2026/12/26/عمر-مرموش-خارج-تشكيل-مباراة-توتنهام-ضد-بورنموث-بالدوري-الإنجليزي/7669439"
@@ -1598,7 +1598,7 @@
    "published_at": "2026-12-26T11:50:00Z",
    "date_source": "source",
    "scraped_at": "2026-12-26T15:09:51Z",
-   "image": null,
+   "image": "https://img.youm7.com/xlarge/202612261143244324_12609.jpg",
    "analysis": "",
    "sources": [
     "https://www.youm7.com/story/2026/12/26/ضبط-تشكيلا-عصابيا-سرق-أجزاء-كوبري-طلخا-المعدني-المتحرك/7669146"
@@ -1758,7 +1758,7 @@
    "published_at": "2026-12-26T10:16:00Z",
    "date_source": "source",
    "scraped_at": "2026-12-26T15:09:51Z",
-   "image": null,
+   "image": "https://img.youm7.com/xlarge/202612261011221122_12610.jpg",
    "analysis": "",
    "sources": [
     "https://www.youm7.com/story/2026/12/26/مريم-متولي-لاعبة-الإسكواش-تنعى-وفاة-والدتها-بكلمات-مؤثرة/7669005"
